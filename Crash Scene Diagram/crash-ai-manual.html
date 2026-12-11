@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新路口診斷｜簡易操作教程</title>
+<style>
+:root{font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif;color:#203c49;background:#f3f6f6;font-size:17px;line-height:1.8}*{box-sizing:border-box}body{margin:0}main{max-width:830px;margin:auto;padding:48px 24px 36px}header{margin-bottom:28px}.eyebrow{color:#247b74;font-size:14px;letter-spacing:.12em}h1{font-size:clamp(27px,5vw,36px);line-height:1.4;margin:8px 0 12px}header p{color:#5c7078;margin:0}section{background:white;border:1px solid #e0e8e8;border-radius:16px;padding:24px 28px;margin:16px 0}h2{font-size:21px;margin:0 0 12px;display:flex;align-items:center;gap:12px}.num{display:inline-grid;place-items:center;background:#e5f3ef;color:#17695e;width:32px;height:32px;border-radius:50%;font-size:17px;flex-shrink:0}p{margin:10px 0}ul,ol{padding-left:24px;margin:8px 0}li{margin:6px 0}code{font-family:inherit;color:#17695e;background:#edf5f2;padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}.hint{font-size:15px;color:#61747b}textarea{display:block;width:100%;resize:vertical;min-height:220px;padding:16px;margin:14px 0 12px;border:1px solid #cbdcd6;border-radius:10px;font:15px/1.9 "Microsoft JhengHei",sans-serif;color:#203c49;background:#f8fbfa}button{border:0;border-radius:8px;background:#17695e;color:white;padding:10px 18px;font:inherit;font-size:15px;cursor:pointer}button:hover{background:#10554b}button:focus-visible{outline:3px solid #89c8b6;outline-offset:3px}footer{font-size:14px;text-align:center;color:#71838a;padding-top:18px}@media(max-width:500px){main{padding:28px 16px}section{padding:20px}h2{font-size:19px}}@media print{body{background:white}main{padding:0}section{break-inside:avoid}button{display:none}textarea{border:0;min-height:250px}}
+</style>
+</head>
+<body><main>
+<header><h1>用 Codex 診斷新的路口</h1><p>準備資料，依照下面 4 步操作。</p></header>
+<section><h2><span class="num">1</span>準備資料</h2>
+<ul><li><strong>事故現場圖：</strong>同一路口的原始圖片，盡量保留完整圖面、指北針及文字。</li><li><strong>歷史事故資料：</strong>CSV、Excel 或 JSON，盡量包含事故編號、時間、地點，並能對應到圖片。</li><li><strong>航照與路肢 GIS：</strong>已有就一併提供；沒有就告訴 Codex，請它先協助取得或建立。</li></ul>
+<p>不同路口請分資料夾存放。</p></section>
+<section><h2><span class="num">2</span>把套件帶到新電腦</h2>
+<p>複製 <code>Collision_Diagram_v3_Transfer_20261211.zip</code> 到新電腦，<strong>完整解壓縮</strong>。</p>
+</section>
+<section><h2><span class="num">3</span>開啟 Codex，貼上提示詞</h2>
+<p>在 Codex 開啟<strong>解壓後的套件資料夾</strong>。完整提示詞位於 <code>START_HERE.txt</code>。</p>
+<p>也可直接複製下方提示詞，填入資料路徑後送出：</p>
+<label for="starter" class="hint">簡短啟動提示詞</label>
+<textarea id="starter" spellcheck="false">請先閱讀本工作區的 START_HERE.txt，依照其中主提示詞與操作規範，協助我診斷以下新路口。
+
+事故現場圖資料夾：〈填入路徑〉
+歷史事故資料檔案：〈填入路徑〉
+航照與路肢 GIS：〈填入路徑；沒有則填「尚未準備，請先協助處理」〉
+結果輸出資料夾：〈填入路徑〉
+
+請依套件規範檢查資料並完成診斷。</textarea>
+<button id="copy" type="button">複製啟動提示詞</button><span id="copyStatus" role="status" class="hint" style="margin-left:10px"></span>
+</section>
+<section><h2><span class="num">4</span>查看診斷結果</h2>
+<p>依 Codex 提示補齊必要資料。完成後，點開它提供的報告連結，查看熱區、診斷與待人工檢核的可能問題。</p></section>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click',async()=>{const field=document.getElementById('starter'),status=document.getElementById('copyStatus');try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(field.value)}else{field.focus();field.select();if(!document.execCommand('copy'))throw new Error('copy')}status.textContent='已複製'}catch{field.focus();field.select();status.textContent='請按 Ctrl+C（Mac：⌘C）複製'}});
+</script></body></html>
