@@ -1,0 +1,51 @@
+{
+  "CaseID": "case060",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {
+        "separated_outer_band": true,
+        "construction_forced_inner": true
+      },
+      "Observation": "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。",
+      "SceneEvidenceIDs": [
+        "E0005"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0005",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case060\\C8A147709_001_01.png",
+          "SHA256": "d89c0bb7ed14e2b6fc35fe011a459815c704ae7654ea6b9652b3513af0413d23",
+          "EventID": "C8A147709_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case060_忠孝東路二段_忠孝東路三段_新生南路一段\\orthophoto.png",
+    "SHA256": "8f53529e9c139f292640ac59c09419c0ae766141d6ec8191a88f4677f38c91d2",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case060_忠孝東路二段_忠孝東路三段_新生南路一段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0005",
+    "E0013"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

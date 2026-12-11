@@ -1,0 +1,55 @@
+{
+  "Groups": [],
+  "Sensitivity": {
+    "25": [],
+    "35": [],
+    "45": []
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "C6A053367_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A053814_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC06"
+    },
+    {
+      "EventID": "C6A055733_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A057300_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A058000_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC06"
+    },
+    {
+      "EventID": "C6A058409_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC08"
+    },
+    {
+      "EventID": "C6A058675_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A058822_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "C6A058868_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    }
+  ]
+}

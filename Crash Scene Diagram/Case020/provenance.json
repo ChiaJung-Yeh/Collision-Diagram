@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "ef3c2b5997997985eb9c2f749d362f966d6c7812aad0c9c8ca5cc6a861ddc891",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\road_legs.geojson",
+        "SHA256": "bfe6c482b92afab68745ce4845333e06f49b04419296acdf118a980befeac5df"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\directional_carriageways.geojson",
+        "SHA256": "6994c25c8029352c99a89d6e77948903cfc9204d1accb88024604db7c1b38f62"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\orthophoto.json",
+        "SHA256": "8aad3631d987f14cca91e5e5d011c31f52afba39e57fc6de31d7b5bf803b3731"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\orthophoto.png",
+        "SHA256": "b7841a7c6c781396cb6730dd6bef549e06346041e9f40413b0e7ee6dd9aabb84"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\intersection_core.geojson",
+        "SHA256": "fe261b6c8168459acfa5d0eafe40340a656bb8e2d6aeadf69364ea0e758f9fbd"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case020_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "305a7fcfa30617375676e19cbde652a3fcfd6756a3214526a101c8fca5f9f756",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\road_legs.geojson",
+      "SHA256": "bfe6c482b92afab68745ce4845333e06f49b04419296acdf118a980befeac5df"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\directional_carriageways.geojson",
+      "SHA256": "6994c25c8029352c99a89d6e77948903cfc9204d1accb88024604db7c1b38f62"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\orthophoto.json",
+      "SHA256": "8aad3631d987f14cca91e5e5d011c31f52afba39e57fc6de31d7b5bf803b3731"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\orthophoto.png",
+      "SHA256": "b7841a7c6c781396cb6730dd6bef549e06346041e9f40413b0e7ee6dd9aabb84"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\intersection_core.geojson",
+      "SHA256": "fe261b6c8168459acfa5d0eafe40340a656bb8e2d6aeadf69364ea0e758f9fbd"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "b79ef7840e873d05485e2559e17662bd1e95f16fa3768b741133b01d6986c258",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

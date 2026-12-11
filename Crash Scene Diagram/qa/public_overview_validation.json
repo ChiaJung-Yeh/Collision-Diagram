@@ -1,0 +1,9 @@
+{
+  "Pass": true,
+  "Checks": {
+    "Index48": true,
+    "IndexSearch": true,
+    "MobilePending": true,
+    "NonLeftProblem": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "a3d5570c08e9ecb2cbb51883c0f203bfbf3766c0c3cd88ef1959cc80238b9c1f",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\road_legs.geojson",
+        "SHA256": "4cfa21a7edb506295989486921f46e658030be285a832ad0a626b230b9079c57"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\directional_carriageways.geojson",
+        "SHA256": "0fed559776485615eeacafe102aea77da9bbbc032c95718189a10087dd6e554b"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\orthophoto.json",
+        "SHA256": "cbd7253d537b4e002617b96ec4f5f48ba003b80fb64de761384799e086581925"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\orthophoto.png",
+        "SHA256": "219b06644283c48bd68b03cd435036f8459be059c80bb67a8dd534f35d0626ab"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\intersection_core.geojson",
+        "SHA256": "f6b6a0c3a78f96b94efb08306b4e6c606df2ba70d556a5d542927cb349e245f2"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case025_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "52932eebd0d70dad9cfede177e6d5a72f7ab204f35cd47c0195cf1979eeba738",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\road_legs.geojson",
+      "SHA256": "4cfa21a7edb506295989486921f46e658030be285a832ad0a626b230b9079c57"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\directional_carriageways.geojson",
+      "SHA256": "0fed559776485615eeacafe102aea77da9bbbc032c95718189a10087dd6e554b"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\orthophoto.json",
+      "SHA256": "cbd7253d537b4e002617b96ec4f5f48ba003b80fb64de761384799e086581925"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\orthophoto.png",
+      "SHA256": "219b06644283c48bd68b03cd435036f8459be059c80bb67a8dd534f35d0626ab"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\intersection_core.geojson",
+      "SHA256": "f6b6a0c3a78f96b94efb08306b4e6c606df2ba70d556a5d542927cb349e245f2"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "8d46ef799f39a7a688c2de8af1da1df0fbaa24530ed211e8315e919053ad6a53",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

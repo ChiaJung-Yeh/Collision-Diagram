@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "036636d78d7be9dd748921e9bf61b6d1b8bd49aa5e7b1a93ca534793cee1b68e",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\road_legs.geojson",
+      "SHA256": "dd21f0cd00bcdcda8ed57509aa08b987ffb08ace67cac2dcfbbe0e238896bd3e"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\directional_carriageways.geojson",
+      "SHA256": "7de9c565ab79b89a09d7171daf31456f3cc0e638ac6c9f45ce2a9d226f72bb63"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\orthophoto.json",
+      "SHA256": "869a0baf54cd35c2ef9b1746b1617fd13e2cd7d00ebe063cfd5ac2cd0dd87944"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\orthophoto.png",
+      "SHA256": "94cd02e7f0f2db78bdf1a049be4884f16ab3b1b06ecb8dab280240e52b04b13c"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\intersection_core.geojson",
+      "SHA256": "703edda033e9db343ec923a1f038f6876d925becaf693705651aac7c266cab82"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case026_evidence_audit.json"
+}

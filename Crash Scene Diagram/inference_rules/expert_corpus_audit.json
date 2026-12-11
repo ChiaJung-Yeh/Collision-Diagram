@@ -1,0 +1,392 @@
+{
+  "Files": [
+    {
+      "File": "case002_diagnosis.json",
+      "SHA256": "c806ab6fa7c680c016ad7e02cb1ab9524d96f8a599ac5b6cd18b232c864e1bf0",
+      "DiagnosisRecords": 8,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case003_diagnosis.json",
+      "SHA256": "02b881256e99861436bb0346d6be7e5a70e72d1b9ea35ba5ea6851be43a4009b",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case004_diagnosis.json",
+      "SHA256": "6ceb131d84c22112fa3983fe05bc9e7b3f6da291ca43218a955c7956e034fe3f",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case006_diagnosis.json",
+      "SHA256": "e8802b69e538b06c293166af0b0cf4a15b2e5a33cf874c5772e9c1037975a154",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case007_diagnosis.json",
+      "SHA256": "a99017d99773b87a5a3ba7b1ac4154b385990ef00e6d22cdd3199718077b14f2",
+      "DiagnosisRecords": 9,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case009_diagnosis.json",
+      "SHA256": "86664f8bab33712e70a574302f45b12071e83f584790c7dd33c1d77966acc176",
+      "DiagnosisRecords": 5,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case010_diagnosis.json",
+      "SHA256": "40960e5bfbec4de9965c0726acfddf1f49ba22592a37bcac9d5cb163b924cac6",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case012_diagnosis.json",
+      "SHA256": "4c85ac731bffdcf9a1679f9312c2d9b15ec220745c12db66f2952f56e89cbf98",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case013_diagnosis.json",
+      "SHA256": "1a9a355b5f60a464efe125920b93b4a2de4c8fb6f04a7689d03fc44f8151491f",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case014_diagnosis.json",
+      "SHA256": "c81287c98ac268ebe5d71018a82619e62bd1d19b122d08924c890666ffc296cc",
+      "DiagnosisRecords": 10,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case015_diagnosis.json",
+      "SHA256": "1ca7d6b05bc094e4e04a23ebcc0de844b046b544d15bfa2ce5cd12f1234b3957",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case019_diagnosis.json",
+      "SHA256": "f926aecd2d6f0e6a177b8b7b9d21ab43ec943e2ab96a9103c9ed3182efb7c3fc",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case020_diagnosis.json",
+      "SHA256": "a6932b5d90a30ed3215ce7bdf03373a9db18bbcd96c84324f67e521513b6ae59",
+      "DiagnosisRecords": 9,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case021_diagnosis.json",
+      "SHA256": "b8e4900310f92c1acdd5875594b918aff571d6b57ede03fc0e7de96554f1341e",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case022_diagnosis.json",
+      "SHA256": "478ca1f961c60c7f5b99d4627306eb4605c3482c4644f8b9f2128caac5eb61aa",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case023_diagnosis.json",
+      "SHA256": "4f9f1ca2a9f4ebcb85fe987bd4d282494e666a3719022eb1ba6527a8e5e20b77",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case024_diagnosis.json",
+      "SHA256": "5b068ac844541b0cf679ee8da2e17a319fb138f1a05b51359d305765716639b8",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case025_diagnosis.json",
+      "SHA256": "e8e0d12bb8f23dac291e2269b02df18e220d92d8cf5da9ce9916b15675aa3504",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case026_diagnosis.json",
+      "SHA256": "41eb2a8be0fd47964659c55549e5e92c16f2ae9085b3266c42fee297d209a15d",
+      "DiagnosisRecords": 5,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case027_diagnosis.json",
+      "SHA256": "9d130bc0944b82d257a5596eedd9d19a738b40f31a798df27b5e13451909bc1d",
+      "DiagnosisRecords": 13,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case028_diagnosis.json",
+      "SHA256": "e4c706d56f3dd9e1b4ff9fb92dcb35d80da28be5ac1a00dae70407ec8c7f2416",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case029_diagnosis.json",
+      "SHA256": "5a219093c58cb55244699e6b261d5c1aa53f90708b698611e42b60752671de3a",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case030_diagnosis.json",
+      "SHA256": "ae4478fea05e564e36d873ed1f17cf30c0377040d3a43d43c7da12ba17f3701d",
+      "DiagnosisRecords": 1,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case034_diagnosis.json",
+      "SHA256": "b7de4517f986ad70351acaf49c5dd11ec0014672ac411d993bc51fc298addaec",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case035_diagnosis.json",
+      "SHA256": "008a9ace47d563160e387aaaefbf712a7496a190382f759a4da80ab06d63ed37",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case037_diagnosis.json",
+      "SHA256": "4f23bb2933086439ae3658d9b69b3484fd2ab99f3e569b73b7e8b0ab3c54c950",
+      "DiagnosisRecords": 14,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case038_diagnosis.json",
+      "SHA256": "329e04ec538f1d176757a92a9c23a75dfd691fa7763c1dfcab0ebc48a6b12a72",
+      "DiagnosisRecords": 6,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case039_diagnosis.json",
+      "SHA256": "9702573c2619a6655e626707f96394adda111c91b36cfe21c8612a98e79710d9",
+      "DiagnosisRecords": 1,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case043_diagnosis.json",
+      "SHA256": "52d2d10123e306b3b1d832dd061471112d451c72b5a13f356257df7b9daa6198",
+      "DiagnosisRecords": 6,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case044_diagnosis.json",
+      "SHA256": "64a1eca18993d0f50097d0cff77bc0753731992b3cfc9a1cbad236f1dd2a0d4d",
+      "DiagnosisRecords": 9,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case045_diagnosis.json",
+      "SHA256": "61c1d7374f72124b5acc4d456bc6181d34bfd020c24f6ee9ef18d339035db559",
+      "DiagnosisRecords": 6,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case048_diagnosis.json",
+      "SHA256": "94c04da742c0ebdf9f18dc9d51099da71959845f4d8961017cc8a5c431ac5136",
+      "DiagnosisRecords": 11,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case051_diagnosis.json",
+      "SHA256": "9f510b74524e579c40fce70e945053462431d76b862e5cfdfdb0dd624d6ad54e",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case052_diagnosis.json",
+      "SHA256": "c248a061230d9d0405017abc4e1e17cfe045b34136e9f74b934cfdd14aeec7b1",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case053_diagnosis.json",
+      "SHA256": "677f3c0bfaf0def8eef182b3195ec46087e9a6f3f45f86b071058feadf46938f",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case054_diagnosis.json",
+      "SHA256": "91ea497818dd954648e271b3ba2d4e9eb0c5319cb67ee9399558b37b1f2df0cf",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case055_diagnosis.json",
+      "SHA256": "72687b5d99fccb146faea8d863800ff2e57c079a36618487b50ddea7a9bcc748",
+      "DiagnosisRecords": 5,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case056_diagnosis.json",
+      "SHA256": "537b161010a53555b3662d202f45ee7535b59e5d86fcb3f93e2b349578b1e8cf",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case057_diagnosis.json",
+      "SHA256": "144469ee2e9f8776f7fe4af974744762149f839f620a9232b883ae53da9f9bbb",
+      "DiagnosisRecords": 4,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case058_diagnosis.json",
+      "SHA256": "c84073ff821573c7bc7f97933f9712bed4c832ec39258f0f93119bbf86783a01",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case059_diagnosis.json",
+      "SHA256": "c6e5ad3514a8da05868c31fee4abc686d2b95fe999656074f5a2d940c80cb5e6",
+      "DiagnosisRecords": 10,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case060_diagnosis.json",
+      "SHA256": "63dccea62a1c5b3dec590e1e6288aae83beca22663c62f717f463f7f227c0b6d",
+      "DiagnosisRecords": 1,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case061_diagnosis.json",
+      "SHA256": "324379b69f9dbc7aa39c28b78728cc25f0a6e736397ad7ddd47b2977db7c6a1e",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case062_diagnosis.json",
+      "SHA256": "5bc97109baef29bd86579f69a087572bf86cd6d8f80f071c9cd3df0600168258",
+      "DiagnosisRecords": 7,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case063_diagnosis.json",
+      "SHA256": "25ed88fed7053bc9953678ef089c19738ebf479cfa0972f21f5ff98517996b8e",
+      "DiagnosisRecords": 5,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case064_diagnosis.json",
+      "SHA256": "9f1c97cb04bd7896f29f97c1f9c3c4e42ba2c384c1405f732c8ae5c08309ddd0",
+      "DiagnosisRecords": 3,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case065_diagnosis.json",
+      "SHA256": "c759c57d894c42dad2326b5530e771c6b393c02a43324d17ef3e5548614eec56",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case066_diagnosis.json",
+      "SHA256": "4a5d83255137a600dfec745fe15e60f5690609d42d33b5bee342e76265e7a552",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    },
+    {
+      "File": "case067_diagnosis.json",
+      "SHA256": "fc131694c5bb1bfa5a6026abad3bc133a8d01d3162f24891f4d6bb06c7dc43ff",
+      "DiagnosisRecords": 2,
+      "ReviewStatus": "all_logic_fields_reviewed"
+    }
+  ],
+  "FileCount": 49,
+  "DiagnosisCount": 225,
+  "ConfidenceDistribution": {
+    "High": 178,
+    "Medium": 41,
+    "Low": 6
+  },
+  "LabelFrequencies": {
+    "右轉未分離": 10,
+    "車道過寬": 4,
+    "機車、汽車、慢車道混流不清楚": 17,
+    "右轉導引標線不足": 6,
+    "車道預告標線不足": 11,
+    "通河東街路口有坡度高差": 1,
+    "轉向後在承德路之車道選擇問題": 1,
+    "左轉彎半徑過大": 2,
+    "道路路肢歪斜": 3,
+    "左轉彎車道無偏心設計": 16,
+    "路口範圍過大": 1,
+    "機車停等區分流不明確": 6,
+    "道路交通安規則觀念不足": 1,
+    "號誌黃燈秒數不足": 1,
+    "號誌燈面位置設計不當": 2,
+    "右轉車輛無緩衝空間": 1,
+    "禁止左轉標誌標線不明顯": 1,
+    "缺乏左轉專用道": 35,
+    "右轉車道與慢車道交織": 11,
+    "右轉車輛儲車空間與號誌秒數不足": 1,
+    "機車靠右騎的使用文化": 1,
+    "機車靠右騎使用文化": 1,
+    "車道未對齊": 1,
+    "待轉動線不明": 1,
+    "路口過大、車道數過多": 1,
+    "禁止左轉設計問題": 1,
+    "清道時間不足": 3,
+    "捷運工區": 1,
+    "誤判前方路口號誌": 1,
+    "待轉機車動線不明確": 1,
+    "機車違規左轉": 2,
+    "左轉車道漸變段不足": 1,
+    "上下游車道銜接不良": 7,
+    "右側退縮空間過大": 1,
+    "車道接續性不足": 1,
+    "右側空白區域過大": 1,
+    "車道數不平衡": 1,
+    "其他可能原因#1": 2,
+    "機車外側左轉": 4,
+    "缺乏左轉保護時相": 1,
+    "清道時間不夠": 1,
+    "機會左轉": 2,
+    "同熱區A": 2,
+    "無左轉保護時相": 1,
+    "路口天橋干擾視線": 1,
+    "路口行車導引線不足": 5,
+    "外側車道過窄": 1,
+    "路邊停車格距路口過近": 3,
+    "號誌不顯眼": 1,
+    "清道時間可能不足": 1,
+    "全紅時間不足": 2,
+    "時相未能妥善安排": 1,
+    "上下游車道數不一致": 5,
+    "公車站位過近路口": 3,
+    "近路口處車道數突縮減": 2,
+    "黃燈秒數不足": 2,
+    "取消最內側車道直行動線": 1,
+    "缺少行人保護時相": 1,
+    "左轉專用道可以續行行駛": 1,
+    "出現直左共用車道": 1,
+    "左轉車道儲車空間不足": 1,
+    "不當變換車道": 1,
+    "左轉導引標線不足": 1,
+    "非正交路口": 1,
+    "違反禁止左轉管制": 1,
+    "指向線標線不足": 1,
+    "全紅清道時間不足": 1,
+    "路口視距受阻": 1,
+    "機車靠右之騎乘文化": 1,
+    "路邊停車格過多": 1,
+    "缺少快車道右轉車道": 1,
+    "闖紅燈": 1,
+    "停止線位置或標示不當": 1,
+    "未設置左轉保護時相": 1,
+    "左轉專用道可以繼續通過路口直行": 1,
+    "環狀線施工，路口左轉車道車輛中心視野無號誌": 1,
+    "公車切入內側車道": 1,
+    "無行人保護時相": 1,
+    "缺乏槽化或導流設計": 1,
+    "綠燈時間不足": 1,
+    "行穿線離路口過近": 1,
+    "路口物理區過大": 2,
+    "未設左轉專用時相": 1
+  },
+  "Interpretation": "頻率不是因果支持度；同一受訪者或重複熱區不視為獨立驗證。資料包含簡短機制、問卷範例文字、跨熱區參照及缺乏時制的假說，已逐筆檢查；原始回答不放入推論引擎。",
+  "NoRespondentIdentifiersExported": true
+}

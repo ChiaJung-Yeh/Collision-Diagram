@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "d464a64615089326eab6521a013f53595d2dd6c8591406a790106749cffba463",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\road_legs.geojson",
+        "SHA256": "74d52227082e8ed78e1c80ca5063a8c0ae2cbef68c2392bf37bb19fcd3b4d5a8"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\directional_carriageways.geojson",
+        "SHA256": "915ea50f803be1112aa6304216d487a127be72b8b4abaf077e07eab0cd950e76"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\orthophoto.json",
+        "SHA256": "66dd0955650f353e89a6f1de3cf2d7790aaef22cf16832f876b77112c6d2c619"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\orthophoto.png",
+        "SHA256": "364639cfe44903f0e83c8cbec9f32845fac8421114cec690df0871582f84725f"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\intersection_core.geojson",
+        "SHA256": "2acbf944994e6c31ea2203c7896da5c40ac112a91e7ae0494544edc55410aac3"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case022_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "37e64debbd467213267c9b5b73e7022189133b5fb9a38c493636d792a1f555ac",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\road_legs.geojson",
+      "SHA256": "74d52227082e8ed78e1c80ca5063a8c0ae2cbef68c2392bf37bb19fcd3b4d5a8"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\directional_carriageways.geojson",
+      "SHA256": "915ea50f803be1112aa6304216d487a127be72b8b4abaf077e07eab0cd950e76"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\orthophoto.json",
+      "SHA256": "66dd0955650f353e89a6f1de3cf2d7790aaef22cf16832f876b77112c6d2c619"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\orthophoto.png",
+      "SHA256": "364639cfe44903f0e83c8cbec9f32845fac8421114cec690df0871582f84725f"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\intersection_core.geojson",
+      "SHA256": "2acbf944994e6c31ea2203c7896da5c40ac112a91e7ae0494544edc55410aac3"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "765706c20dc9df7f8668c5cb126424ac6dbd9817e62e72785939d91a71cc5e33",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

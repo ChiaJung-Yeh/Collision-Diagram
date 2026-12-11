@@ -1,0 +1,85 @@
+{
+  "CaseID": "case029",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "同第2直行前後接觸，摘要記隨車流減速；沒有車速、距離及號誌時間。",
+      "SceneEvidenceIDs": [
+        "E0015"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0015",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case029\\CGA119437_002_01.png",
+          "SHA256": "cc6963cde0e84b9dda3dfc9c6c8940bba9b867f2a8b591493095dcc16db12b9b",
+          "EventID": "CGA119437_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "separated_outer_band": true,
+        "turn_control_caption": true,
+        "grade_transition": true,
+        "common_exit": true
+      },
+      "Observation": "橋面快車道、機慢專用及平面帶分隔可辨；右轉自較內側跨機慢帶，另有相反來源轉入同W出口。標示部分禁轉／分流，須分別核對橋面與平面適用管制。",
+      "SceneEvidenceIDs": [
+        "E0006",
+        "E0003"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case029\\CGA113328_001_01.png",
+          "SHA256": "34223e8ddd65fabcf30100cf296af7e5b59b1a868332cb89c7b9d74b5ae53a7a",
+          "EventID": "CGA113328_primary"
+        },
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case029\\CGA111856_001_01.png",
+          "SHA256": "149f89e8ff6ae4b05d4a3f3251f6430f213484aa4759539a04aa74ca8882b4b5",
+          "EventID": "CGA111856_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case029_民權東路六段_民權東路六段11巷_行愛路\\orthophoto.png",
+    "SHA256": "4db6e328903ef4c059db7ea134d5e1ba7b63ca34580944b7116dd01f816a6796",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case029_民權東路六段_民權東路六段11巷_行愛路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0003",
+    "E0006",
+    "E0015"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

@@ -1,0 +1,135 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "CIA069102_primary",
+        "CIA073685_primary",
+        "CIA070164_primary",
+        "CIA069360_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CIA069102",
+        "CIA069360",
+        "CIA070164",
+        "CIA073685"
+      ],
+      "GroupingKey": [
+        "MC02",
+        [
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 10.28,
+      "FactFlags": {
+        "P_rear": true
+      },
+      "FactReceipts": {
+        "P_rear": {
+          "EventIDs": [
+            "CIA069102_primary",
+            "CIA070164_primary",
+            "CIA069360_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0003",
+            "E0004",
+            "E0005"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "W"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC02",
+        "UniqueCrashes": 4
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC02",
+        "UniqueCrashes": 4
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC02",
+        "UniqueCrashes": 4
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "CIA042681_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "CIA068277_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CIA070503_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CIA072135_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "CIA073086_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CIA073276_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CIA073863_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CIA074607_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    }
+  ]
+}

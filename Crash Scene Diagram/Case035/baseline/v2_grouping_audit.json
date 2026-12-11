@@ -1,0 +1,252 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "C6A056373_primary",
+        "C6A059049_primary"
+      ],
+      "UniqueCrashIDs": [
+        "C6A056373",
+        "C6A059049"
+      ],
+      "GroupingKey": [
+        "MC07",
+        [
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 0.6,
+      "FactFlags": {
+        "P_right": true,
+        "R_Problem_08": true
+      },
+      "FactReceipts": {
+        "P_right": {
+          "EventIDs": [
+            "C6A056373_primary",
+            "C6A059049_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0007",
+            "E0016"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "S"
+          ]
+        },
+        "R_Problem_08": {
+          "EventIDs": [
+            "C6A056373_primary",
+            "C6A059049_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0007",
+            "E0016"
+          ],
+          "SiteFact": {
+            "FactID": "site_S",
+            "LegID": "S",
+            "LaneScope": null,
+            "Tags": [
+              "marked_shared_right"
+            ],
+            "ObservedStatement": "現場圖S入口帶標約6.2m共用空間且有直行／右轉功能、機車停等框與南側穿越道，右轉線與旁側續北行近接；航照能核對S入口及原S/N/E分向。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "S"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H2",
+      "EventIDs": [
+        "C6A053327_primary",
+        "C6A056622_primary",
+        "C6A058644_primary",
+        "C6A057620_primary",
+        "C6A053807_primary",
+        "C6A055741_primary",
+        "C6A056955_primary",
+        "C6A058526_primary",
+        "C6A057485_primary"
+      ],
+      "UniqueCrashIDs": [
+        "C6A053327",
+        "C6A053807",
+        "C6A055741",
+        "C6A056622",
+        "C6A056955",
+        "C6A057485",
+        "C6A057620",
+        "C6A058526",
+        "C6A058644"
+      ],
+      "GroupingKey": [
+        "MC07",
+        [
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "core_or_unknown",
+              "S",
+              "waiting_box"
+            ],
+            "忠孝橋下橋車流"
+          ],
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            "忠孝西路二段平面道路"
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 1.73,
+      "FactFlags": {
+        "P_right": true
+      },
+      "FactReceipts": {
+        "P_right": {
+          "EventIDs": [
+            "C6A053327_primary",
+            "C6A056622_primary",
+            "C6A058644_primary",
+            "C6A057620_primary",
+            "C6A053807_primary",
+            "C6A055741_primary",
+            "C6A056955_primary",
+            "C6A058526_primary",
+            "C6A057485_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0008",
+            "E0009",
+            "E0011",
+            "E0012",
+            "E0013",
+            "E0015"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "W"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 9
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 9
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 9
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "C5A068086_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C5A071263_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C5A079180_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A057341_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A058636_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A059677_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A060086_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    }
+  ]
+}

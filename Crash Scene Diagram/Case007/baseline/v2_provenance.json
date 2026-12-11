@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "5b8e50fd35a73c2d5866d8157750283e11de0a71d1faca3e1d8d6ddfc52d4dc9",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\road_legs.geojson",
+      "SHA256": "eb75ac122af95e4ff79b3dbf4904eabce82b33aca5aedb4de01abc6addfe5e4e"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\directional_carriageways.geojson",
+      "SHA256": "7f58c06b16965c294d82c8af76db8480f328cd221771f359607ad64f0868b7b0"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\orthophoto.json",
+      "SHA256": "4c91ccfd236dfdc87c64e0c2780f3b2efed2ba634e2cb5671bf7031e2ee6bee2"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\orthophoto.png",
+      "SHA256": "c8c7fd452e78e644062a140fcec584cbc3277ab4e8cd3f7141abb2a228a379a8"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\intersection_core.geojson",
+      "SHA256": "cda40a8563184fb039c76ec95f131a2bdc316739d4f8af52ba9b5cf0fc58e9f8"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case007_evidence_audit.json"
+}

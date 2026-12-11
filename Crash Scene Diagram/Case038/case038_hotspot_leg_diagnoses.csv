@@ -1,0 +1,2 @@
+﻿Hotspot,MainClass,LegID,ProblemID,ProblemText,RuleID,DiagnosisTier,DiagnosisLogic,DiagnosisConfidence,NextEvidence
+H1,直行車輛同向碰撞,W,Other_longitudinal,同向通行帶前後接觸,P_rear,ObservedConflictOrV2Geometry,【圖證觀察】現場圖的同向接觸呈後車前部對前車後部，箭頭或摘要可辨前後關係；停等、移動及跨道情境分別留作子型。【疊合行向】W_inbound → E_outbound【推論鏈】同一路段的前後車通行位置重疊，形成縱向接觸區；圖證可支持縱向衝突需檢視，不能由追撞反推急煞、跟車距離不足或黃燈秒數問題。【路肢歸屬】W為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。,Medium,速度、車距、前車狀態與號誌錄影

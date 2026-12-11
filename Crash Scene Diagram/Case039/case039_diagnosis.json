@@ -1,0 +1,3339 @@
+{
+  "CaseID": "case039",
+  "Version": "v3",
+  "AnalysisType": "manual_cause_reference_extended_evidence_gated_hotspot",
+  "Method": "保留v2相鄰同主分類且行向相容的熱區；以41條肇因參考及設計分支規則查證圖證、反證與未知，只列有圖證的路肢可能問題。",
+  "DiagnosisUnit": "整體熱區，個別事故僅留稽核",
+  "SourceSummary": {
+    "SourceImages": 23,
+    "ContactRecords": 24,
+    "Hotspots": 3,
+    "UniqueCrashesAssigned": 12,
+    "CandidateHotspots": 0
+  },
+  "DirectionConvention": {
+    "RoadLegSource": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case039_承德路三段_敦煌路\\road_legs.geojson",
+    "CarriagewaySource": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case039_承德路三段_敦煌路\\directional_carriageways.geojson",
+    "ExistingLegIDs": [
+      "E",
+      "N",
+      "S",
+      "W"
+    ],
+    "Format": "原feature_id__TO__原feature_id",
+    "CoreOriginPolicy": "核心待轉／行穿起點保留null，AdjacentLegID僅為相鄰關聯，不是假造入向"
+  },
+  "CaseAssessment": null,
+  "Responses": [
+    {
+      "RespondentID": "AI_evidence_inference_v3",
+      "RespondentType": "AI_not_survey_response",
+      "Hotspots": [
+        {
+          "Hotspot": "H1",
+          "HotspotName": "左轉與同向直行車碰撞／1",
+          "DiagnosisUnit": "Hotspot",
+          "MainClassID": "MC06",
+          "MainClass": "左轉與同向直行車碰撞",
+          "FineSymbolIDs": [
+            "S12"
+          ],
+          "CaseCount": 2,
+          "ContactEventCount": 2,
+          "Status": "RepeatedPattern",
+          "Observation": "2件不同事故、2筆接觸紀錄疊合；主分類「左轉與同向直行車碰撞」，實際來源／受納行向相容且位於相鄰衝突區。內外側車道、前後／旁側接觸及部分未明的位置不再分成相近的多個同類熱區。細分類：左轉側撞。",
+          "RelativePosition": "同一衝突片區；相對位置及車道起始差異保留為子型：不同來源的穿越／匯合關係（2筆）",
+          "Directions": [
+            {
+              "FromLegID": null,
+              "ToLegID": "S",
+              "FromCarriagewayFeatureID": null,
+              "ToCarriagewayFeatureID": "S_outbound",
+              "Lane": "東北核心待轉格西行後左轉",
+              "MovementScope": "core_area_origin",
+              "AdjacentLegID": "E",
+              "HeadingReferenceFeatureID": "E_inbound",
+              "Direction": null,
+              "FromLegFeatureID": null,
+              "ToLegFeatureID": "S_leg",
+              "IncomingBearingDeg": null,
+              "OutgoingBearingDeg": 198.7,
+              "Diagnoses": [
+                {
+                  "RuleID": "P_left_same",
+                  "ProblemID": "Other_left_crossing",
+                  "ProblemText": "左轉與同向續行路徑交織",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。【疊合行向】E_inbound → W_outbound；核心／原GIS未劃來源 → S_outbound【推論鏈】左轉所需橫向位移跨入同向續行通行位置，兩種路徑未在碰撞區保持空間分離，形成直左衝突。【路肢歸屬】E為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由2件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "2件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "E"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。",
+                      "LegIDs": [
+                        "E"
+                      ],
+                      "IndependentCrashCount": 2,
+                      "SceneEvidenceIDs": [
+                        "E0002",
+                        "E0010"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0002",
+                      "E0010"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 2,
+                    "DirectEvidenceCrashCount": 2,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "left_same_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "E_inbound → W_outbound",
+                    "核心／原GIS未劃來源 → S_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "左轉起始車道、直行功能及停等位置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X09",
+                  "ProblemID": "Other_core_wait_exposure",
+                  "ProblemText": "核心待轉起步位置與穿越通路相接",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。",
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】2件事故疊合形成左轉與同向直行車碰撞熱區，本項僅適用其中1件的相應通行帶／時期子群。【圖證觀察】東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。【延伸推論】待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。【路肢歸屬】E，依既有GIS路肢；動線：E_inbound → W_outbound；核心起點 → S_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Low",
+                  "ConfidenceReason": "1件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "E"
+                  ],
+                  "RequiredFacts": [
+                    "core_wait_overlap"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。",
+                      "ObservationID": "V3O001",
+                      "SceneEvidenceIDs": [
+                        "E0002"
+                      ],
+                      "LegIDs": [
+                        "E"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0002"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0002"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 1,
+                    "DirectEvidenceCrashCount": 1,
+                    "ReviewObservationID": "V3O001"
+                  },
+                  "AggregatePathContext": [
+                    "E_inbound → W_outbound",
+                    "核心起點 → S_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C39",
+                      "PrintedPages": "1-28；7-1",
+                      "PDFPages": [
+                        48,
+                        179
+                      ]
+                    },
+                    {
+                      "RuleID": "C40",
+                      "PrintedPages": "3-7",
+                      "PDFPages": [
+                        93
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "FromLegID": "E",
+              "ToLegID": "W",
+              "FromCarriagewayFeatureID": "E_inbound",
+              "ToCarriagewayFeatureID": "W_outbound",
+              "Lane": "1內側",
+              "MovementScope": "across_core",
+              "Direction": "E_leg__TO__W_leg",
+              "FromLegFeatureID": "E_leg",
+              "ToLegFeatureID": "W_leg",
+              "IncomingBearingDeg": 285.3,
+              "OutgoingBearingDeg": 285.2,
+              "Diagnoses": [
+                {
+                  "RuleID": "P_left_same",
+                  "ProblemID": "Other_left_crossing",
+                  "ProblemText": "左轉與同向續行路徑交織",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。【疊合行向】E_inbound → W_outbound；核心／原GIS未劃來源 → S_outbound【推論鏈】左轉所需橫向位移跨入同向續行通行位置，兩種路徑未在碰撞區保持空間分離，形成直左衝突。【路肢歸屬】E為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由2件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "2件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "E"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。",
+                      "LegIDs": [
+                        "E"
+                      ],
+                      "IndependentCrashCount": 2,
+                      "SceneEvidenceIDs": [
+                        "E0002",
+                        "E0010"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0002",
+                      "E0010"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 2,
+                    "DirectEvidenceCrashCount": 2,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "left_same_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "E_inbound → W_outbound",
+                    "核心／原GIS未劃來源 → S_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "左轉起始車道、直行功能及停等位置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X09",
+                  "ProblemID": "Other_core_wait_exposure",
+                  "ProblemText": "核心待轉起步位置與穿越通路相接",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。",
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】2件事故疊合形成左轉與同向直行車碰撞熱區，本項僅適用其中1件的相應通行帶／時期子群。【圖證觀察】東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。【延伸推論】待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。【路肢歸屬】E，依既有GIS路肢；動線：E_inbound → W_outbound；核心起點 → S_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Low",
+                  "ConfidenceReason": "1件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "E"
+                  ],
+                  "RequiredFacts": [
+                    "core_wait_overlap"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。",
+                      "ObservationID": "V3O001",
+                      "SceneEvidenceIDs": [
+                        "E0002"
+                      ],
+                      "LegIDs": [
+                        "E"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0002"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0002"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 1,
+                    "DirectEvidenceCrashCount": 1,
+                    "ReviewObservationID": "V3O001"
+                  },
+                  "AggregatePathContext": [
+                    "E_inbound → W_outbound",
+                    "核心起點 → S_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C39",
+                      "PrintedPages": "1-28；7-1",
+                      "PDFPages": [
+                        48,
+                        179
+                      ]
+                    },
+                    {
+                      "RuleID": "C40",
+                      "PrintedPages": "3-7",
+                      "PDFPages": [
+                        93
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "LegDiagnoses": [
+            {
+              "LegID": "E",
+              "LegFeatureID": "E_leg",
+              "Role": "來源路肢接近端／進入核心的問題",
+              "Diagnoses": [
+                {
+                  "RuleID": "P_left_same",
+                  "ProblemID": "Other_left_crossing",
+                  "ProblemText": "左轉與同向續行路徑交織",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。【疊合行向】E_inbound → W_outbound；核心／原GIS未劃來源 → S_outbound【推論鏈】左轉所需橫向位移跨入同向續行通行位置，兩種路徑未在碰撞區保持空間分離，形成直左衝突。【路肢歸屬】E為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由2件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "2件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "E"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。",
+                      "LegIDs": [
+                        "E"
+                      ],
+                      "IndependentCrashCount": 2,
+                      "SceneEvidenceIDs": [
+                        "E0002",
+                        "E0010"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0002",
+                      "E0010"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 2,
+                    "DirectEvidenceCrashCount": 2,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "left_same_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "E_inbound → W_outbound",
+                    "核心／原GIS未劃來源 → S_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "左轉起始車道、直行功能及停等位置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X09",
+                  "ProblemID": "Other_core_wait_exposure",
+                  "ProblemText": "核心待轉起步位置與穿越通路相接",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。",
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】2件事故疊合形成左轉與同向直行車碰撞熱區，本項僅適用其中1件的相應通行帶／時期子群。【圖證觀察】東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。【延伸推論】待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。【路肢歸屬】E，依既有GIS路肢；動線：E_inbound → W_outbound；核心起點 → S_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Low",
+                  "ConfidenceReason": "1件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "E"
+                  ],
+                  "RequiredFacts": [
+                    "core_wait_overlap"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。",
+                      "ObservationID": "V3O001",
+                      "SceneEvidenceIDs": [
+                        "E0002"
+                      ],
+                      "LegIDs": [
+                        "E"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0002"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0002"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 1,
+                    "DirectEvidenceCrashCount": 1,
+                    "ReviewObservationID": "V3O001"
+                  },
+                  "AggregatePathContext": [
+                    "E_inbound → W_outbound",
+                    "核心起點 → S_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C39",
+                      "PrintedPages": "1-28；7-1",
+                      "PDFPages": [
+                        48,
+                        179
+                      ]
+                    },
+                    {
+                      "RuleID": "C40",
+                      "PrintedPages": "3-7",
+                      "PDFPages": [
+                        93
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "DiagnosisLogic": "【圖證觀察】左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。【疊合行向】E_inbound → W_outbound；核心／原GIS未劃來源 → S_outbound【推論鏈】左轉所需橫向位移跨入同向續行通行位置，兩種路徑未在碰撞區保持空間分離，形成直左衝突。【路肢歸屬】E為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由2件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。\n【整體熱區】2件事故疊合形成左轉與同向直行車碰撞熱區，本項僅適用其中1件的相應通行帶／時期子群。【圖證觀察】東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。【延伸推論】待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。【路肢歸屬】E，依既有GIS路肢；動線：E_inbound → W_outbound；核心起點 → S_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+              "DiagnosisConfidence": "Medium"
+            }
+          ],
+          "HotspotDiagnoses": [
+            {
+              "RuleID": "P_left_same",
+              "ProblemID": "Other_left_crossing",
+              "ProblemText": "左轉與同向續行路徑交織",
+              "ProblemLabelFamily": "Other",
+              "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+              "DiagnosisScope": "可見路徑衝突機制",
+              "DiagnosisLogic": "【圖證觀察】左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。【疊合行向】E_inbound → W_outbound；核心／原GIS未劃來源 → S_outbound【推論鏈】左轉所需橫向位移跨入同向續行通行位置，兩種路徑未在碰撞區保持空間分離，形成直左衝突。【路肢歸屬】E為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由2件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+              "DiagnosisConfidence": "Medium",
+              "ConfidenceReason": "2件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+              "TargetLegIDs": [
+                "E"
+              ],
+              "ObservedEvidence": [
+                {
+                  "Observation": "左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。",
+                  "LegIDs": [
+                    "E"
+                  ],
+                  "IndependentCrashCount": 2,
+                  "SceneEvidenceIDs": [
+                    "E0002",
+                    "E0010"
+                  ],
+                  "SiteObservation": null
+                }
+              ],
+              "EvidenceBasis": {
+                "AuditFile": "case039_evidence_audit.json",
+                "SceneEvidenceIDs": [
+                  "E0002",
+                  "E0010"
+                ],
+                "AerialEvidenceID": "AERIAL",
+                "IndependentCrashCount": 2,
+                "DirectEvidenceCrashCount": 2,
+                "SiteFactID": null
+              },
+              "RequiredFacts": [
+                "left_same_conflict"
+              ],
+              "AggregatePathContext": [
+                "E_inbound → W_outbound",
+                "核心／原GIS未劃來源 → S_outbound"
+              ],
+              "ObservedRoadwayContext": [],
+              "NextEvidence": "左轉起始車道、直行功能及停等位置",
+              "DiagnosisTier": "ObservedConflictOrV2Geometry",
+              "ConfirmedCause": null
+            },
+            {
+              "RuleID": "X09",
+              "ProblemID": "Other_core_wait_exposure",
+              "ProblemText": "核心待轉起步位置與穿越通路相接",
+              "ProblemLabelFamily": "Other",
+              "OtherExplanation": "待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。",
+              "DiagnosisTier": "ExtendedDesignHypothesis",
+              "DiagnosisStatus": "圖證支持的可能配置問題",
+              "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+              "DiagnosisLogic": "【整體熱區】2件事故疊合形成左轉與同向直行車碰撞熱區，本項僅適用其中1件的相應通行帶／時期子群。【圖證觀察】東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。【延伸推論】待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。【路肢歸屬】E，依既有GIS路肢；動線：E_inbound → W_outbound；核心起點 → S_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+              "DiagnosisConfidence": "Low",
+              "ConfidenceReason": "1件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "E"
+              ],
+              "RequiredFacts": [
+                "core_wait_overlap"
+              ],
+              "ObservedEvidence": [
+                {
+                  "Observation": "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。",
+                  "ObservationID": "V3O001",
+                  "SceneEvidenceIDs": [
+                    "E0002"
+                  ],
+                  "LegIDs": [
+                    "E"
+                  ]
+                }
+              ],
+              "EvidenceBasis": {
+                "AuditFile": "case039_evidence_audit.json",
+                "DesignReviewFile": "case039_design_review.json",
+                "SceneEvidenceIDs": [
+                  "E0002"
+                ],
+                "FacilitySceneEvidenceIDs": [
+                  "E0002"
+                ],
+                "AerialEvidenceID": "AERIAL",
+                "IndependentCrashCount": 1,
+                "DirectEvidenceCrashCount": 1,
+                "ReviewObservationID": "V3O001"
+              },
+              "AggregatePathContext": [
+                "E_inbound → W_outbound",
+                "核心起點 → S_outbound"
+              ],
+              "ObservedRoadwayContext": [
+                "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。"
+              ],
+              "CounterEvidenceOrAlternatives": [
+                "尚未排除號誌、間隙、車種及個別操作因素"
+              ],
+              "NextEvidence": "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。",
+              "ManualReferences": [
+                {
+                  "RuleID": "C39",
+                  "PrintedPages": "1-28；7-1",
+                  "PDFPages": [
+                    48,
+                    179
+                  ]
+                },
+                {
+                  "RuleID": "C40",
+                  "PrintedPages": "3-7",
+                  "PDFPages": [
+                    93
+                  ]
+                }
+              ]
+            }
+          ],
+          "DiagnosisLogic": "【圖證觀察】左轉曲線與同源續行箭頭在接近核心或轉向分離處交會。【疊合行向】E_inbound → W_outbound；核心／原GIS未劃來源 → S_outbound【推論鏈】左轉所需橫向位移跨入同向續行通行位置，兩種路徑未在碰撞區保持空間分離，形成直左衝突。【路肢歸屬】E為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由2件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。\n【整體熱區】2件事故疊合形成左轉與同向直行車碰撞熱區，本項僅適用其中1件的相應通行帶／時期子群。【圖證觀察】東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。【延伸推論】待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。【路肢歸屬】E，依既有GIS路肢；動線：E_inbound → W_outbound；核心起點 → S_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+          "DiagnosisConfidence": "Medium",
+          "EvidenceLimitations": "範圍為航照對照錨點的示意包絡；同主分類且行向／道路層次相容、群內最大兩點距離35m時合併。35m是分群參數，非精度或法規標準；車道與接觸差異保留子型。事故去重，各熱區件數不可直接相加作總事故。",
+          "RuleEvaluation": {
+            "AppliedRules": [
+              "P_left_same"
+            ],
+            "UnmetFacilityRules": [
+              {
+                "RuleID": "R_Problem_01",
+                "MissingFacts": [
+                  "axis_offset"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_02",
+                "MissingFacts": [
+                  "shared_left_marking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_03",
+                "MissingFacts": [
+                  "left_offset_visibility"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_04",
+                "MissingFacts": [
+                  "left_wait_blocking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_05",
+                "MissingFacts": [
+                  "left_radius_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_06",
+                "MissingFacts": [
+                  "left_queue_spillback"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_07",
+                "MissingFacts": [
+                  "short_left_taper"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_08",
+                "MissingFacts": [
+                  "shared_right_marking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_09",
+                "MissingFacts": [
+                  "right_cross_slow"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_10",
+                "MissingFacts": [
+                  "right_radius_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_11",
+                "MissingFacts": [
+                  "wide_parallel_space"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_12",
+                "MissingFacts": [
+                  "near_lane_drop"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_13",
+                "MissingFacts": [
+                  "lane_count_mismatch"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_14",
+                "MissingFacts": [
+                  "lane_connection_shift"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_15",
+                "MissingFacts": [
+                  "mixed_band_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_16",
+                "MissingFacts": [
+                  "median_gap_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_17",
+                "MissingFacts": [
+                  "waiting_box_mixing"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_18",
+                "MissingFacts": [
+                  "waiting_box_path_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_19",
+                "MissingFacts": [
+                  "long_crosswalk_exposure"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_20",
+                "MissingFacts": [
+                  "parking_near_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_21",
+                "MissingFacts": [
+                  "parking_activity_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_22",
+                "MissingFacts": [
+                  "bus_stop_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_23",
+                "MissingFacts": [
+                  "turn_ban_guidance_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_24",
+                "MissingFacts": [
+                  "left_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_25",
+                "MissingFacts": [
+                  "right_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_26",
+                "MissingFacts": [
+                  "through_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_27",
+                "MissingFacts": [
+                  "stopline_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_28",
+                "MissingFacts": [
+                  "advance_guidance_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_29",
+                "MissingFacts": [
+                  "channelization_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_30",
+                "MissingFacts": [
+                  "channelization_faded"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_31",
+                "MissingFacts": [
+                  "crosswalk_turn_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_32",
+                "MissingFacts": [
+                  "crosswalk_faded"
+                ]
+              }
+            ]
+          },
+          "RelativePositionCode": "spatial_main_class_merged",
+          "RelativeConfigurations": {
+            "不同來源的穿越／匯合關係": 2
+          },
+          "DirectEvidenceCrashCount": 2,
+          "CandidateSourceCrashCount": 0,
+          "EvidenceAuditFile": "case039_evidence_audit.json",
+          "DiagnosticLegIDs": [
+            "E"
+          ],
+          "Subpatterns": [
+            {
+              "Lanes": [
+                "1內側",
+                "東北核心待轉格西行後左轉"
+              ],
+              "SymbolID": "S12",
+              "UniqueCrashCount": 2
+            }
+          ],
+          "CauseAssessments": [
+            {
+              "AssessmentID": "H1_C06",
+              "ReferenceRuleID": "C06",
+              "CollisionSubtype": "左轉側撞／同向左轉與直行",
+              "CandidateCause": "左轉車未於適當內側車道左轉",
+              "ReferenceMechanism": "由外側左轉橫越內側直行車流",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [
+                "存在時段／車種轉向管制，未核實前不能把轉向需求當作一般合法允許需求。"
+              ],
+              "UnknownEvidence": [
+                "轉彎前車道、合法轉向配置及同向直行車軌跡；須排除允許多車道左轉情形"
+              ],
+              "NextEvidence": "轉彎前車道、合法轉向配置及同向直行車軌跡；須排除允許多車道左轉情形",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「左轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【反證／限制】存在時段／車種轉向管制，未核實前不能把轉向需求當作一般合法允許需求。【仍須查證】轉彎前車道、合法轉向配置及同向直行車軌跡；須排除允許多車道左轉情形；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "3-1；13-15",
+                "PDFPages": [
+                  87,
+                  257
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H1_C07",
+              "ReferenceRuleID": "C07",
+              "CollisionSubtype": "左轉側撞／直左共用車道",
+              "CandidateCause": "直行機車鑽行於左轉車左側",
+              "ReferenceMechanism": "同一車道內，左轉與直行起步路徑不相容",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "最內側車道功能、車種管制與機車左側鑽行影像；共用車道本身不是充分證據"
+              ],
+              "NextEvidence": "最內側車道功能、車種管制與機車左側鑽行影像；共用車道本身不是充分證據",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「左轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】最內側車道功能、車種管制與機車左側鑽行影像；共用車道本身不是充分證據；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "3-1",
+                "PDFPages": [
+                  87
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H1_C08",
+              "ReferenceRuleID": "C08",
+              "CollisionSubtype": "左轉側撞／近路口選道",
+              "CandidateCause": "上游車道指向標線或車道預告不足",
+              "ReferenceMechanism": "駕駛不易提前選對轉向車道",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [
+                "已見導引，排除「完全無導引」；完整性、清晰度與連續性仍待查。"
+              ],
+              "UnknownEvidence": [
+                "完整上游標誌標線、駕駛可辨識距離及臨時選道或錯道軌跡"
+              ],
+              "NextEvidence": "完整上游標誌標線、駕駛可辨識距離及臨時選道或錯道軌跡",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「左轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【反證／限制】已見導引，排除「完全無導引」；完整性、清晰度與連續性仍待查。【仍須查證】完整上游標誌標線、駕駛可辨識距離及臨時選道或錯道軌跡；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "3-2",
+                "PDFPages": [
+                  88
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H1_C09",
+              "ReferenceRuleID": "C09",
+              "CollisionSubtype": "左轉側撞／機車左轉",
+              "CandidateCause": "非正交或主流向左轉路口之兩段左轉設計與實際需求不合",
+              "ReferenceMechanism": "可能出現機車違規直接左轉，與同向直行車衝突",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "路型、主流向、現行兩段左轉管制、需求量及實際違規左轉衝突影像；不得僅憑路型診斷"
+              ],
+              "NextEvidence": "路型、主流向、現行兩段左轉管制、需求量及實際違規左轉衝突影像；不得僅憑路型診斷",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「左轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】路型、主流向、現行兩段左轉管制、需求量及實際違規左轉衝突影像；不得僅憑路型診斷；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "3-2",
+                "PDFPages": [
+                  88
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H1_C10",
+              "ReferenceRuleID": "C10",
+              "CollisionSubtype": "左轉側撞／多叉路口",
+              "CandidateCause": "不同方向車流未適當空間或時相分隔",
+              "ReferenceMechanism": "多股流向在同時同處交會",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "實際道路分支與行向、車道化設計、號誌時相及衝突軌跡"
+              ],
+              "NextEvidence": "實際道路分支與行向、車道化設計、號誌時相及衝突軌跡",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「左轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】實際道路分支與行向、車道化設計、號誌時相及衝突軌跡；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "3-2",
+                "PDFPages": [
+                  88
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H1_C11",
+              "ReferenceRuleID": "C11",
+              "CollisionSubtype": "左轉側撞／同向多車道左轉",
+              "CandidateCause": "多車道左轉缺乏清楚車道區隔",
+              "ReferenceMechanism": "併行左轉軌跡偏移、相互侵入",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "左轉車道數、導引標線清晰度、出口承接車道與併行軌跡"
+              ],
+              "NextEvidence": "左轉車道數、導引標線清晰度、出口承接車道與併行軌跡",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「左轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】左轉車道數、導引標線清晰度、出口承接車道與併行軌跡；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "1-28",
+                "PDFPages": [
+                  48
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            }
+          ],
+          "DesignDecisionTrace": [
+            {
+              "LegID": "E",
+              "Steps": [
+                {
+                  "Check": "左轉專用道",
+                  "Result": "Unknown",
+                  "Evidence": "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。",
+                  "ObservationID": "V3O001"
+                },
+                {
+                  "Check": "偏心／正負偏移",
+                  "Result": "Unknown",
+                  "Evidence": "專用功能未確認，先補完整箭頭與車道邊界，未知不取代否。"
+                },
+                {
+                  "Check": "導引配置",
+                  "Result": "Present",
+                  "Evidence": "已見導引者不可稱全無；未畫或遮蔽者保留未知。"
+                },
+                {
+                  "Check": "時相／清道／需求",
+                  "Result": "Unknown",
+                  "Evidence": "表頭時相類別不是逐秒事故燈號；需另查需求、放行組合與清道。"
+                }
+              ],
+              "ConfirmedCause": null
+            }
+          ],
+          "ExtensionReviewObservations": [
+            "V3O001"
+          ],
+          "ExtensionRuleAudit": [
+            {
+              "RuleID": "X01",
+              "ObservationID": "V3O001",
+              "MissingFacts": [
+                "shared_left"
+              ],
+              "BlockingFacts": [
+                "turn_control_caption"
+              ],
+              "EligibleContactCount": 0,
+              "Fired": false
+            },
+            {
+              "RuleID": "X03",
+              "ObservationID": "V3O001",
+              "MissingFacts": [
+                "exclusive_left",
+                "shared_left"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 0,
+              "Fired": false
+            },
+            {
+              "RuleID": "X09",
+              "ObservationID": "V3O001",
+              "MissingFacts": [],
+              "BlockingFacts": [],
+              "EligibleContactCount": 1,
+              "Fired": true
+            }
+          ],
+          "ExtendedDiagnosisCount": 1,
+          "ExtendedInferenceMethod": "候選肇因 → 必要圖證 → 反證／未知 → 子群機制 → 原GIS路肢 → 待查與信心"
+        },
+        {
+          "Hotspot": "H2",
+          "HotspotName": "右轉與同向直行車碰撞／2",
+          "DiagnosisUnit": "Hotspot",
+          "MainClassID": "MC07",
+          "MainClass": "右轉與同向直行車碰撞",
+          "FineSymbolIDs": [
+            "S15"
+          ],
+          "CaseCount": 7,
+          "ContactEventCount": 7,
+          "Status": "RepeatedPattern",
+          "Observation": "7件不同事故、7筆接觸紀錄疊合；主分類「右轉與同向直行車碰撞」，實際來源／受納行向相容且位於相鄰衝突區。內外側車道、前後／旁側接觸及部分未明的位置不再分成相近的多個同類熱區。細分類：右轉側撞。",
+          "RelativePosition": "同一衝突片區；相對位置及車道起始差異保留為子型：同源，較內側轉向路徑跨外側續行路徑（5筆）；同源路徑，左右通行位置未明（2筆）",
+          "Directions": [
+            {
+              "FromLegID": "N",
+              "ToLegID": "W",
+              "FromCarriagewayFeatureID": "N_inbound",
+              "ToCarriagewayFeatureID": "W_outbound",
+              "Lane": "不詳",
+              "MovementScope": "across_core",
+              "Direction": "N_leg__TO__W_leg",
+              "FromLegFeatureID": "N_leg",
+              "ToLegFeatureID": "W_leg",
+              "IncomingBearingDeg": 196.3,
+              "OutgoingBearingDeg": 285.2,
+              "Diagnoses": [
+                {
+                  "RuleID": "P_right",
+                  "ProblemID": "Other_right_crossing",
+                  "ProblemText": "右轉與同向續行路徑競合",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "7件圖證支持此路徑／配置關聯，其中4件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "N"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                      "LegIDs": [
+                        "N"
+                      ],
+                      "IndependentCrashCount": 7,
+                      "SceneEvidenceIDs": [
+                        "E0004",
+                        "E0007",
+                        "E0009",
+                        "E0017",
+                        "E0018",
+                        "E0019",
+                        "E0021"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0004",
+                      "E0007",
+                      "E0009",
+                      "E0017",
+                      "E0018",
+                      "E0019",
+                      "E0021"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 7,
+                    "DirectEvidenceCrashCount": 4,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "right_straight_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "N_inbound → S_outbound",
+                    "N_inbound → W_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "轉向起始點、各車種通路及分流配置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X05",
+                  "ProblemID": "Problem_09",
+                  "ProblemText": "快慢分流與右轉跨帶交織",
+                  "ProblemLabelFamily": "leg_problem.csv",
+                  "OtherExplanation": null,
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】7件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中7件的相應通行帶／時期子群。【圖證觀察】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【延伸推論】快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。【路肢歸屬】N，依既有GIS路肢；動線：N_inbound → S_outbound；N_inbound → W_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "7件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "N"
+                  ],
+                  "RequiredFacts": [
+                    "separated_outer_band"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+                      "ObservationID": "V3O002",
+                      "SceneEvidenceIDs": [
+                        "E0004"
+                      ],
+                      "LegIDs": [
+                        "N"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0004",
+                      "E0007",
+                      "E0009",
+                      "E0017",
+                      "E0018",
+                      "E0019",
+                      "E0021"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0004"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 7,
+                    "DirectEvidenceCrashCount": 4,
+                    "ReviewObservationID": "V3O002"
+                  },
+                  "AggregatePathContext": [
+                    "N_inbound → S_outbound",
+                    "N_inbound → W_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C02",
+                      "PrintedPages": "2-2；13-2；13-8",
+                      "PDFPages": [
+                        52,
+                        244,
+                        250
+                      ]
+                    },
+                    {
+                      "RuleID": "C04",
+                      "PrintedPages": "2-1～2-2",
+                      "PDFPages": [
+                        51,
+                        52
+                      ]
+                    }
+                  ],
+                  "BaseDiagnosisLogic": "【圖證觀察】圖示快慢通行空間及分隔端可辨，右轉曲線由內側越過外側慢車、機車或自行車續行帶。【可見路型】圖面橋面第3與機慢第4由分隔線區別，右轉曲線跨機慢帶才到W；航照可核對橋頭、平面分流、敦煌西口與原N/W/S分向，未把橋下平面道冒充同第4。 原圖明示東北格及其向西後向南的路線，與敦煌西行內側通行帶近接；航照校核東北角、E敦煌及承德N/S位置。格內起點沒有被既有GIS獨立劃作一般路肢。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】轉向完成前必須跨過外側續行路徑，形成可見的跨流交織，支持檢視快慢車道與轉向分流的配置。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持；路型條件僅適用於相應車道子群，不解釋本熱區所有事故。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。"
+                }
+              ]
+            },
+            {
+              "FromLegID": "N",
+              "ToLegID": "S",
+              "FromCarriagewayFeatureID": "N_inbound",
+              "ToCarriagewayFeatureID": "S_outbound",
+              "Lane": "機慢帶圖示",
+              "MovementScope": "across_core",
+              "Direction": "N_leg__TO__S_leg",
+              "FromLegFeatureID": "N_leg",
+              "ToLegFeatureID": "S_leg",
+              "IncomingBearingDeg": 196.3,
+              "OutgoingBearingDeg": 198.7,
+              "Diagnoses": [
+                {
+                  "RuleID": "P_right",
+                  "ProblemID": "Other_right_crossing",
+                  "ProblemText": "右轉與同向續行路徑競合",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "7件圖證支持此路徑／配置關聯，其中4件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "N"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                      "LegIDs": [
+                        "N"
+                      ],
+                      "IndependentCrashCount": 7,
+                      "SceneEvidenceIDs": [
+                        "E0004",
+                        "E0007",
+                        "E0009",
+                        "E0017",
+                        "E0018",
+                        "E0019",
+                        "E0021"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0004",
+                      "E0007",
+                      "E0009",
+                      "E0017",
+                      "E0018",
+                      "E0019",
+                      "E0021"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 7,
+                    "DirectEvidenceCrashCount": 4,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "right_straight_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "N_inbound → S_outbound",
+                    "N_inbound → W_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "轉向起始點、各車種通路及分流配置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X05",
+                  "ProblemID": "Problem_09",
+                  "ProblemText": "快慢分流與右轉跨帶交織",
+                  "ProblemLabelFamily": "leg_problem.csv",
+                  "OtherExplanation": null,
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】7件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中7件的相應通行帶／時期子群。【圖證觀察】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【延伸推論】快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。【路肢歸屬】N，依既有GIS路肢；動線：N_inbound → S_outbound；N_inbound → W_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "7件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "N"
+                  ],
+                  "RequiredFacts": [
+                    "separated_outer_band"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+                      "ObservationID": "V3O002",
+                      "SceneEvidenceIDs": [
+                        "E0004"
+                      ],
+                      "LegIDs": [
+                        "N"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0004",
+                      "E0007",
+                      "E0009",
+                      "E0017",
+                      "E0018",
+                      "E0019",
+                      "E0021"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0004"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 7,
+                    "DirectEvidenceCrashCount": 4,
+                    "ReviewObservationID": "V3O002"
+                  },
+                  "AggregatePathContext": [
+                    "N_inbound → S_outbound",
+                    "N_inbound → W_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C02",
+                      "PrintedPages": "2-2；13-2；13-8",
+                      "PDFPages": [
+                        52,
+                        244,
+                        250
+                      ]
+                    },
+                    {
+                      "RuleID": "C04",
+                      "PrintedPages": "2-1～2-2",
+                      "PDFPages": [
+                        51,
+                        52
+                      ]
+                    }
+                  ],
+                  "BaseDiagnosisLogic": "【圖證觀察】圖示快慢通行空間及分隔端可辨，右轉曲線由內側越過外側慢車、機車或自行車續行帶。【可見路型】圖面橋面第3與機慢第4由分隔線區別，右轉曲線跨機慢帶才到W；航照可核對橋頭、平面分流、敦煌西口與原N/W/S分向，未把橋下平面道冒充同第4。 原圖明示東北格及其向西後向南的路線，與敦煌西行內側通行帶近接；航照校核東北角、E敦煌及承德N/S位置。格內起點沒有被既有GIS獨立劃作一般路肢。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】轉向完成前必須跨過外側續行路徑，形成可見的跨流交織，支持檢視快慢車道與轉向分流的配置。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持；路型條件僅適用於相應車道子群，不解釋本熱區所有事故。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。"
+                }
+              ]
+            }
+          ],
+          "LegDiagnoses": [
+            {
+              "LegID": "N",
+              "LegFeatureID": "N_leg",
+              "Role": "來源路肢接近端／進入核心的問題",
+              "Diagnoses": [
+                {
+                  "RuleID": "P_right",
+                  "ProblemID": "Other_right_crossing",
+                  "ProblemText": "右轉與同向續行路徑競合",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "7件圖證支持此路徑／配置關聯，其中4件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "N"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                      "LegIDs": [
+                        "N"
+                      ],
+                      "IndependentCrashCount": 7,
+                      "SceneEvidenceIDs": [
+                        "E0004",
+                        "E0007",
+                        "E0009",
+                        "E0017",
+                        "E0018",
+                        "E0019",
+                        "E0021"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0004",
+                      "E0007",
+                      "E0009",
+                      "E0017",
+                      "E0018",
+                      "E0019",
+                      "E0021"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 7,
+                    "DirectEvidenceCrashCount": 4,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "right_straight_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "N_inbound → S_outbound",
+                    "N_inbound → W_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "轉向起始點、各車種通路及分流配置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X05",
+                  "ProblemID": "Problem_09",
+                  "ProblemText": "快慢分流與右轉跨帶交織",
+                  "ProblemLabelFamily": "leg_problem.csv",
+                  "OtherExplanation": null,
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】7件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中7件的相應通行帶／時期子群。【圖證觀察】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【延伸推論】快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。【路肢歸屬】N，依既有GIS路肢；動線：N_inbound → S_outbound；N_inbound → W_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "7件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "N"
+                  ],
+                  "RequiredFacts": [
+                    "separated_outer_band"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+                      "ObservationID": "V3O002",
+                      "SceneEvidenceIDs": [
+                        "E0004"
+                      ],
+                      "LegIDs": [
+                        "N"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0004",
+                      "E0007",
+                      "E0009",
+                      "E0017",
+                      "E0018",
+                      "E0019",
+                      "E0021"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0004"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 7,
+                    "DirectEvidenceCrashCount": 4,
+                    "ReviewObservationID": "V3O002"
+                  },
+                  "AggregatePathContext": [
+                    "N_inbound → S_outbound",
+                    "N_inbound → W_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C02",
+                      "PrintedPages": "2-2；13-2；13-8",
+                      "PDFPages": [
+                        52,
+                        244,
+                        250
+                      ]
+                    },
+                    {
+                      "RuleID": "C04",
+                      "PrintedPages": "2-1～2-2",
+                      "PDFPages": [
+                        51,
+                        52
+                      ]
+                    }
+                  ],
+                  "BaseDiagnosisLogic": "【圖證觀察】圖示快慢通行空間及分隔端可辨，右轉曲線由內側越過外側慢車、機車或自行車續行帶。【可見路型】圖面橋面第3與機慢第4由分隔線區別，右轉曲線跨機慢帶才到W；航照可核對橋頭、平面分流、敦煌西口與原N/W/S分向，未把橋下平面道冒充同第4。 原圖明示東北格及其向西後向南的路線，與敦煌西行內側通行帶近接；航照校核東北角、E敦煌及承德N/S位置。格內起點沒有被既有GIS獨立劃作一般路肢。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】轉向完成前必須跨過外側續行路徑，形成可見的跨流交織，支持檢視快慢車道與轉向分流的配置。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持；路型條件僅適用於相應車道子群，不解釋本熱區所有事故。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。"
+                }
+              ],
+              "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。\n【整體熱區】7件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中7件的相應通行帶／時期子群。【圖證觀察】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【延伸推論】快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。【路肢歸屬】N，依既有GIS路肢；動線：N_inbound → S_outbound；N_inbound → W_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+              "DiagnosisConfidence": "Medium"
+            }
+          ],
+          "HotspotDiagnoses": [
+            {
+              "RuleID": "P_right",
+              "ProblemID": "Other_right_crossing",
+              "ProblemText": "右轉與同向續行路徑競合",
+              "ProblemLabelFamily": "Other",
+              "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+              "DiagnosisScope": "可見路徑衝突機制",
+              "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+              "DiagnosisConfidence": "Medium",
+              "ConfidenceReason": "7件圖證支持此路徑／配置關聯，其中4件無主要方向或相對位置候選標記；缺少動態因果量測。",
+              "TargetLegIDs": [
+                "N"
+              ],
+              "ObservedEvidence": [
+                {
+                  "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                  "LegIDs": [
+                    "N"
+                  ],
+                  "IndependentCrashCount": 7,
+                  "SceneEvidenceIDs": [
+                    "E0004",
+                    "E0007",
+                    "E0009",
+                    "E0017",
+                    "E0018",
+                    "E0019",
+                    "E0021"
+                  ],
+                  "SiteObservation": null
+                }
+              ],
+              "EvidenceBasis": {
+                "AuditFile": "case039_evidence_audit.json",
+                "SceneEvidenceIDs": [
+                  "E0004",
+                  "E0007",
+                  "E0009",
+                  "E0017",
+                  "E0018",
+                  "E0019",
+                  "E0021"
+                ],
+                "AerialEvidenceID": "AERIAL",
+                "IndependentCrashCount": 7,
+                "DirectEvidenceCrashCount": 4,
+                "SiteFactID": null
+              },
+              "RequiredFacts": [
+                "right_straight_conflict"
+              ],
+              "AggregatePathContext": [
+                "N_inbound → S_outbound",
+                "N_inbound → W_outbound"
+              ],
+              "ObservedRoadwayContext": [],
+              "NextEvidence": "轉向起始點、各車種通路及分流配置",
+              "DiagnosisTier": "ObservedConflictOrV2Geometry",
+              "ConfirmedCause": null
+            },
+            {
+              "RuleID": "X05",
+              "ProblemID": "Problem_09",
+              "ProblemText": "快慢分流與右轉跨帶交織",
+              "ProblemLabelFamily": "leg_problem.csv",
+              "OtherExplanation": null,
+              "DiagnosisTier": "ExtendedDesignHypothesis",
+              "DiagnosisStatus": "圖證支持的可能配置問題",
+              "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+              "DiagnosisLogic": "【整體熱區】7件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中7件的相應通行帶／時期子群。【圖證觀察】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【延伸推論】快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。【路肢歸屬】N，依既有GIS路肢；動線：N_inbound → S_outbound；N_inbound → W_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+              "DiagnosisConfidence": "Medium",
+              "ConfidenceReason": "7件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "N"
+              ],
+              "RequiredFacts": [
+                "separated_outer_band"
+              ],
+              "ObservedEvidence": [
+                {
+                  "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+                  "ObservationID": "V3O002",
+                  "SceneEvidenceIDs": [
+                    "E0004"
+                  ],
+                  "LegIDs": [
+                    "N"
+                  ]
+                }
+              ],
+              "EvidenceBasis": {
+                "AuditFile": "case039_evidence_audit.json",
+                "DesignReviewFile": "case039_design_review.json",
+                "SceneEvidenceIDs": [
+                  "E0004",
+                  "E0007",
+                  "E0009",
+                  "E0017",
+                  "E0018",
+                  "E0019",
+                  "E0021"
+                ],
+                "FacilitySceneEvidenceIDs": [
+                  "E0004"
+                ],
+                "AerialEvidenceID": "AERIAL",
+                "IndependentCrashCount": 7,
+                "DirectEvidenceCrashCount": 4,
+                "ReviewObservationID": "V3O002"
+              },
+              "AggregatePathContext": [
+                "N_inbound → S_outbound",
+                "N_inbound → W_outbound"
+              ],
+              "ObservedRoadwayContext": [
+                "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。"
+              ],
+              "CounterEvidenceOrAlternatives": [
+                "尚未排除號誌、間隙、車種及個別操作因素"
+              ],
+              "NextEvidence": "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+              "ManualReferences": [
+                {
+                  "RuleID": "C02",
+                  "PrintedPages": "2-2；13-2；13-8",
+                  "PDFPages": [
+                    52,
+                    244,
+                    250
+                  ]
+                },
+                {
+                  "RuleID": "C04",
+                  "PrintedPages": "2-1～2-2",
+                  "PDFPages": [
+                    51,
+                    52
+                  ]
+                }
+              ],
+              "BaseDiagnosisLogic": "【圖證觀察】圖示快慢通行空間及分隔端可辨，右轉曲線由內側越過外側慢車、機車或自行車續行帶。【可見路型】圖面橋面第3與機慢第4由分隔線區別，右轉曲線跨機慢帶才到W；航照可核對橋頭、平面分流、敦煌西口與原N/W/S分向，未把橋下平面道冒充同第4。 原圖明示東北格及其向西後向南的路線，與敦煌西行內側通行帶近接；航照校核東北角、E敦煌及承德N/S位置。格內起點沒有被既有GIS獨立劃作一般路肢。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】轉向完成前必須跨過外側續行路徑，形成可見的跨流交織，支持檢視快慢車道與轉向分流的配置。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持；路型條件僅適用於相應車道子群，不解釋本熱區所有事故。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。"
+            }
+          ],
+          "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】N_inbound → S_outbound；N_inbound → W_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】N為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由7件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。\n【整體熱區】7件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中7件的相應通行帶／時期子群。【圖證觀察】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【延伸推論】快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。【路肢歸屬】N，依既有GIS路肢；動線：N_inbound → S_outbound；N_inbound → W_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+          "DiagnosisConfidence": "Medium",
+          "EvidenceLimitations": "範圍為航照對照錨點的示意包絡；同主分類且行向／道路層次相容、群內最大兩點距離35m時合併。35m是分群參數，非精度或法規標準；車道與接觸差異保留子型。事故去重，各熱區件數不可直接相加作總事故。",
+          "RuleEvaluation": {
+            "AppliedRules": [
+              "P_right",
+              "R_Problem_09"
+            ],
+            "UnmetFacilityRules": [
+              {
+                "RuleID": "R_Problem_01",
+                "MissingFacts": [
+                  "axis_offset"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_02",
+                "MissingFacts": [
+                  "shared_left_marking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_03",
+                "MissingFacts": [
+                  "left_offset_visibility"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_04",
+                "MissingFacts": [
+                  "left_wait_blocking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_05",
+                "MissingFacts": [
+                  "left_radius_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_06",
+                "MissingFacts": [
+                  "left_queue_spillback"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_07",
+                "MissingFacts": [
+                  "short_left_taper"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_08",
+                "MissingFacts": [
+                  "shared_right_marking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_10",
+                "MissingFacts": [
+                  "right_radius_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_11",
+                "MissingFacts": [
+                  "wide_parallel_space"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_12",
+                "MissingFacts": [
+                  "near_lane_drop"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_13",
+                "MissingFacts": [
+                  "lane_count_mismatch"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_14",
+                "MissingFacts": [
+                  "lane_connection_shift"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_15",
+                "MissingFacts": [
+                  "mixed_band_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_16",
+                "MissingFacts": [
+                  "median_gap_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_17",
+                "MissingFacts": [
+                  "waiting_box_mixing"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_18",
+                "MissingFacts": [
+                  "waiting_box_path_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_19",
+                "MissingFacts": [
+                  "long_crosswalk_exposure"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_20",
+                "MissingFacts": [
+                  "parking_near_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_21",
+                "MissingFacts": [
+                  "parking_activity_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_22",
+                "MissingFacts": [
+                  "bus_stop_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_23",
+                "MissingFacts": [
+                  "turn_ban_guidance_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_24",
+                "MissingFacts": [
+                  "left_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_25",
+                "MissingFacts": [
+                  "right_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_26",
+                "MissingFacts": [
+                  "through_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_27",
+                "MissingFacts": [
+                  "stopline_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_28",
+                "MissingFacts": [
+                  "advance_guidance_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_29",
+                "MissingFacts": [
+                  "channelization_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_30",
+                "MissingFacts": [
+                  "channelization_faded"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_31",
+                "MissingFacts": [
+                  "crosswalk_turn_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_32",
+                "MissingFacts": [
+                  "crosswalk_faded"
+                ]
+              }
+            ]
+          },
+          "RelativePositionCode": "spatial_main_class_merged",
+          "RelativeConfigurations": {
+            "同源，較內側轉向路徑跨外側續行路徑": 5,
+            "同源路徑，左右通行位置未明": 2
+          },
+          "DirectEvidenceCrashCount": 4,
+          "CandidateSourceCrashCount": 3,
+          "EvidenceAuditFile": "case039_evidence_audit.json",
+          "DiagnosticLegIDs": [
+            "N"
+          ],
+          "Subpatterns": [
+            {
+              "Lanes": [
+                "橋面3",
+                "橋面4機慢"
+              ],
+              "SymbolID": "S15",
+              "UniqueCrashCount": 2
+            },
+            {
+              "Lanes": [
+                "橋面2",
+                "橋面4機慢"
+              ],
+              "SymbolID": "S15",
+              "UniqueCrashCount": 3
+            },
+            {
+              "Lanes": [
+                "不詳",
+                "圖示機慢帶，編號未明"
+              ],
+              "SymbolID": "S15",
+              "UniqueCrashCount": 1
+            },
+            {
+              "Lanes": [
+                "不詳",
+                "機慢帶圖示"
+              ],
+              "SymbolID": "S15",
+              "UniqueCrashCount": 1
+            }
+          ],
+          "CauseAssessments": [
+            {
+              "AssessmentID": "H2_C01",
+              "ReferenceRuleID": "C01",
+              "CollisionSubtype": "右轉側撞／同向直行與右轉",
+              "CandidateCause": "右轉車未提前靠右",
+              "ReferenceMechanism": "右轉軌跡橫越外側直行車流",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向"
+              ],
+              "NextEvidence": "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "2-1",
+                "PDFPages": [
+                  51
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H2_C02",
+              "ReferenceRuleID": "C02",
+              "CollisionSubtype": "右轉側撞／同向直行與右轉",
+              "CandidateCause": "近路口車種分流或路側設施妨礙右轉靠右",
+              "ReferenceMechanism": "機車道、機慢車優先道、慢車道、公車停靠區或停車格可能使轉向車無法提前靠右",
+              "Status": "PartialGeometryEvidence",
+              "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "N"
+              ],
+              "SupportedObservations": [
+                {
+                  "ObservationID": "V3O002",
+                  "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+                  "SceneEvidenceIDs": [
+                    "E0004"
+                  ]
+                }
+              ],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立"
+              ],
+              "NextEvidence": "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【仍須查證】完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "Low",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "2-2；13-2；13-8",
+                "PDFPages": [
+                  52,
+                  244,
+                  250
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [
+                  "E0004"
+                ],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H2_C03",
+              "ReferenceRuleID": "C03",
+              "CollisionSubtype": "右轉側撞／停等起步",
+              "CandidateCause": "機車停等位置未依行向分流",
+              "ReferenceMechanism": "欲直行或兩段左轉機車停在右轉車外側，起步路徑交叉",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定"
+              ],
+              "NextEvidence": "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "1-28；2-2",
+                "PDFPages": [
+                  48,
+                  52
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H2_C04",
+              "ReferenceRuleID": "C04",
+              "CollisionSubtype": "右轉側撞／快慢實體分隔",
+              "CandidateCause": "快慢車道共用時相且快車道仍有右轉車流",
+              "ReferenceMechanism": "快車道右轉橫越同時放行的慢車道直行車流",
+              "Status": "PartialGeometryEvidence",
+              "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "N"
+              ],
+              "SupportedObservations": [
+                {
+                  "ObservationID": "V3O002",
+                  "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+                  "SceneEvidenceIDs": [
+                    "E0004"
+                  ]
+                }
+              ],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查"
+              ],
+              "NextEvidence": "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。【仍須查證】快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "Low",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "2-1～2-2",
+                "PDFPages": [
+                  51,
+                  52
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [
+                  "E0004"
+                ],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H2_C05",
+              "ReferenceRuleID": "C05",
+              "CollisionSubtype": "右轉側撞／汽機車或機機衝突",
+              "CandidateCause": "轉彎者未注意外側或後方直行機車",
+              "ReferenceMechanism": "未能及時辨識直行車，轉彎路徑與其相交",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證"
+              ],
+              "NextEvidence": "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "1-28",
+                "PDFPages": [
+                  48
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H2_C28",
+              "ReferenceRuleID": "C28",
+              "CollisionSubtype": "追撞／左轉追撞／右轉追撞",
+              "CandidateCause": "轉向車減速或停等，與後方直行車產生速差",
+              "ReferenceMechanism": "後車未及煞停而撞上轉向車尾",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "前車轉向意圖與減速、車道功能、後車車速及跟車距離"
+              ],
+              "NextEvidence": "前車轉向意圖與減速、車道功能、後車車速及跟車距離",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】前車轉向意圖與減速、車道功能、後車車速及跟車距離；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "6-1",
+                "PDFPages": [
+                  159
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            }
+          ],
+          "DesignDecisionTrace": [],
+          "ExtensionReviewObservations": [
+            "V3O002"
+          ],
+          "ExtensionRuleAudit": [
+            {
+              "RuleID": "X04",
+              "ObservationID": "V3O002",
+              "MissingFacts": [
+                "shared_right"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 7,
+              "Fired": false
+            },
+            {
+              "RuleID": "X05",
+              "ObservationID": "V3O002",
+              "MissingFacts": [],
+              "BlockingFacts": [],
+              "EligibleContactCount": 7,
+              "Fired": true
+            },
+            {
+              "RuleID": "X06",
+              "ObservationID": "V3O002",
+              "MissingFacts": [
+                "construction_forced_inner"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 1,
+              "Fired": false
+            },
+            {
+              "RuleID": "X07",
+              "ObservationID": "V3O002",
+              "MissingFacts": [
+                "core_entry_crossing"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 1,
+              "Fired": false
+            }
+          ],
+          "ExtendedDiagnosisCount": 1,
+          "ExtendedInferenceMethod": "候選肇因 → 必要圖證 → 反證／未知 → 子群機制 → 原GIS路肢 → 待查與信心"
+        },
+        {
+          "Hotspot": "H3",
+          "HotspotName": "右轉與同向直行車碰撞／3",
+          "DiagnosisUnit": "Hotspot",
+          "MainClassID": "MC07",
+          "MainClass": "右轉與同向直行車碰撞",
+          "FineSymbolIDs": [
+            "S14",
+            "S15"
+          ],
+          "CaseCount": 3,
+          "ContactEventCount": 3,
+          "Status": "RepeatedPattern",
+          "Observation": "3件不同事故、3筆接觸紀錄疊合；主分類「右轉與同向直行車碰撞」，實際來源／受納行向相容且位於相鄰衝突區。內外側車道、前後／旁側接觸及部分未明的位置不再分成相近的多個同類熱區。細分類：右轉側撞、右轉追撞。",
+          "RelativePosition": "同一衝突片區；相對位置及車道起始差異保留為子型：同源、同一通行帶內的轉向／旁側關係（3筆）",
+          "Directions": [
+            {
+              "FromLegID": "S",
+              "ToLegID": "N",
+              "FromCarriagewayFeatureID": "S_inbound",
+              "ToCarriagewayFeatureID": "N_outbound",
+              "Lane": "5",
+              "MovementScope": "across_core",
+              "Direction": "S_leg__TO__N_leg",
+              "FromLegFeatureID": "S_leg",
+              "ToLegFeatureID": "N_leg",
+              "IncomingBearingDeg": 18.6,
+              "OutgoingBearingDeg": 16.1,
+              "Diagnoses": [
+                {
+                  "RuleID": "P_right",
+                  "ProblemID": "Other_right_crossing",
+                  "ProblemText": "右轉與同向續行路徑競合",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】S_inbound → E_outbound；S_inbound → N_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】S為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "3件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "S"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                      "LegIDs": [
+                        "S"
+                      ],
+                      "IndependentCrashCount": 3,
+                      "SceneEvidenceIDs": [
+                        "E0011",
+                        "E0012",
+                        "E0015"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0011",
+                      "E0012",
+                      "E0015"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 3,
+                    "DirectEvidenceCrashCount": 2,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "right_straight_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "S_inbound → E_outbound",
+                    "S_inbound → N_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "轉向起始點、各車種通路及分流配置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X04",
+                  "ProblemID": "Problem_08",
+                  "ProblemText": "右轉未分離（已確認直右共用帶）",
+                  "ProblemLabelFamily": "leg_problem.csv",
+                  "OtherExplanation": null,
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】3件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中3件的相應通行帶／時期子群。【圖證觀察】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【延伸推論】轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。【路肢歸屬】S，依既有GIS路肢；動線：S_inbound → E_outbound；S_inbound → N_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "3件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "S"
+                  ],
+                  "RequiredFacts": [
+                    "shared_right"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                      "ObservationID": "V3O003",
+                      "SceneEvidenceIDs": [
+                        "E0012"
+                      ],
+                      "LegIDs": [
+                        "S"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0011",
+                      "E0012",
+                      "E0015"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0012"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 3,
+                    "DirectEvidenceCrashCount": 2,
+                    "ReviewObservationID": "V3O003"
+                  },
+                  "AggregatePathContext": [
+                    "S_inbound → E_outbound",
+                    "S_inbound → N_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C01",
+                      "PrintedPages": "2-1",
+                      "PDFPages": [
+                        51
+                      ]
+                    },
+                    {
+                      "RuleID": "C03",
+                      "PrintedPages": "1-28；2-2",
+                      "PDFPages": [
+                        48,
+                        52
+                      ]
+                    },
+                    {
+                      "RuleID": "C28",
+                      "PrintedPages": "6-1",
+                      "PDFPages": [
+                        159
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "FromLegID": "S",
+              "ToLegID": "E",
+              "FromCarriagewayFeatureID": "S_inbound",
+              "ToCarriagewayFeatureID": "E_outbound",
+              "Lane": "5",
+              "MovementScope": "across_core",
+              "Direction": "S_leg__TO__E_leg",
+              "FromLegFeatureID": "S_leg",
+              "ToLegFeatureID": "E_leg",
+              "IncomingBearingDeg": 18.6,
+              "OutgoingBearingDeg": 105.0,
+              "Diagnoses": [
+                {
+                  "RuleID": "P_right",
+                  "ProblemID": "Other_right_crossing",
+                  "ProblemText": "右轉與同向續行路徑競合",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】S_inbound → E_outbound；S_inbound → N_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】S為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "3件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "S"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                      "LegIDs": [
+                        "S"
+                      ],
+                      "IndependentCrashCount": 3,
+                      "SceneEvidenceIDs": [
+                        "E0011",
+                        "E0012",
+                        "E0015"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0011",
+                      "E0012",
+                      "E0015"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 3,
+                    "DirectEvidenceCrashCount": 2,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "right_straight_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "S_inbound → E_outbound",
+                    "S_inbound → N_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "轉向起始點、各車種通路及分流配置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X04",
+                  "ProblemID": "Problem_08",
+                  "ProblemText": "右轉未分離（已確認直右共用帶）",
+                  "ProblemLabelFamily": "leg_problem.csv",
+                  "OtherExplanation": null,
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】3件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中3件的相應通行帶／時期子群。【圖證觀察】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【延伸推論】轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。【路肢歸屬】S，依既有GIS路肢；動線：S_inbound → E_outbound；S_inbound → N_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "3件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "S"
+                  ],
+                  "RequiredFacts": [
+                    "shared_right"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                      "ObservationID": "V3O003",
+                      "SceneEvidenceIDs": [
+                        "E0012"
+                      ],
+                      "LegIDs": [
+                        "S"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0011",
+                      "E0012",
+                      "E0015"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0012"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 3,
+                    "DirectEvidenceCrashCount": 2,
+                    "ReviewObservationID": "V3O003"
+                  },
+                  "AggregatePathContext": [
+                    "S_inbound → E_outbound",
+                    "S_inbound → N_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C01",
+                      "PrintedPages": "2-1",
+                      "PDFPages": [
+                        51
+                      ]
+                    },
+                    {
+                      "RuleID": "C03",
+                      "PrintedPages": "1-28；2-2",
+                      "PDFPages": [
+                        48,
+                        52
+                      ]
+                    },
+                    {
+                      "RuleID": "C28",
+                      "PrintedPages": "6-1",
+                      "PDFPages": [
+                        159
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "LegDiagnoses": [
+            {
+              "LegID": "S",
+              "LegFeatureID": "S_leg",
+              "Role": "來源路肢接近端／進入核心的問題",
+              "Diagnoses": [
+                {
+                  "RuleID": "P_right",
+                  "ProblemID": "Other_right_crossing",
+                  "ProblemText": "右轉與同向續行路徑競合",
+                  "ProblemLabelFamily": "Other",
+                  "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+                  "DiagnosisScope": "可見路徑衝突機制",
+                  "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】S_inbound → E_outbound；S_inbound → N_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】S為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "3件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+                  "TargetLegIDs": [
+                    "S"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                      "LegIDs": [
+                        "S"
+                      ],
+                      "IndependentCrashCount": 3,
+                      "SceneEvidenceIDs": [
+                        "E0011",
+                        "E0012",
+                        "E0015"
+                      ],
+                      "SiteObservation": null
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "SceneEvidenceIDs": [
+                      "E0011",
+                      "E0012",
+                      "E0015"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 3,
+                    "DirectEvidenceCrashCount": 2,
+                    "SiteFactID": null
+                  },
+                  "RequiredFacts": [
+                    "right_straight_conflict"
+                  ],
+                  "AggregatePathContext": [
+                    "S_inbound → E_outbound",
+                    "S_inbound → N_outbound"
+                  ],
+                  "ObservedRoadwayContext": [],
+                  "NextEvidence": "轉向起始點、各車種通路及分流配置",
+                  "DiagnosisTier": "ObservedConflictOrV2Geometry",
+                  "ConfirmedCause": null
+                },
+                {
+                  "RuleID": "X04",
+                  "ProblemID": "Problem_08",
+                  "ProblemText": "右轉未分離（已確認直右共用帶）",
+                  "ProblemLabelFamily": "leg_problem.csv",
+                  "OtherExplanation": null,
+                  "DiagnosisTier": "ExtendedDesignHypothesis",
+                  "DiagnosisStatus": "圖證支持的可能配置問題",
+                  "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+                  "DiagnosisLogic": "【整體熱區】3件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中3件的相應通行帶／時期子群。【圖證觀察】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【延伸推論】轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。【路肢歸屬】S，依既有GIS路肢；動線：S_inbound → E_outbound；S_inbound → N_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+                  "DiagnosisConfidence": "Medium",
+                  "ConfidenceReason": "3件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+                  "ConfirmedCause": null,
+                  "TargetLegIDs": [
+                    "S"
+                  ],
+                  "RequiredFacts": [
+                    "shared_right"
+                  ],
+                  "ObservedEvidence": [
+                    {
+                      "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                      "ObservationID": "V3O003",
+                      "SceneEvidenceIDs": [
+                        "E0012"
+                      ],
+                      "LegIDs": [
+                        "S"
+                      ]
+                    }
+                  ],
+                  "EvidenceBasis": {
+                    "AuditFile": "case039_evidence_audit.json",
+                    "DesignReviewFile": "case039_design_review.json",
+                    "SceneEvidenceIDs": [
+                      "E0011",
+                      "E0012",
+                      "E0015"
+                    ],
+                    "FacilitySceneEvidenceIDs": [
+                      "E0012"
+                    ],
+                    "AerialEvidenceID": "AERIAL",
+                    "IndependentCrashCount": 3,
+                    "DirectEvidenceCrashCount": 2,
+                    "ReviewObservationID": "V3O003"
+                  },
+                  "AggregatePathContext": [
+                    "S_inbound → E_outbound",
+                    "S_inbound → N_outbound"
+                  ],
+                  "ObservedRoadwayContext": [
+                    "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。"
+                  ],
+                  "CounterEvidenceOrAlternatives": [
+                    "尚未排除號誌、間隙、車種及個別操作因素"
+                  ],
+                  "NextEvidence": "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。",
+                  "ManualReferences": [
+                    {
+                      "RuleID": "C01",
+                      "PrintedPages": "2-1",
+                      "PDFPages": [
+                        51
+                      ]
+                    },
+                    {
+                      "RuleID": "C03",
+                      "PrintedPages": "1-28；2-2",
+                      "PDFPages": [
+                        48,
+                        52
+                      ]
+                    },
+                    {
+                      "RuleID": "C28",
+                      "PrintedPages": "6-1",
+                      "PDFPages": [
+                        159
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】S_inbound → E_outbound；S_inbound → N_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】S為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。\n【整體熱區】3件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中3件的相應通行帶／時期子群。【圖證觀察】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【延伸推論】轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。【路肢歸屬】S，依既有GIS路肢；動線：S_inbound → E_outbound；S_inbound → N_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+              "DiagnosisConfidence": "Medium"
+            }
+          ],
+          "HotspotDiagnoses": [
+            {
+              "RuleID": "P_right",
+              "ProblemID": "Other_right_crossing",
+              "ProblemText": "右轉與同向續行路徑競合",
+              "ProblemLabelFamily": "Other",
+              "OtherExplanation": "以Other保存圖證直接支持的空間衝突；未以碰撞型態推定未觀察到的設施缺失。",
+              "DiagnosisScope": "可見路徑衝突機制",
+              "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】S_inbound → E_outbound；S_inbound → N_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】S為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。",
+              "DiagnosisConfidence": "Medium",
+              "ConfidenceReason": "3件圖證支持此路徑／配置關聯，其中2件無主要方向或相對位置候選標記；缺少動態因果量測。",
+              "TargetLegIDs": [
+                "S"
+              ],
+              "ObservedEvidence": [
+                {
+                  "Observation": "右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。",
+                  "LegIDs": [
+                    "S"
+                  ],
+                  "IndependentCrashCount": 3,
+                  "SceneEvidenceIDs": [
+                    "E0011",
+                    "E0012",
+                    "E0015"
+                  ],
+                  "SiteObservation": null
+                }
+              ],
+              "EvidenceBasis": {
+                "AuditFile": "case039_evidence_audit.json",
+                "SceneEvidenceIDs": [
+                  "E0011",
+                  "E0012",
+                  "E0015"
+                ],
+                "AerialEvidenceID": "AERIAL",
+                "IndependentCrashCount": 3,
+                "DirectEvidenceCrashCount": 2,
+                "SiteFactID": null
+              },
+              "RequiredFacts": [
+                "right_straight_conflict"
+              ],
+              "AggregatePathContext": [
+                "S_inbound → E_outbound",
+                "S_inbound → N_outbound"
+              ],
+              "ObservedRoadwayContext": [],
+              "NextEvidence": "轉向起始點、各車種通路及分流配置",
+              "DiagnosisTier": "ObservedConflictOrV2Geometry",
+              "ConfirmedCause": null
+            },
+            {
+              "RuleID": "X04",
+              "ProblemID": "Problem_08",
+              "ProblemText": "右轉未分離（已確認直右共用帶）",
+              "ProblemLabelFamily": "leg_problem.csv",
+              "OtherExplanation": null,
+              "DiagnosisTier": "ExtendedDesignHypothesis",
+              "DiagnosisStatus": "圖證支持的可能配置問題",
+              "DiagnosisScope": "相應車道／時期子群；不是已確認肇因",
+              "DiagnosisLogic": "【整體熱區】3件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中3件的相應通行帶／時期子群。【圖證觀察】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【延伸推論】轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。【路肢歸屬】S，依既有GIS路肢；動線：S_inbound → E_outbound；S_inbound → N_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+              "DiagnosisConfidence": "Medium",
+              "ConfidenceReason": "3件不同事故的對應路徑，設施觀察另由明列原圖索引支持；缺動態因果驗證。",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "S"
+              ],
+              "RequiredFacts": [
+                "shared_right"
+              ],
+              "ObservedEvidence": [
+                {
+                  "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                  "ObservationID": "V3O003",
+                  "SceneEvidenceIDs": [
+                    "E0012"
+                  ],
+                  "LegIDs": [
+                    "S"
+                  ]
+                }
+              ],
+              "EvidenceBasis": {
+                "AuditFile": "case039_evidence_audit.json",
+                "DesignReviewFile": "case039_design_review.json",
+                "SceneEvidenceIDs": [
+                  "E0011",
+                  "E0012",
+                  "E0015"
+                ],
+                "FacilitySceneEvidenceIDs": [
+                  "E0012"
+                ],
+                "AerialEvidenceID": "AERIAL",
+                "IndependentCrashCount": 3,
+                "DirectEvidenceCrashCount": 2,
+                "ReviewObservationID": "V3O003"
+              },
+              "AggregatePathContext": [
+                "S_inbound → E_outbound",
+                "S_inbound → N_outbound"
+              ],
+              "ObservedRoadwayContext": [
+                "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。"
+              ],
+              "CounterEvidenceOrAlternatives": [
+                "尚未排除號誌、間隙、車種及個別操作因素"
+              ],
+              "NextEvidence": "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。",
+              "ManualReferences": [
+                {
+                  "RuleID": "C01",
+                  "PrintedPages": "2-1",
+                  "PDFPages": [
+                    51
+                  ]
+                },
+                {
+                  "RuleID": "C03",
+                  "PrintedPages": "1-28；2-2",
+                  "PDFPages": [
+                    48,
+                    52
+                  ]
+                },
+                {
+                  "RuleID": "C28",
+                  "PrintedPages": "6-1",
+                  "PDFPages": [
+                    159
+                  ]
+                }
+              ]
+            }
+          ],
+          "DiagnosisLogic": "【圖證觀察】右轉曲線與同源續行箭頭在同一轉角區交會；內側跨外側、同帶旁側及前後接觸保留為子型。【疊合行向】S_inbound → E_outbound；S_inbound → N_outbound【推論鏈】右轉掃掠從接近通行帶分離時使用續行路徑的部分空間，形成直右競合；同一轉角的車道起始差異不再各自建立熱區。【路肢歸屬】S為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。\n【整體熱區】3件事故疊合形成右轉與同向直行車碰撞熱區，本項僅適用其中3件的相應通行帶／時期子群。【圖證觀察】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【延伸推論】轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。【路肢歸屬】S，依既有GIS路肢；動線：S_inbound → E_outbound；S_inbound → N_outbound。【替代解釋】實際間隙、號誌放行、駕駛行為及其他車流仍可影響碰撞；現有圖證未排除。【必要查證】逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。【信心界限】設施觀察來自圖面，因果關聯未確認；航照未保證同事故日期，不認定時制不足或視距不符標準。",
+          "DiagnosisConfidence": "Medium",
+          "EvidenceLimitations": "範圍為航照對照錨點的示意包絡；同主分類且行向／道路層次相容、群內最大兩點距離35m時合併。35m是分群參數，非精度或法規標準；車道與接觸差異保留子型。事故去重，各熱區件數不可直接相加作總事故。",
+          "RuleEvaluation": {
+            "AppliedRules": [
+              "P_right"
+            ],
+            "UnmetFacilityRules": [
+              {
+                "RuleID": "R_Problem_01",
+                "MissingFacts": [
+                  "axis_offset"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_02",
+                "MissingFacts": [
+                  "shared_left_marking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_03",
+                "MissingFacts": [
+                  "left_offset_visibility"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_04",
+                "MissingFacts": [
+                  "left_wait_blocking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_05",
+                "MissingFacts": [
+                  "left_radius_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_06",
+                "MissingFacts": [
+                  "left_queue_spillback"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_07",
+                "MissingFacts": [
+                  "short_left_taper"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_08",
+                "MissingFacts": [
+                  "shared_right_marking"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_09",
+                "MissingFacts": [
+                  "right_cross_slow"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_10",
+                "MissingFacts": [
+                  "right_radius_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_11",
+                "MissingFacts": [
+                  "wide_parallel_space"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_12",
+                "MissingFacts": [
+                  "near_lane_drop"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_13",
+                "MissingFacts": [
+                  "lane_count_mismatch"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_14",
+                "MissingFacts": [
+                  "lane_connection_shift"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_15",
+                "MissingFacts": [
+                  "mixed_band_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_16",
+                "MissingFacts": [
+                  "median_gap_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_17",
+                "MissingFacts": [
+                  "waiting_box_mixing"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_18",
+                "MissingFacts": [
+                  "waiting_box_path_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_19",
+                "MissingFacts": [
+                  "long_crosswalk_exposure"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_20",
+                "MissingFacts": [
+                  "parking_near_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_21",
+                "MissingFacts": [
+                  "parking_activity_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_22",
+                "MissingFacts": [
+                  "bus_stop_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_23",
+                "MissingFacts": [
+                  "turn_ban_guidance_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_24",
+                "MissingFacts": [
+                  "left_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_25",
+                "MissingFacts": [
+                  "right_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_26",
+                "MissingFacts": [
+                  "through_guide_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_27",
+                "MissingFacts": [
+                  "stopline_conflict"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_28",
+                "MissingFacts": [
+                  "advance_guidance_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_29",
+                "MissingFacts": [
+                  "channelization_gap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_30",
+                "MissingFacts": [
+                  "channelization_faded"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_31",
+                "MissingFacts": [
+                  "crosswalk_turn_overlap"
+                ]
+              },
+              {
+                "RuleID": "R_Problem_32",
+                "MissingFacts": [
+                  "crosswalk_faded"
+                ]
+              }
+            ]
+          },
+          "RelativePositionCode": "spatial_main_class_merged",
+          "RelativeConfigurations": {
+            "同源、同一通行帶內的轉向／旁側關係": 3
+          },
+          "DirectEvidenceCrashCount": 2,
+          "CandidateSourceCrashCount": 1,
+          "EvidenceAuditFile": "case039_evidence_audit.json",
+          "DiagnosticLegIDs": [
+            "S"
+          ],
+          "Subpatterns": [
+            {
+              "Lanes": [
+                "5",
+                "5"
+              ],
+              "SymbolID": "S15",
+              "UniqueCrashCount": 1
+            },
+            {
+              "Lanes": [
+                "5",
+                "5圖示同外側帶"
+              ],
+              "SymbolID": "S15",
+              "UniqueCrashCount": 1
+            },
+            {
+              "Lanes": [
+                "5",
+                "5"
+              ],
+              "SymbolID": "S14",
+              "UniqueCrashCount": 1
+            }
+          ],
+          "CauseAssessments": [
+            {
+              "AssessmentID": "H3_C01",
+              "ReferenceRuleID": "C01",
+              "CollisionSubtype": "右轉側撞／同向直行與右轉",
+              "CandidateCause": "右轉車未提前靠右",
+              "ReferenceMechanism": "右轉軌跡橫越外側直行車流",
+              "Status": "PartialGeometryEvidence",
+              "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "S"
+              ],
+              "SupportedObservations": [
+                {
+                  "ObservationID": "V3O003",
+                  "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                  "SceneEvidenceIDs": [
+                    "E0012"
+                  ]
+                }
+              ],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向"
+              ],
+              "NextEvidence": "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【仍須查證】同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "Low",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "2-1",
+                "PDFPages": [
+                  51
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [
+                  "E0012"
+                ],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H3_C02",
+              "ReferenceRuleID": "C02",
+              "CollisionSubtype": "右轉側撞／同向直行與右轉",
+              "CandidateCause": "近路口車種分流或路側設施妨礙右轉靠右",
+              "ReferenceMechanism": "機車道、機慢車優先道、慢車道、公車停靠區或停車格可能使轉向車無法提前靠右",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立"
+              ],
+              "NextEvidence": "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "2-2；13-2；13-8",
+                "PDFPages": [
+                  52,
+                  244,
+                  250
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H3_C03",
+              "ReferenceRuleID": "C03",
+              "CollisionSubtype": "右轉側撞／停等起步",
+              "CandidateCause": "機車停等位置未依行向分流",
+              "ReferenceMechanism": "欲直行或兩段左轉機車停在右轉車外側，起步路徑交叉",
+              "Status": "PartialGeometryEvidence",
+              "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "S"
+              ],
+              "SupportedObservations": [
+                {
+                  "ObservationID": "V3O003",
+                  "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                  "SceneEvidenceIDs": [
+                    "E0012"
+                  ]
+                }
+              ],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定"
+              ],
+              "NextEvidence": "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【仍須查證】停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "Low",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "1-28；2-2",
+                "PDFPages": [
+                  48,
+                  52
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [
+                  "E0012"
+                ],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H3_C04",
+              "ReferenceRuleID": "C04",
+              "CollisionSubtype": "右轉側撞／快慢實體分隔",
+              "CandidateCause": "快慢車道共用時相且快車道仍有右轉車流",
+              "ReferenceMechanism": "快車道右轉橫越同時放行的慢車道直行車流",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查"
+              ],
+              "NextEvidence": "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "2-1～2-2",
+                "PDFPages": [
+                  51,
+                  52
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H3_C05",
+              "ReferenceRuleID": "C05",
+              "CollisionSubtype": "右轉側撞／汽機車或機機衝突",
+              "CandidateCause": "轉彎者未注意外側或後方直行機車",
+              "ReferenceMechanism": "未能及時辨識直行車，轉彎路徑與其相交",
+              "Status": "NeedsEvidence",
+              "StatusLabel": "尚待圖證／動態資料，不列缺失",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [],
+              "SupportedObservations": [],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證"
+              ],
+              "NextEvidence": "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "NotAssessed",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "1-28",
+                "PDFPages": [
+                  48
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [],
+                "AerialEvidenceID": "AERIAL"
+              }
+            },
+            {
+              "AssessmentID": "H3_C28",
+              "ReferenceRuleID": "C28",
+              "CollisionSubtype": "追撞／左轉追撞／右轉追撞",
+              "CandidateCause": "轉向車減速或停等，與後方直行車產生速差",
+              "ReferenceMechanism": "後車未及煞停而撞上轉向車尾",
+              "Status": "PartialGeometryEvidence",
+              "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+              "ConfirmedCause": null,
+              "TargetLegIDs": [
+                "S"
+              ],
+              "SupportedObservations": [
+                {
+                  "ObservationID": "V3O003",
+                  "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+                  "SceneEvidenceIDs": [
+                    "E0012"
+                  ]
+                }
+              ],
+              "CounterEvidence": [],
+              "UnknownEvidence": [
+                "前車轉向意圖與減速、車道功能、後車車速及跟車距離"
+              ],
+              "NextEvidence": "前車轉向意圖與減速、車道功能、後車車速及跟車距離",
+              "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【可見部分】S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。【仍須查證】前車轉向意圖與減速、車道功能、後車車速及跟車距離；因此不把手冊候選原因當作已確認事故肇因。",
+              "DiagnosisConfidence": "Low",
+              "Source": {
+                "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+                "PrintedPages": "6-1",
+                "PDFPages": [
+                  159
+                ],
+                "SourceLevel": "通則"
+              },
+              "EvidenceBasis": {
+                "SceneEvidenceIDs": [
+                  "E0012"
+                ],
+                "AerialEvidenceID": "AERIAL"
+              }
+            }
+          ],
+          "DesignDecisionTrace": [],
+          "ExtensionReviewObservations": [
+            "V3O003"
+          ],
+          "ExtensionRuleAudit": [
+            {
+              "RuleID": "X04",
+              "ObservationID": "V3O003",
+              "MissingFacts": [],
+              "BlockingFacts": [],
+              "EligibleContactCount": 3,
+              "Fired": true
+            },
+            {
+              "RuleID": "X05",
+              "ObservationID": "V3O003",
+              "MissingFacts": [
+                "separated_outer_band"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 3,
+              "Fired": false
+            },
+            {
+              "RuleID": "X06",
+              "ObservationID": "V3O003",
+              "MissingFacts": [
+                "construction_forced_inner"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 1,
+              "Fired": false
+            },
+            {
+              "RuleID": "X07",
+              "ObservationID": "V3O003",
+              "MissingFacts": [
+                "core_entry_crossing"
+              ],
+              "BlockingFacts": [],
+              "EligibleContactCount": 1,
+              "Fired": false
+            }
+          ],
+          "ExtendedDiagnosisCount": 1,
+          "ExtendedInferenceMethod": "候選肇因 → 必要圖證 → 反證／未知 → 子群機制 → 原GIS路肢 → 待查與信心"
+        }
+      ]
+    }
+  ],
+  "KnowledgeBase": {
+    "Rules": "../inference_rules/inference_rules.json",
+    "RulesSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "Taxonomy": "../inference_rules/collision_main_classes.json",
+    "CaseAnswerLookup": false,
+    "ExpertDiagnosisFilesReadDuringInference": false,
+    "UnseenCaseAccuracyClaim": false
+  },
+  "Limitations": [
+    "來源為既有逐圖事實之重新推論，不宣稱本輪重看全部影像。",
+    "源圖未畫出設施不等於現地不存在；航照與事故時間可能不同。",
+    "候選與靜態因果限制保留，信心不是校準機率。"
+  ],
+  "CauseReferenceFile": "../inference_rules/collision_cause_reference/collision_causes.json",
+  "ConfirmedCausePolicy": "所有肇因未經動態驗證，ConfirmedCause維持null；診斷分圖示機制與圖證支持的配置假說。"
+}

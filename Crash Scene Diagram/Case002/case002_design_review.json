@@ -1,0 +1,102 @@
+{
+  "CaseID": "case002",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "wide_parallel_band": true
+      },
+      "Observation": "同一第5車道標直右箭頭，寬5.8m、鄰第4為3.1m，停等框與轉角路徑可辨。",
+      "SceneEvidenceIDs": [
+        "E0028"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0028",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case002\\CCA121355_001_01.png",
+          "SHA256": "7767d93c2d2abe87123132ceb4b604ae3babe560e22edeb58526d4e049cbe573",
+          "EventID": "CCA121355_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "左轉與西南角待轉區起步動線相交；E入口上游車道箭頭不足以辨專用左轉功能，偏心狀態未知。",
+      "SceneEvidenceIDs": [
+        "E0001"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0001",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case002\\CCA111260_001_01.png",
+          "SHA256": "b32ab9111199b041cfca02e0f2e19a4a1deafa47af348763dc02ffc2826b24b0",
+          "EventID": "CCA111260_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O003",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {
+        "common_exit": true
+      },
+      "Observation": "兩來源轉入N受納方向；來源及出口的逐車道分配與各時相未齊，不能僅憑匯入相撞稱標線不清。",
+      "SceneEvidenceIDs": [
+        "E0027"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0027",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case002\\CCA120884_002_01.png",
+          "SHA256": "1d9f503403edc6ea9e911578dc2d9f26669404e24b57377e5c7582fa78405502",
+          "EventID": "CCA120884_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case002_士商路_承德路五段_通河東街二段\\orthophoto.png",
+    "SHA256": "7f3a40bcc330edb683ee2a471890b30d0ba69b6ab93a7f69ee04b5b8c92816f1",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case002_士商路_承德路五段_通河東街二段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0001",
+    "E0027",
+    "E0028"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

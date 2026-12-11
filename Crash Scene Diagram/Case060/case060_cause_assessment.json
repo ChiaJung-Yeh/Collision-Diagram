@@ -1,0 +1,267 @@
+{
+  "CaseID": "case060",
+  "Version": "v3",
+  "DiagnosisUnit": "整體熱區",
+  "Hotspots": [
+    {
+      "Hotspot": "H1",
+      "MainClassID": "MC07",
+      "CaseCount": 4,
+      "DesignDecisionTrace": [],
+      "CauseAssessments": [
+        {
+          "AssessmentID": "H1_C01",
+          "ReferenceRuleID": "C01",
+          "CollisionSubtype": "右轉側撞／同向直行與右轉",
+          "CandidateCause": "右轉車未提前靠右",
+          "ReferenceMechanism": "右轉軌跡橫越外側直行車流",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向"
+          ],
+          "NextEvidence": "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "2-1",
+            "PDFPages": [
+              51
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C02",
+          "ReferenceRuleID": "C02",
+          "CollisionSubtype": "右轉側撞／同向直行與右轉",
+          "CandidateCause": "近路口車種分流或路側設施妨礙右轉靠右",
+          "ReferenceMechanism": "機車道、機慢車優先道、慢車道、公車停靠區或停車格可能使轉向車無法提前靠右",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "S"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O001",
+              "Observation": "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。",
+              "SceneEvidenceIDs": [
+                "E0005"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立"
+          ],
+          "NextEvidence": "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。【仍須查證】完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "2-2；13-2；13-8",
+            "PDFPages": [
+              52,
+              244,
+              250
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0005"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C03",
+          "ReferenceRuleID": "C03",
+          "CollisionSubtype": "右轉側撞／停等起步",
+          "CandidateCause": "機車停等位置未依行向分流",
+          "ReferenceMechanism": "欲直行或兩段左轉機車停在右轉車外側，起步路徑交叉",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定"
+          ],
+          "NextEvidence": "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-28；2-2",
+            "PDFPages": [
+              48,
+              52
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C04",
+          "ReferenceRuleID": "C04",
+          "CollisionSubtype": "右轉側撞／快慢實體分隔",
+          "CandidateCause": "快慢車道共用時相且快車道仍有右轉車流",
+          "ReferenceMechanism": "快車道右轉橫越同時放行的慢車道直行車流",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "S"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O001",
+              "Observation": "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。",
+              "SceneEvidenceIDs": [
+                "E0005"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查"
+          ],
+          "NextEvidence": "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。【仍須查證】快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "2-1～2-2",
+            "PDFPages": [
+              51,
+              52
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0005"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C05",
+          "ReferenceRuleID": "C05",
+          "CollisionSubtype": "右轉側撞／汽機車或機機衝突",
+          "CandidateCause": "轉彎者未注意外側或後方直行機車",
+          "ReferenceMechanism": "未能及時辨識直行車，轉彎路徑與其相交",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證"
+          ],
+          "NextEvidence": "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-28",
+            "PDFPages": [
+              48
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C28",
+          "ReferenceRuleID": "C28",
+          "CollisionSubtype": "追撞／左轉追撞／右轉追撞",
+          "CandidateCause": "轉向車減速或停等，與後方直行車產生速差",
+          "ReferenceMechanism": "後車未及煞停而撞上轉向車尾",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "前車轉向意圖與減速、車道功能、後車車速及跟車距離"
+          ],
+          "NextEvidence": "前車轉向意圖與減速、車道功能、後車車速及跟車距離",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】前車轉向意圖與減速、車道功能、後車車速及跟車距離；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-1",
+            "PDFPages": [
+              159
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        }
+      ],
+      "ExtensionRuleAudit": [
+        {
+          "RuleID": "X04",
+          "ObservationID": "V3O001",
+          "MissingFacts": [
+            "shared_right"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 4,
+          "Fired": false
+        },
+        {
+          "RuleID": "X05",
+          "ObservationID": "V3O001",
+          "MissingFacts": [],
+          "BlockingFacts": [],
+          "EligibleContactCount": 4,
+          "Fired": true
+        },
+        {
+          "RuleID": "X06",
+          "ObservationID": "V3O001",
+          "MissingFacts": [],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": true
+        },
+        {
+          "RuleID": "X07",
+          "ObservationID": "V3O001",
+          "MissingFacts": [
+            "core_entry_crossing"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "CaseID": "case063",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "core_entry_crossing": true
+      },
+      "Observation": "W快車道第1、慢車道第2／3與右轉箭頭可辨；第2往待轉格路徑和近端第3通行空間交會，沒有上游預告可視距資料。",
+      "SceneEvidenceIDs": [
+        "E0002"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0002",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case063\\CHA039733_001_01.png",
+          "SHA256": "abf6709fd72eb4af5ec03b7f28145a3974da1da4e9950f22345f66f76ec23e4a",
+          "EventID": "CHA039733_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\orthophoto.png",
+    "SHA256": "1f0f484f5bf12ed7962dd4ca3cb71cb63be001ded379466538f060efc094d8ec",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0002"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

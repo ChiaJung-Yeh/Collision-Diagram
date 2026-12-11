@@ -1,0 +1,51 @@
+{
+  "CaseID": "case053",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "S",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true
+      },
+      "Observation": "S塔城內側直左、外側直右，左轉與對向續行交會；另一側長安巷口錯開不混成相同入口。",
+      "SceneEvidenceIDs": [
+        "E0010"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0010",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case053\\C5A072648_001_01.png",
+          "SHA256": "0c203cb8fccda3d7402f8b17f0d866bb8a093662e55eadab378f823c7282a44f",
+          "EventID": "C5A072648_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\orthophoto.png",
+    "SHA256": "c974752642b3eec1778c005d8d027c97fa012e552905966138ef9f31cb2e6e33",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0010"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

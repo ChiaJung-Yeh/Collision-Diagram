@@ -1,0 +1,15 @@
+{
+  "ReferenceDirectory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Knowledge Base\\collision_cause_reference",
+  "Files": [
+    {
+      "Name": "collision_causes.html",
+      "SHA256": "98fc8917b65bc8dfcf0b8129e84284569bcfa2cbfffe6538516226b03684437e"
+    },
+    {
+      "Name": "collision_causes.json",
+      "SHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e"
+    }
+  ],
+  "ReadAllRules": 41,
+  "ReferenceTreatment": "候選肇因與必要證據；不把參考假說當作個案觀察"
+}

@@ -1,0 +1,58 @@
+{
+  "CaseID": "case038",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "exclusive_left": true,
+        "protected_phase_caption": true
+      },
+      "Observation": "W另有第1左轉專用帶，第4至5有停等框；熱區為外側前後接觸，不能因內側設施推論外側追撞肇因。",
+      "SceneEvidenceIDs": [
+        "E0005",
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0005",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case038\\CIA070164_001_01.png",
+          "SHA256": "33e59fc8ade7046f9f32c697b9ca55998e4d97bf39b7fd8af8f7f00ffff91738",
+          "EventID": "CIA070164_primary"
+        },
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case038\\CIA074607_002_01.png",
+          "SHA256": "3f79251165029fa633504f4c1d1a8a26392785d4879e4381abc874b0864923a3",
+          "EventID": "CIA074607_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\orthophoto.png",
+    "SHA256": "4d2820239ad6b463775cec436567f6d9a588b5b2eceadbc04259c9bfbf1512a6",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0005",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

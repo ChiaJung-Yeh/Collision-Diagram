@@ -1,0 +1,2 @@
+﻿Hotspot,MainClass,LegID,ProblemID,ProblemText,RuleID,DiagnosisTier,DiagnosisLogic,DiagnosisConfidence,NextEvidence
+H1,左轉穿越側撞,W,Other_left_gap,左轉穿越與對向續行共用核心,P_left_opposed,ObservedConflictOrV2Geometry,【圖證觀察】左轉、迴轉或分岔橫越曲線穿過對向續行通行帶，圖示接觸位於交叉處。【疊合行向】E_inbound → W_outbound；W_inbound → N_outbound【推論鏈】橫越路徑與對向續行路徑在核心共用空間，形成穿越衝突；這一交會本身不足證明缺左轉時相、視線被遮或違反號誌。【路肢歸屬】W為此問題的直接作用路肢；其他僅作路徑背景。【證據範圍】本項由3件不同事故的圖示接觸／路徑支持，這是可觀察的衝突機制，未證實共同設施缺陷。【推論界限】現場圖／航照僅支持路徑與空間關聯；未量得車速、車距、視距或燈號時序，不據此認定駕駛心理、號誌不足或肇責。,Medium,各方向時制、左轉等待位置及視距

@@ -1,0 +1,662 @@
+{
+  "Version": "EXPERT_ABSTRACTION_IMAGE_GROUNDED_SPATIAL_MERGE_2.1",
+  "Rules": [
+    {
+      "RuleID": "R_Problem_01",
+      "ProblemID": "Problem_01",
+      "ProblemText": "道路路肢歪斜",
+      "RequiredFacts": [
+        "axis_offset"
+      ],
+      "EvidenceRequirement": "入口及出口軸線可核對不對正，續行必須橫移",
+      "Mechanism": "路肢不對正使續行車流產生側向修正需求",
+      "NextEvidence": "量測進出口軸線、導引及實際軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 3,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_02",
+      "ProblemID": "Problem_02",
+      "ProblemText": "缺乏左轉專用道",
+      "RequiredFacts": [
+        "shared_left_marking"
+      ],
+      "EvidenceRequirement": "同一入口可辨直左共用箭頭，且左轉與直行共享該通行帶",
+      "Mechanism": "左轉準備或等待與直行共享空間，路徑預期可能不同",
+      "NextEvidence": "核對完整車道功能及左轉停等錄影",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 35,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_03",
+      "ProblemID": "Problem_03",
+      "ProblemText": "左轉彎車道無偏心設計",
+      "RequiredFacts": [
+        "left_offset_visibility"
+      ],
+      "EvidenceRequirement": "左轉停等位置無偏心且觀察視線確受對向等待車遮擋",
+      "Mechanism": "對向左轉等待車可能遮擋續行車視距",
+      "NextEvidence": "駕駛眼高視距與左轉等待位置",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 16,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_04",
+      "ProblemID": "Problem_04",
+      "ProblemText": "左彎待轉區位置不當",
+      "RequiredFacts": [
+        "left_wait_blocking"
+      ],
+      "EvidenceRequirement": "左彎待轉格位置及排隊方向可辨且反覆阻塞或侵入衝突路徑",
+      "Mechanism": "待轉格位置可能壓縮等待及通行空間",
+      "NextEvidence": "待轉格尺寸、排隊與掃掠軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_05",
+      "ProblemID": "Problem_05",
+      "ProblemText": "左轉彎半徑過大",
+      "RequiredFacts": [
+        "left_radius_overlap"
+      ],
+      "EvidenceRequirement": "可量核左轉曲率及出口偏移，並見軌跡侵入相鄰通行帶",
+      "Mechanism": "左轉掃掠範圍可能增加出口交織",
+      "NextEvidence": "測繪半徑、車種及掃掠範圍",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 2,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_06",
+      "ProblemID": "Problem_06",
+      "ProblemText": "左轉車道儲車空間不足",
+      "RequiredFacts": [
+        "left_queue_spillback"
+      ],
+      "EvidenceRequirement": "左轉儲車段及車隊超出範圍均有影像",
+      "Mechanism": "左轉車隊溢出可阻礙直行並引發換道",
+      "NextEvidence": "尖峰排隊長度與儲車長度",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_07",
+      "ProblemID": "Problem_07",
+      "ProblemText": "左轉車道漸變段不足",
+      "RequiredFacts": [
+        "short_left_taper"
+      ],
+      "EvidenceRequirement": "可辨左轉新增車道起點及漸變段，換道集中在其附近",
+      "Mechanism": "車道功能轉換留給選道的空間可能不足",
+      "NextEvidence": "測繪漸變長度與上游軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_08",
+      "ProblemID": "Problem_08",
+      "ProblemText": "右轉未分離",
+      "RequiredFacts": [
+        "shared_right_marking"
+      ],
+      "EvidenceRequirement": "圖示同一接近通行帶同時有直行和右轉功能，熱區為直右衝突",
+      "Mechanism": "直行與右轉共用接近空間，轉向分離處可能形成競合",
+      "NextEvidence": "車道功能、分流配置與直右軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 10,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_09",
+      "ProblemID": "Problem_09",
+      "ProblemText": "右轉車道與慢車道交織",
+      "RequiredFacts": [
+        "right_cross_slow"
+      ],
+      "EvidenceRequirement": "可辨右轉路徑由快車通行帶跨越外側慢車／自行車／機車通路",
+      "Mechanism": "右轉必經外側續行通路，產生跨流交織需求",
+      "NextEvidence": "各車種分向軌跡及分隔端配置",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 11,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_10",
+      "ProblemID": "Problem_10",
+      "ProblemText": "右轉彎半徑過大",
+      "RequiredFacts": [
+        "right_radius_overlap"
+      ],
+      "EvidenceRequirement": "可量核右轉半徑及轉向掃掠侵入",
+      "Mechanism": "較大掃掠可能擴大右轉與續行的交會範圍",
+      "NextEvidence": "測繪半徑及轉彎速度",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_11",
+      "ProblemID": "Problem_11",
+      "ProblemText": "車道過寬",
+      "RequiredFacts": [
+        "wide_parallel_space"
+      ],
+      "EvidenceRequirement": "現場圖有寬度標示、鄰車道比較及同帶並行／側向競合",
+      "Mechanism": "相對寬共用空間容許不同橫向位置，可能降低路徑可預期性",
+      "NextEvidence": "複測寬度及車種並行位置；不作法規超標判定",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 4,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_12",
+      "ProblemID": "Problem_12",
+      "ProblemText": "近路口處車道數突縮減",
+      "RequiredFacts": [
+        "near_lane_drop"
+      ],
+      "EvidenceRequirement": "同一近端有可核對車道終止，換道集中於終止附近",
+      "Mechanism": "近端車道消失形成集中匯流需求",
+      "NextEvidence": "車道終止位置及匯流軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 2,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_13",
+      "ProblemID": "Problem_13",
+      "ProblemText": "上下游車道數不一致",
+      "RequiredFacts": [
+        "lane_count_mismatch"
+      ],
+      "EvidenceRequirement": "同一續行對向兩端的有效車道數可完整核對不一致",
+      "Mechanism": "續行通過路口後需分配到不同數量通行帶",
+      "NextEvidence": "事故時期車道數及分配方式",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 5,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_14",
+      "ProblemID": "Problem_14",
+      "ProblemText": "上下游車道銜接不良",
+      "RequiredFacts": [
+        "lane_connection_shift"
+      ],
+      "EvidenceRequirement": "特定入口車道與受納車道無直接對接且可見橫移軌跡",
+      "Mechanism": "接續不直接使車輛在核心重新選道或橫移",
+      "NextEvidence": "逐車道配準及續行軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 7,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_15",
+      "ProblemID": "Problem_15",
+      "ProblemText": "機車、汽車、慢車道混流不清楚",
+      "RequiredFacts": [
+        "mixed_band_conflict"
+      ],
+      "EvidenceRequirement": "明示快慢／汽機車共用或分隔轉換且熱區涉及其交織",
+      "Mechanism": "不同車種或功能在同一通行空間形成路徑競合",
+      "NextEvidence": "分車種軌跡及帶狀空間使用",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 17,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_16",
+      "ProblemID": "Problem_16",
+      "ProblemText": "中央分隔設計不足或不連續",
+      "RequiredFacts": [
+        "median_gap_conflict"
+      ],
+      "EvidenceRequirement": "可辨分隔中斷位置及與之相關的跨越衝突",
+      "Mechanism": "分隔端點附近可能出現未明確分流的跨越需求",
+      "NextEvidence": "事故時分隔端及跨越使用情形",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_17",
+      "ProblemID": "Problem_17",
+      "ProblemText": "機車停等區分流不明確",
+      "RequiredFacts": [
+        "waiting_box_mixing"
+      ],
+      "EvidenceRequirement": "可辨停等框功能與不同轉向起步路徑混用，不能只憑有框",
+      "Mechanism": "停等區不同動向起步時可能互相穿越",
+      "NextEvidence": "停止與起步軌跡、功能標示",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 6,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_18",
+      "ProblemID": "Problem_18",
+      "ProblemText": "機車待轉區位置不當",
+      "RequiredFacts": [
+        "waiting_box_path_conflict"
+      ],
+      "EvidenceRequirement": "待轉格位置可辨，進出掃掠與其他路徑交叉並有位置比較",
+      "Mechanism": "待轉格進出位置可能使機車跨越續行或轉向流",
+      "NextEvidence": "格位、進出軌跡與號誌分隔",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_19",
+      "ProblemID": "Problem_19",
+      "ProblemText": "行人穿越距離過長",
+      "RequiredFacts": [
+        "long_crosswalk_exposure"
+      ],
+      "EvidenceRequirement": "行穿線長度／跨越車道數可核對且涉及人車重複衝突",
+      "Mechanism": "穿越路程可能增加人車同處衝突區的時間",
+      "NextEvidence": "行走速度、庇護設施及通行時間",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_20",
+      "ProblemID": "Problem_20",
+      "ProblemText": "路邊停車格距路口過近",
+      "RequiredFacts": [
+        "parking_near_conflict"
+      ],
+      "EvidenceRequirement": "停車格與轉角／停止線位置及停車進出受阻軌跡可辨",
+      "Mechanism": "路邊停車進出或占用可能壓縮近端通路",
+      "NextEvidence": "停放活動、視距及與路口距離",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 3,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_21",
+      "ProblemID": "Problem_21",
+      "ProblemText": "路邊停車格過多",
+      "RequiredFacts": [
+        "parking_activity_conflict"
+      ],
+      "EvidenceRequirement": "連續停車配置與反覆進出活動均可見",
+      "Mechanism": "頻繁停靠進出可能增加相鄰通行干擾",
+      "NextEvidence": "停車周轉、軌跡及通路寬度",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_22",
+      "ProblemID": "Problem_22",
+      "ProblemText": "公車站位過近路口",
+      "RequiredFacts": [
+        "bus_stop_conflict"
+      ],
+      "EvidenceRequirement": "站位可定位且熱區含公車進出或停靠擾動",
+      "Mechanism": "近端停靠及離站換道可能干擾續行",
+      "NextEvidence": "站位距離、班次、停靠及離站軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 3,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_23",
+      "ProblemID": "Problem_23",
+      "ProblemText": "禁止左轉設計問題",
+      "RequiredFacts": [
+        "turn_ban_guidance_conflict"
+      ],
+      "EvidenceRequirement": "管制標誌條件、事故時段與上游引導範圍均已查明",
+      "Mechanism": "轉向限制與選道資訊配置可能造成近端調整",
+      "NextEvidence": "完整管制時段、車種及替代動線",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_24",
+      "ProblemID": "Problem_24",
+      "ProblemText": "左轉導引標線不足",
+      "RequiredFacts": [
+        "left_guide_gap"
+      ],
+      "EvidenceRequirement": "完整可見左轉區中導引中斷且軌跡因此競合",
+      "Mechanism": "左轉路徑辨識不足可能增加出口選道重疊",
+      "NextEvidence": "高解析事故時標線及軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_25",
+      "ProblemID": "Problem_25",
+      "ProblemText": "右轉導引標線不足",
+      "RequiredFacts": [
+        "right_guide_gap"
+      ],
+      "EvidenceRequirement": "完整可見右轉區中導引中斷且軌跡因此競合",
+      "Mechanism": "右轉路徑辨識不足可能增加轉向競合",
+      "NextEvidence": "高解析事故時標線及軌跡",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 6,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_26",
+      "ProblemID": "Problem_26",
+      "ProblemText": "路口行車導引線不足",
+      "RequiredFacts": [
+        "through_guide_gap"
+      ],
+      "EvidenceRequirement": "核心續行區完整可見導引中斷並存在接續橫移",
+      "Mechanism": "續行車道辨識不足可能增加路口內調整",
+      "NextEvidence": "高解析標線及逐車道配準",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 5,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_27",
+      "ProblemID": "Problem_27",
+      "ProblemText": "停止線位置或標示不當",
+      "RequiredFacts": [
+        "stopline_conflict"
+      ],
+      "EvidenceRequirement": "停止線與穿越道／衝突區相對位置及停等侵入均可核對",
+      "Mechanism": "停等位置可能干擾穿越或辨識",
+      "NextEvidence": "停止線位置與停等錄影",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_28",
+      "ProblemID": "Problem_28",
+      "ProblemText": "車道預告標線不足",
+      "RequiredFacts": [
+        "advance_guidance_gap"
+      ],
+      "EvidenceRequirement": "足夠上游範圍可見且缺少功能預告，換道集中於近端",
+      "Mechanism": "轉向資訊不足可能讓選道過晚",
+      "NextEvidence": "上游完整告示範圍及變換點",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 11,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_29",
+      "ProblemID": "Problem_29",
+      "ProblemText": "缺乏槽化或導流設計",
+      "RequiredFacts": [
+        "channelization_gap"
+      ],
+      "EvidenceRequirement": "完整核心可見且衝突流無清晰分向，不能由圖漏畫認定",
+      "Mechanism": "車流分向不明可能增加掃掠重疊",
+      "NextEvidence": "槽化邊界與車流使用",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 1,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_30",
+      "ProblemID": "Problem_30",
+      "ProblemText": "槽化線辨識不足",
+      "RequiredFacts": [
+        "channelization_faded"
+      ],
+      "EvidenceRequirement": "高解析照片確認槽化線磨損且與入侵相符",
+      "Mechanism": "邊界辨識不足可能降低禁止區可預期性",
+      "NextEvidence": "事故時照片及線標對比",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_31",
+      "ProblemID": "Problem_31",
+      "ProblemText": "行人穿越道線位置不佳",
+      "RequiredFacts": [
+        "crosswalk_turn_overlap"
+      ],
+      "EvidenceRequirement": "行穿線與轉向掃掠區相對位置可辨且反覆人車衝突",
+      "Mechanism": "轉彎與穿越路徑近接，時間及空間分隔值得檢視",
+      "NextEvidence": "行穿線位置、轉彎掃掠及人車時序",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "R_Problem_32",
+      "ProblemID": "Problem_32",
+      "ProblemText": "行穿線辨識不足",
+      "RequiredFacts": [
+        "crosswalk_faded"
+      ],
+      "EvidenceRequirement": "高解析照片確認行穿線辨識不足",
+      "Mechanism": "穿越位置辨識不足可能增加人車預期差異",
+      "NextEvidence": "事故時標線照片及照明",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "事故型態不是設施缺失的充分證據；未畫出不等於不存在；須在同路肢與同時期適用。",
+      "AbstractionSourceCount": 0,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_rear",
+      "ProblemID": "Other_longitudinal",
+      "ProblemText": "同向通行帶前後接觸",
+      "RequiredFacts": [
+        "rear_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "圖示前後通行位置發生縱向接觸；只能確認這一衝突機制，不能由追撞反推急煞、車距、反應或黃燈不足。",
+      "NextEvidence": "速度、車距、前車狀態與號誌錄影",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_lateral",
+      "ProblemID": "Other_lateral",
+      "ProblemText": "同向橫向路徑競合",
+      "RequiredFacts": [
+        "lateral_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "相鄰或橫移路徑反覆接近，可能涉及選道與旁側空間預期差異。",
+      "NextEvidence": "實際橫移點、旁側間距及車道功能",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_right",
+      "ProblemID": "Other_right_crossing",
+      "ProblemText": "右轉與同向續行路徑競合",
+      "RequiredFacts": [
+        "right_straight_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "右轉路徑與同向續行路徑共用或交叉，需檢視提前選道與轉向分離。",
+      "NextEvidence": "轉向起始點、各車種通路及分流配置",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_left_same",
+      "ProblemID": "Other_left_crossing",
+      "ProblemText": "左轉與同向續行路徑交織",
+      "RequiredFacts": [
+        "left_same_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "左轉準備路徑跨同向續行通行位置，可能造成選道與轉向預期差異。",
+      "NextEvidence": "左轉起始車道、直行功能及停等位置",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_left_opposed",
+      "ProblemID": "Other_left_gap",
+      "ProblemText": "左轉穿越與對向續行共用核心",
+      "RequiredFacts": [
+        "left_opposed_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "左轉或橫越路徑與對向續行反覆交會，產生穿越時機及可見性判斷需求；尚未證明欠缺保護時相或視距受阻。",
+      "NextEvidence": "各方向時制、左轉等待位置及視距",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_cross",
+      "ProblemID": "Other_crossing",
+      "ProblemText": "不同來源車流交叉使用核心",
+      "RequiredFacts": [
+        "cross_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "兩方向路徑反覆交叉，需查明通行先後及核心清空條件；不能單憑交叉撞認定全紅不足或闖紅燈。",
+      "NextEvidence": "事故時逐秒燈號、入區與離區時刻",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_merge",
+      "ProblemID": "Other_turn_merge",
+      "ProblemText": "不同轉向共用出口的選道競合",
+      "RequiredFacts": [
+        "turn_merge_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "轉向路徑共入受納通行帶，出口選道或掃掠可能重疊。",
+      "NextEvidence": "各轉向軌跡、出口車道分配與時制",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_wait",
+      "ProblemID": "Other_waiting_path",
+      "ProblemText": "核心待轉格進出與通行路徑交會",
+      "RequiredFacts": [
+        "core_waiting_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "待轉格進出路徑與續行或轉向近接，需查明格位、導引及起步先後；尚不足認定格位不當。",
+      "NextEvidence": "格位及進出軌跡與時制",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_ped",
+      "ProblemID": "Other_pedestrian",
+      "ProblemText": "轉向掃掠與行人穿越共用空間",
+      "RequiredFacts": [
+        "pedestrian_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "反覆人車交會顯示轉向與穿越分隔值得檢視；尚不足認定缺少行人時相。",
+      "NextEvidence": "人車軌跡、停讓位置與逐秒號誌",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_turn",
+      "ProblemID": "Other_turn_parallel",
+      "ProblemText": "同向轉彎路徑競合",
+      "RequiredFacts": [
+        "same_turn_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "共同轉向時路徑在相鄰位置交會，需檢視轉向車道功能及出口分配。",
+      "NextEvidence": "轉向掃掠及出口選道",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    },
+    {
+      "RuleID": "P_opposite",
+      "ProblemID": "Other_opposed",
+      "ProblemText": "對向通行路徑交會",
+      "RequiredFacts": [
+        "opposed_conflict"
+      ],
+      "EvidenceRequirement": "至少兩件獨立事故；同主分類、實際行向組合、相對位置及相鄰區域。",
+      "Mechanism": "相對通行路徑出現接觸，需核對分向邊界、橫向位移與實際占用。",
+      "NextEvidence": "行進軌跡、分向設施及占道原因",
+      "ConfidenceCeiling": "Medium",
+      "MustNotInfer": "保留其他解釋；碰撞機制不等於已確認肇因。",
+      "AbstractionSourceCount": null,
+      "EvidenceTraceRequired": true
+    }
+  ],
+  "CaseLookupForbidden": true,
+  "CaseIDsAndRespondentAnswersAbsent": true,
+  "Application": "必要觀察全部成立才輸出；未知不啟動。沒有設施證據時使用Other機制及待查項，不能以多數專家答案補值。",
+  "ConfidencePolicy": {
+    "High": "多源直接設施觀察及時間因果鏈均可核對，通常需要錄影／量測；本批靜態圖不授予高因果信心",
+    "Medium": "重複衝突、方向及路型支持可能機制，但缺動態時序或量測",
+    "Low": "候選、配準或方向／相對位置未明；不得當確認原因",
+    "Probability": "分類信心非校準機率"
+  },
+  "NoGeneralizationClaim": "這是全部資料的規則歸納與重推，不是未見案例盲測，也不是模型參數訓練。",
+  "HotspotMergePolicy": "hotspot_merge_policy.json",
+  "EvidenceApplication": "規則由hotspot_revision.py以現場路徑及已核對路型條件啟動；所有輸出問題必須有EvidenceBasis連到圖證稽核。單一細子型不另立重疊熱區，無問題證據路肢不列診斷。"
+}

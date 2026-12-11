@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "be431e3b4f3d2970a1d44372bce7691aa98cbc5ae4d56f3266af69db573b553c",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\road_legs.geojson",
+        "SHA256": "abb6c9f16b0024c0c750a36b81b34654347e0644569de3737e4a1af903e3ed12"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\directional_carriageways.geojson",
+        "SHA256": "535c92ce2bd8cb1cceedb536164a539c4c649f2f5418713493ca73bbead9678f"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\orthophoto.json",
+        "SHA256": "2124ebf3e31bb9907e010c34192c4692deacb75903f7848cdec492a063268631"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\orthophoto.png",
+        "SHA256": "daf24bef9d66754e580ef93bdb1dd4e036c55204e52ea07800b0c19bc4d209b0"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\intersection_core.geojson",
+        "SHA256": "5751f36374616e49fac89e412ae291576c64cd9876b0b22ad299184597b47891"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case004_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "32f1c2b06ff2081f4e6408f45d57c5871459bb6a37d05275220107fdc72cee0d",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\road_legs.geojson",
+      "SHA256": "abb6c9f16b0024c0c750a36b81b34654347e0644569de3737e4a1af903e3ed12"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\directional_carriageways.geojson",
+      "SHA256": "535c92ce2bd8cb1cceedb536164a539c4c649f2f5418713493ca73bbead9678f"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\orthophoto.json",
+      "SHA256": "2124ebf3e31bb9907e010c34192c4692deacb75903f7848cdec492a063268631"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\orthophoto.png",
+      "SHA256": "daf24bef9d66754e580ef93bdb1dd4e036c55204e52ea07800b0c19bc4d209b0"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\intersection_core.geojson",
+      "SHA256": "5751f36374616e49fac89e412ae291576c64cd9876b0b22ad299184597b47891"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "660d4312a81439b624dccbd3cde6b90fd929ed2282171c25b14253d0f7ac0857",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

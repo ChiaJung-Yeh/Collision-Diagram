@@ -1,0 +1,27 @@
+{
+  "Pass": true,
+  "EntryPage": "index.html",
+  "BackupDirectory": "G:\\Collision Diagram GenAI\\Analysis\\7_Crash Scene Diagram\\Collision Diagram",
+  "SourceDirectory": "G:\\Collision Diagram GenAI\\Analysis\\7_Crash Scene Diagram\\v3",
+  "CurrentCaseReports": 48,
+  "HistoricalCaseReports": 48,
+  "TotalHTMLPages": 100,
+  "HTMLLinksAndFragmentsChecked": 1772,
+  "DynamicEvidenceImageReferencesChecked": 1740,
+  "DynamicGlyphReferencesChecked": 1290,
+  "EvidenceButtonMappingsChecked": 1104,
+  "BrokenLinks": 0,
+  "OutsideBackupDependencies": 0,
+  "FailedBrowserPages": 0,
+  "HistoricalRelativePathsRepaired": true,
+  "HistoricalRulesLinkedToCorrectVersion": true,
+  "CurrentPublicReportsPreserved": true,
+  "AllOriginalSourceFilesUnchanged": true,
+  "SourceSnapshotFiles": 2778,
+  "CurrentCasesAndHistoryInteractiveVerified": true,
+  "Checks": [
+    "backup_link_validation.json",
+    "backup_browser_validation.json",
+    "backup_manifest.json"
+  ]
+}

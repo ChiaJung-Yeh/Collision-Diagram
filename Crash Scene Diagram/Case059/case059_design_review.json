@@ -1,0 +1,55 @@
+{
+  "CaseID": "case059",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "W同向前後接觸，另有左轉接觸及車道編號差異；追撞熱區與同案附加轉向紀錄不混為專用道缺失。",
+      "SceneEvidenceIDs": [
+        "E0001",
+        "E0013"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0001",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case059\\C5A065633_001_01.png",
+          "SHA256": "4a855dbfd1080b8b0445fd682e9f2fddac283daaafaea012d9118dd34bef8973",
+          "EventID": "C5A065633_primary"
+        },
+        {
+          "EvidenceID": "E0013",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case059\\C5A067705_001_01.png",
+          "SHA256": "99711b04a1114037953235f73671e786ed1e48ef092468b1a2551fe1d29518ba",
+          "EventID": "C5A067705_secondary_1"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\orthophoto.png",
+    "SHA256": "9c3338c5b50db5e16be5d80676e3c121220bb6234494bf4bda9ef9eabde60c3f",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0001",
+    "E0013"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

@@ -1,0 +1,885 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "N_inbound",
+      "properties": {
+        "feature_id": "N_inbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "N",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "inbound",
+        "direction_zh": "駛入路口",
+        "heading_deg": 179.5,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 N",
+        "area_m2": 356.81
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.53012326606434,
+              25.058104428688544
+            ],
+            [
+              121.53012335300444,
+              25.058097143647394
+            ],
+            [
+              121.53016090393065,
+              25.05809714364739
+            ],
+            [
+              121.53017699718474,
+              25.058097143647398
+            ],
+            [
+              121.5301971372752,
+              25.058097143647394
+            ],
+            [
+              121.53019311120343,
+              25.058542960820333
+            ],
+            [
+              121.53012341030964,
+              25.058541872193913
+            ],
+            [
+              121.53012341129994,
+              25.058541789214658
+            ],
+            [
+              121.53012335300444,
+              25.058541788236724
+            ],
+            [
+              121.53012335300444,
+              25.058111722184105
+            ],
+            [
+              121.5301285719654,
+              25.058109358311317
+            ],
+            [
+              121.53012863074537,
+              25.058104432915957
+            ],
+            [
+              121.53012335300444,
+              25.05810443291596
+            ],
+            [
+              121.53012326606434,
+              25.058104428688544
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "N_outbound",
+      "properties": {
+        "feature_id": "N_outbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "N",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "outbound",
+        "direction_zh": "駛離路口",
+        "heading_deg": 359.6,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 N",
+        "area_m2": 351.79
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.53021991252898,
+              25.05809714364739
+            ],
+            [
+              121.53023332357404,
+              25.05809714364739
+            ],
+            [
+              121.53027355670926,
+              25.05809714364739
+            ],
+            [
+              121.53027623891828,
+              25.05809714364739
+            ],
+            [
+              121.53027619565685,
+              25.058104432915965
+            ],
+            [
+              121.53027409315108,
+              25.058104432915965
+            ],
+            [
+              121.53027603875343,
+              25.05813087011027
+            ],
+            [
+              121.53027602261109,
+              25.058133589985907
+            ],
+            [
+              121.53027087450027,
+              25.058133589985907
+            ],
+            [
+              121.5302705018377,
+              25.058159921769224
+            ],
+            [
+              121.53026927442149,
+              25.058366733090985
+            ],
+            [
+              121.53027355670926,
+              25.058539358489252
+            ],
+            [
+              121.53026819229123,
+              25.05854421798415
+            ],
+            [
+              121.5301985208148,
+              25.058543049212236
+            ],
+            [
+              121.53020245464752,
+              25.05809714364739
+            ],
+            [
+              121.53020918369289,
+              25.058097143647387
+            ],
+            [
+              121.53021991252898,
+              25.05809714364739
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S_inbound",
+      "properties": {
+        "feature_id": "S_inbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "S",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "inbound",
+        "direction_zh": "駛入路口",
+        "heading_deg": 359.5,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 S",
+        "area_m2": 442.94
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.53027087450027,
+              25.057394942075778
+            ],
+            [
+              121.53027611644298,
+              25.05739731637173
+            ],
+            [
+              121.53027611299296,
+              25.05739765703022
+            ],
+            [
+              121.53027087450027,
+              25.057409520696012
+            ],
+            [
+              121.53027087450027,
+              25.057421669544897
+            ],
+            [
+              121.53027584699733,
+              25.05742392179711
+            ],
+            [
+              121.53027574637103,
+              25.05743385777143
+            ],
+            [
+              121.53027562373275,
+              25.057445967239033
+            ],
+            [
+              121.53027087450027,
+              25.057445967239023
+            ],
+            [
+              121.5302755172477,
+              25.057456481710563
+            ],
+            [
+              121.5302753984104,
+              25.057468215860734
+            ],
+            [
+              121.53027087450027,
+              25.057470264928362
+            ],
+            [
+              121.53027293687106,
+              25.057711271201875
+            ],
+            [
+              121.5302721198116,
+              25.05779194852541
+            ],
+            [
+              121.53026642423198,
+              25.057824625465962
+            ],
+            [
+              121.53026581843717,
+              25.057884442240585
+            ],
+            [
+              121.53027087450027,
+              25.057902762992246
+            ],
+            [
+              121.53026563289359,
+              25.05790276299225
+            ],
+            [
+              121.53026558367876,
+              25.05790762251238
+            ],
+            [
+              121.53027087450027,
+              25.05790762251238
+            ],
+            [
+              121.53027094829092,
+              25.057907625631216
+            ],
+            [
+              121.53027087450027,
+              25.057914911792228
+            ],
+            [
+              121.53024673461913,
+              25.057914911792228
+            ],
+            [
+              121.53019440900376,
+              25.057914911792228
+            ],
+            [
+              121.53019847739644,
+              25.057385222994654
+            ],
+            [
+              121.53027087450027,
+              25.057385222994654
+            ],
+            [
+              121.53027087450027,
+              25.057394942075778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "S_outbound",
+      "properties": {
+        "feature_id": "S_outbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "S",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "outbound",
+        "direction_zh": "駛離路口",
+        "heading_deg": 179.7,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 S",
+        "area_m2": 438.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.5301179885864,
+              25.057681654622193
+            ],
+            [
+              121.53011936561512,
+              25.057642984430707
+            ],
+            [
+              121.53011987057012,
+              25.05754326471052
+            ],
+            [
+              121.5301179885864,
+              25.057394942075774
+            ],
+            [
+              121.53012064601711,
+              25.057390127427848
+            ],
+            [
+              121.53012064624443,
+              25.057390082535306
+            ],
+            [
+              121.53012067079543,
+              25.057390082535306
+            ],
+            [
+              121.53015822172162,
+              25.057390082535306
+            ],
+            [
+              121.53016090393065,
+              25.057385222994654
+            ],
+            [
+              121.53019306789926,
+              25.057385222994654
+            ],
+            [
+              121.53018908966489,
+              25.057914911792228
+            ],
+            [
+              121.53012871742247,
+              25.057914911792228
+            ],
+            [
+              121.5301126241684,
+              25.05791491179222
+            ],
+            [
+              121.53011266107951,
+              25.05790762251239
+            ],
+            [
+              121.5301179885864,
+              25.05790762251238
+            ],
+            [
+              121.5301179885864,
+              25.057905192752347
+            ],
+            [
+              121.53011267338323,
+              25.057905192752344
+            ],
+            [
+              121.5301137567949,
+              25.057691238379707
+            ],
+            [
+              121.5301137567949,
+              25.057691238379707
+            ],
+            [
+              121.5301179885864,
+              25.057681654622193
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E_inbound",
+      "properties": {
+        "feature_id": "E_inbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "E",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "inbound",
+        "direction_zh": "駛入路口",
+        "heading_deg": 270.7,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 E",
+        "area_m2": 606.11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.53114795684813,
+              25.058063127055
+            ],
+            [
+              121.53114795684813,
+              25.058063174463754
+            ],
+            [
+              121.53114790399542,
+              25.058063174933153
+            ],
+            [
+              121.5311425924301,
+              25.05806798656878
+            ],
+            [
+              121.53108626604077,
+              25.05806555681192
+            ],
+            [
+              121.53077781200408,
+              25.05807041632559
+            ],
+            [
+              121.53075113666354,
+              25.058066698690077
+            ],
+            [
+              121.5307402079596,
+              25.058066795749706
+            ],
+            [
+              121.53073221445082,
+              25.05807041632559
+            ],
+            [
+              121.53070002794264,
+              25.058067986568776
+            ],
+            [
+              121.53069779497062,
+              25.058072032173698
+            ],
+            [
+              121.53057748256313,
+              25.058073100688212
+            ],
+            [
+              121.53034318998019,
+              25.058075181479595
+            ],
+            [
+              121.53034061193465,
+              25.05807284608236
+            ],
+            [
+              121.53034061193465,
+              25.058075204375648
+            ],
+            [
+              121.5303325653076,
+              25.05807527583908
+            ],
+            [
+              121.5303325653076,
+              25.058050978269712
+            ],
+            [
+              121.5303325653076,
+              25.058038829483223
+            ],
+            [
+              121.5303325653076,
+              25.058009578938506
+            ],
+            [
+              121.53114957516267,
+              25.05799888098311
+            ],
+            [
+              121.53115332126615,
+              25.05805826754103
+            ],
+            [
+              121.53114795684813,
+              25.058063127055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "E_outbound",
+      "properties": {
+        "feature_id": "E_outbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "E",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "outbound",
+        "direction_zh": "駛離路口",
+        "heading_deg": 91.0,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 E",
+        "area_m2": 610.49
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.5304933269205,
+              25.057938784577654
+            ],
+            [
+              121.53052624152305,
+              25.057938199936896
+            ],
+            [
+              121.53052836656569,
+              25.057934349869686
+            ],
+            [
+              121.53053338857406,
+              25.057933212535456
+            ],
+            [
+              121.53053338857406,
+              25.057933212535456
+            ],
+            [
+              121.5311401681258,
+              25.05792243470238
+            ],
+            [
+              121.53114543039321,
+              25.057927201685548
+            ],
+            [
+              121.53114795684813,
+              25.05792715680977
+            ],
+            [
+              121.53114795684813,
+              25.057929490350613
+            ],
+            [
+              121.53115332126615,
+              25.057934349869686
+            ],
+            [
+              121.53115332126615,
+              25.05797322601536
+            ],
+            [
+              121.53114795684813,
+              25.057973226015363
+            ],
+            [
+              121.53114910407575,
+              25.0579914128929
+            ],
+            [
+              121.5303325653076,
+              25.05800247656876
+            ],
+            [
+              121.5303325653076,
+              25.057936779629156
+            ],
+            [
+              121.53034060406137,
+              25.057936636841976
+            ],
+            [
+              121.53034061193465,
+              25.05793677962915
+            ],
+            [
+              121.5304933269205,
+              25.057938784577654
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "W_inbound",
+      "properties": {
+        "feature_id": "W_inbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "W",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "inbound",
+        "direction_zh": "駛入路口",
+        "heading_deg": 90.1,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 W",
+        "area_m2": 648.16
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.52923554182051,
+              25.05793677962915
+            ],
+            [
+              121.52923554182051,
+              25.057936764226596
+            ],
+            [
+              121.52948270587522,
+              25.05793605342987
+            ],
+            [
+              121.5294849872589,
+              25.057931920110175
+            ],
+            [
+              121.52958691120145,
+              25.057934349869686
+            ],
+            [
+              121.52963656531877,
+              25.05793075141591
+            ],
+            [
+              121.52983137903801,
+              25.057930191168747
+            ],
+            [
+              121.52983367443085,
+              25.057934349869686
+            ],
+            [
+              121.5300595705662,
+              25.05792953493336
+            ],
+            [
+              121.53006079289929,
+              25.057929531418157
+            ],
+            [
+              121.53006171520518,
+              25.05792952876579
+            ],
+            [
+              121.53006702661511,
+              25.057933377965885
+            ],
+            [
+              121.53006702661511,
+              25.057929513491178
+            ],
+            [
+              121.53007507324216,
+              25.057929490350617
+            ],
+            [
+              121.53007507324216,
+              25.05793920938857
+            ],
+            [
+              121.53007507324216,
+              25.058002294222938
+            ],
+            [
+              121.5292301774025,
+              25.05800125713104
+            ],
+            [
+              121.5292301774025,
+              25.057948928425763
+            ],
+            [
+              121.52923554182051,
+              25.05793677962915
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "W_outbound",
+      "properties": {
+        "feature_id": "W_outbound",
+        "junction_id": "Case026",
+        "kind": "directional_carriageway",
+        "leg_id": "W",
+        "method": "assistant_visual_guides_local_grabcut_geometry",
+        "review_status": "visual_draft_requires_review",
+        "source_layer": "PHOTO2024",
+        "qwen_used": false,
+        "source_image": "orthophoto.tif",
+        "direction": "outbound",
+        "direction_zh": "駛離路口",
+        "heading_deg": 269.8,
+        "heading_reference": "true_north_clockwise",
+        "heading_basis": "image_separator_and_visible_markings_or_right_hand_continuity_candidate",
+        "direction_status": "visual_direction_candidate",
+        "usage": "general",
+        "certainty": "medium_visual_draft",
+        "evidence": "民生東路與吉林路近直角；南北側窄、東西側較寬，分隔線依可見中央線。",
+        "road_name": "路肢 W",
+        "area_m2": 659.19
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.52923554182051,
+              25.058063127054993
+            ],
+            [
+              121.5292301774025,
+              25.05806069729804
+            ],
+            [
+              121.5292301774025,
+              25.058008368618133
+            ],
+            [
+              121.53007507324216,
+              25.058009761284314
+            ],
+            [
+              121.53007507324216,
+              25.058014531906622
+            ],
+            [
+              121.53007507324216,
+              25.058038829483223
+            ],
+            [
+              121.53007507324216,
+              25.05807284608236
+            ],
+            [
+              121.53007507324216,
+              25.05808256510895
+            ],
+            [
+              121.53006702661511,
+              25.058082518827877
+            ],
+            [
+              121.53006702661511,
+              25.058080135352377
+            ],
+            [
+              121.52965262532231,
+              25.05808013535238
+            ],
+            [
+              121.5294239207588,
+              25.058078819932415
+            ],
+            [
+              121.52937501668929,
+              25.058075275839073
+            ],
+            [
+              121.52923822402953,
+              25.058075275839077
+            ],
+            [
+              121.52923769711495,
+              25.058072889234882
+            ],
+            [
+              121.52923554182051,
+              25.05807287683847
+            ],
+            [
+              121.52923554182051,
+              25.058063127054993
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.61677211523053,
+          25.055166822562125
+        ]
+      },
+      "properties": {
+        "case_id": "CHA046410",
+        "event_id": "CHA046410_secondary_1",
+        "symbol_type": "左轉追撞",
+        "SymbolID": "S11",
+        "TemplateVariantID": "S11_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "C"
+        },
+        "ReferenceParty": "C",
+        "ReferenceHeadingFeatureID": "E_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          678,
+          636
+        ],
+        "SceneObservation": "C E第1西行因AB相撞閃避不及以前頭撞左轉A後尾。",
+        "review_note": "實A-C追加，非B-C，不作新事故。",
+        "ContactParties": [
+          "A",
+          "C"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "E",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "2前方左轉",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__S_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 276.1,
+            "OutgoingBearingDeg": 187.9
+          },
+          {
+            "ActorID": "C",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "1後方",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 276.1,
+            "OutgoingBearingDeg": 274.7
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case063\\CHA046410_001_01.png",
+        "SourceSHA256": "b89b043dc0d9d101422da1ca5c3d7f19dc9d598ecd0ec6f95c0958aef0fa76f1",
+        "EvidenceImage": "evidence/CHA046410_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.61677211523053,
+            25.055166822562125
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC06",
+        "MainClass": "左轉與同向直行車碰撞",
+        "reference_bearing_deg": 276.1,
+        "rotation_deg_cw": 186.1,
+        "rotation_deg_ccw": 173.9,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S11_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

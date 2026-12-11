@@ -1,0 +1,7 @@
+v3 推論規則
+
+主入口：inference_rules.html／inference_rules.json。包含41條原肇因參考、10條可操作延伸規則、43條v2抽象規則及證據政策。
+
+collision_cause_reference內原檔逐位元保留；reference_manifest.json記錄來源及雜湊。baseline_v2_*是v2的規則與說明快照。其餘主分類、合併政策、hypothesis_catalog及expert_corpus_audit沿用v2，僅作既有方法依據。
+
+本次各案以design_review的可見圖證查證，不以專家個案答案當作新答案。詳細操作見上層README.md。

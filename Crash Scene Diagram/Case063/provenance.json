@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "5dc973e75bb7f81b3ed153483988e576c40648c6b7479e1c6c49ba88cdb6dcc1",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\road_legs.geojson",
+        "SHA256": "40607ea31b7e66344adbac01c498347217480a7bdba890fcf7818192c33cdc4d"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\directional_carriageways.geojson",
+        "SHA256": "ff1665a314c59ac29657d7d66ce49a10598d580f8685e7c33e4dc854d7f1561c"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\orthophoto.json",
+        "SHA256": "d3011da9c9bc3ce280492c170906f0e494386af99eec685631f08d1c7bef727a"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\orthophoto.png",
+        "SHA256": "1f0f484f5bf12ed7962dd4ca3cb71cb63be001ded379466538f060efc094d8ec"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\intersection_core.geojson",
+        "SHA256": "f421faa46189e6004efd6e435bddae6dee441bfadd5501eb3b09879789a5320f"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case063_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "e91a9bbe5bba65fd1dab97de8e47cce3571a7034629064eb55825445ad651099",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\road_legs.geojson",
+      "SHA256": "40607ea31b7e66344adbac01c498347217480a7bdba890fcf7818192c33cdc4d"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\directional_carriageways.geojson",
+      "SHA256": "ff1665a314c59ac29657d7d66ce49a10598d580f8685e7c33e4dc854d7f1561c"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\orthophoto.json",
+      "SHA256": "d3011da9c9bc3ce280492c170906f0e494386af99eec685631f08d1c7bef727a"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\orthophoto.png",
+      "SHA256": "1f0f484f5bf12ed7962dd4ca3cb71cb63be001ded379466538f060efc094d8ec"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\intersection_core.geojson",
+      "SHA256": "f421faa46189e6004efd6e435bddae6dee441bfadd5501eb3b09879789a5320f"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "cb5a098ff56b0dfe1919c8e6704f99b2884bf2207fc17d30fb4991675d941bb7",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

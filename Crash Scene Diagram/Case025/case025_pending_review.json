@@ -1,0 +1,647 @@
+{
+  "CaseID": "case025",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [
+    {
+      "ProblemKey": "left_shared:E",
+      "PossibleProblem": "直左共用配置可能干擾轉向準備與續行",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H2"
+      ],
+      "RelatedLegIDs": [
+        "E"
+      ],
+      "Reasons": [
+        "左轉準備與直行通行共用已確認的接近帶，等待或選道不能在此帶內完全分離；轉向車再穿越同向／對向通路，可能使轉向準備與穿越衝突串聯。此為共用功能與熱區的可能關聯，未證實左轉停等或暴露時間增加。"
+      ],
+      "AvailableEvidence": [
+        "E近端內側直左共用，外側直右；左轉曲線穿過對向多條續行路徑。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+      ],
+      "ManualChecks": [
+        "核對所述共用車道的合法行向、左轉等待與選道位置，觀察是否與續行車互相干擾。",
+        "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+      ],
+      "RequiredData": [
+        "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+      ],
+      "ConfidenceLevels": [
+        "Medium"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H2:DIAGNOSIS:1",
+          "Hotspot": "H2",
+          "LegIDs": [
+            "E"
+          ],
+          "RuleID": "X01"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0010"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H2",
+          "LegID": "E",
+          "Clues": [
+            "E近端內側直左共用，外側直右；左轉曲線穿過對向多條續行路徑。"
+          ],
+          "InferenceBasis": [
+            "左轉準備與直行通行共用已確認的接近帶，等待或選道不能在此帶內完全分離；轉向車再穿越同向／對向通路，可能使轉向準備與穿越衝突串聯。此為共用功能與熱區的可能關聯，未證實左轉停等或暴露時間增加。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+          ],
+          "ManualChecks": [
+            "核對所述共用車道的合法行向、左轉等待與選道位置，觀察是否與續行車互相干擾。",
+            "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0010"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0009",
+            "E0010",
+            "E0014"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O002",
+              "SiteFactID": null,
+              "LegID": "E",
+              "DerivedRuleID": "X01",
+              "PositiveFacts": [
+                "shared_left"
+              ],
+              "Observation": "E近端內側直左共用，外側直右；左轉曲線穿過對向多條續行路徑。",
+              "FacilitySceneEvidenceIDs": [
+                "E0010"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0009",
+                "E0010",
+                "E0014"
+              ],
+              "SourceKey": "H2:DIAGNOSIS:1",
+              "LaneScope": [
+                "1"
+              ],
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X01"
+          ],
+          "IndependentCrashCounts": [
+            3
+          ]
+        }
+      ],
+      "PendingID": "P001",
+      "Confidence": "Medium"
+    },
+    {
+      "ProblemKey": "left_shared:N",
+      "PossibleProblem": "直左共用配置可能干擾轉向準備與續行",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H4"
+      ],
+      "RelatedLegIDs": [
+        "N"
+      ],
+      "Reasons": [
+        "左轉準備與直行通行共用已確認的接近帶，等待或選道不能在此帶內完全分離；轉向車再穿越同向／對向通路，可能使轉向準備與穿越衝突串聯。此為共用功能與熱區的可能關聯，未證實左轉停等或暴露時間增加。"
+      ],
+      "AvailableEvidence": [
+        "N內側有直左箭頭、外側續行位置；右轉衝突起點在較內通行位置，不能由此認定所有車種可於同一位置合法轉向。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+      ],
+      "ManualChecks": [
+        "核對所述共用車道的合法行向、左轉等待與選道位置，觀察是否與續行車互相干擾。",
+        "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+      ],
+      "RequiredData": [
+        "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+      ],
+      "ConfidenceLevels": [
+        "Low"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H4:DIAGNOSIS:1",
+          "Hotspot": "H4",
+          "LegIDs": [
+            "N"
+          ],
+          "RuleID": "X01"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0001",
+        "E0013"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H4",
+          "LegID": "N",
+          "Clues": [
+            "N內側有直左箭頭、外側續行位置；右轉衝突起點在較內通行位置，不能由此認定所有車種可於同一位置合法轉向。"
+          ],
+          "InferenceBasis": [
+            "左轉準備與直行通行共用已確認的接近帶，等待或選道不能在此帶內完全分離；轉向車再穿越同向／對向通路，可能使轉向準備與穿越衝突串聯。此為共用功能與熱區的可能關聯，未證實左轉停等或暴露時間增加。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+          ],
+          "ManualChecks": [
+            "核對所述共用車道的合法行向、左轉等待與選道位置，觀察是否與續行車互相干擾。",
+            "核對事故年車道配置、左轉合法條件、排隊與等待位置；比較分設左轉帶及其儲車長度的可行性。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0001",
+            "E0013"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0013"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "N",
+              "DerivedRuleID": "X01",
+              "PositiveFacts": [
+                "shared_left"
+              ],
+              "Observation": "N內側有直左箭頭、外側續行位置；右轉衝突起點在較內通行位置，不能由此認定所有車種可於同一位置合法轉向。",
+              "FacilitySceneEvidenceIDs": [
+                "E0001",
+                "E0013"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0013"
+              ],
+              "SourceKey": "H4:DIAGNOSIS:1",
+              "LaneScope": [
+                "1"
+              ],
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X01"
+          ],
+          "IndependentCrashCounts": [
+            1
+          ]
+        }
+      ],
+      "PendingID": "P002",
+      "Confidence": "Low"
+    },
+    {
+      "ProblemKey": "core_wait:S",
+      "PossibleProblem": "待轉起步位置可能暴露於穿越車流",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H5"
+      ],
+      "RelatedLegIDs": [
+        "S"
+      ],
+      "Reasons": [
+        "待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。"
+      ],
+      "AvailableEvidence": [
+        "核心待轉格起步線向N，與W第3續行穿越線在近南側交會；僅支持格與衝突通路的空間關係，時相先後未知。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。"
+      ],
+      "ManualChecks": [
+        "測繪待轉格前緣與穿越通路，疊合實際掃掠及逐秒放行，確認暴露範圍。",
+        "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。"
+      ],
+      "RequiredData": [
+        "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。"
+      ],
+      "ConfidenceLevels": [
+        "Low"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H5:DIAGNOSIS:1",
+          "Hotspot": "H5",
+          "LegIDs": [
+            "S"
+          ],
+          "RuleID": "X09"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0015"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H5",
+          "LegID": "S",
+          "Clues": [
+            "核心待轉格起步線向N，與W第3續行穿越線在近南側交會；僅支持格與衝突通路的空間關係，時相先後未知。"
+          ],
+          "InferenceBasis": [
+            "待轉格邊緣／起步線緊接穿越通路，未完成離格或轉向便進入交會空間；空間配置可能使通行先後的容錯較小。這不是已證明欠缺庇護或早開，仍須核對掃掠範圍與放行時序。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。"
+          ],
+          "ManualChecks": [
+            "測繪待轉格前緣與穿越通路，疊合實際掃掠及逐秒放行，確認暴露範圍。",
+            "測待轉格、前緣及車隊容量，疊合實際轉彎掃掠與同步燈號，再判需移格、庇護或時序調整。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0015"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0015"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O004",
+              "SiteFactID": null,
+              "LegID": "S",
+              "DerivedRuleID": "X09",
+              "PositiveFacts": [
+                "core_wait_overlap"
+              ],
+              "Observation": "核心待轉格起步線向N，與W第3續行穿越線在近南側交會；僅支持格與衝突通路的空間關係，時相先後未知。",
+              "FacilitySceneEvidenceIDs": [
+                "E0015"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0015"
+              ],
+              "SourceKey": "H5:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X09"
+          ],
+          "IndependentCrashCounts": [
+            1
+          ]
+        }
+      ],
+      "PendingID": "P003",
+      "Confidence": "Low"
+    }
+  ],
+  "SourceCoverageKeys": [
+    "H2:DIAGNOSIS:1",
+    "H4:DIAGNOSIS:1",
+    "H5:DIAGNOSIS:1"
+  ],
+  "ItemCount": 3,
+  "SourceCount": 3,
+  "SelectionAudit": [
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C01",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C02",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C03",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C04",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C05",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C28",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C12",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C13",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C14",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C15",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C16",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C17",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C18",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C19",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H2:DESIGN:E:0:1",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H2:DESIGN:E:0:3",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H2:DESIGN:E:0:4",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C12",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C13",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C14",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C15",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C16",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C17",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C18",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H3_C19",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H3:DESIGN:W:0:1",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H3:DESIGN:W:0:2",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H3:DESIGN:W:0:3",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H3:DESIGN:W:0:4",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H3:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C12",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C13",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C14",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C15",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C16",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C17",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C18",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H4_C19",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H4:DESIGN:N:0:1",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H4:DESIGN:N:0:3",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H4:DESIGN:N:0:4",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H4:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H4:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H5_C37",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H5_C38",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H5_C39",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H5_C40",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H5:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H5:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    }
+  ],
+  "ExcludedSourceCount": 49
+}

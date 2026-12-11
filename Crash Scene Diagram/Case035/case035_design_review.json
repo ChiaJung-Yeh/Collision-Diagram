@@ -1,0 +1,79 @@
+{
+  "CaseID": "case035",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "wide_parallel_band": true
+      },
+      "Observation": "S約6.2m直右共用帶同時畫轉向與旁側續行，未分成兩個獨立通道。",
+      "SceneEvidenceIDs": [
+        "E0007"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0007",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A056373_001_01.png",
+          "SHA256": "569e1faa46330a11f54b3a09b44dc4016d6f368ec8d1bf9fc1d45197d7f3ba0a",
+          "EventID": "C6A056373_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "grade_transition": true,
+        "separated_outer_band": true,
+        "core_entry_crossing": true
+      },
+      "Observation": "橋面第4下橋轉入待轉格的曲線跨平面續行通路；分隔帶、原W路肢與格位置可對，不能直接將橋面與平面一般車道合成同一帶。",
+      "SceneEvidenceIDs": [
+        "E0009"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0009",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A056955_001_01.png",
+          "SHA256": "f4116cd6a2c310312b077da0a04b95feb4bf6cea6f5a314d39be7569520a02d0",
+          "EventID": "C6A056955_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\orthophoto.png",
+    "SHA256": "e8be21dc2eda88255bb943f13666976599a7cf2d0a6544ac72b840ae85a9b84f",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0007",
+    "E0009"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

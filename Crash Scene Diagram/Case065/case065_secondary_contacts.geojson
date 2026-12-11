@@ -1,0 +1,213 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.522119641304,
+          25.064851679885553
+        ]
+      },
+      "properties": {
+        "case_id": "C7A144516",
+        "event_id": "C7A144516_secondary_1",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "C"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          599,
+          664
+        ],
+        "SceneObservation": "B/C碰撞後波及路口人行道站立D受傷，未明載是哪車或接觸部位。",
+        "review_note": "波及配對不明，保存B/C與D但不創造兩對確定碰撞。",
+        "ContactParties": [
+          "B",
+          "C",
+          "D"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "B",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "碰後波及、配對未定",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 180.9,
+            "OutgoingBearingDeg": 176.1
+          },
+          {
+            "ActorID": "C",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "碰後波及、配對未定",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 180.9,
+            "OutgoingBearingDeg": 176.1
+          },
+          {
+            "ActorID": "D",
+            "FromLegID": null,
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": null,
+            "Lane": "人行道站立停等",
+            "MovementScope": "sidewalk",
+            "AdjacentLegID": "W",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": null
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case065\\C7A144516_001_01.png",
+        "SourceSHA256": "9b81bca3313ba4e5679e630f0aab7e70aeb5f61d2d245eccb730e8ddfc20caf7",
+        "EvidenceImage": "evidence/C7A144516_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.522119641304,
+            25.064851679885553
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.522119641304,
+          25.064851679885553
+        ]
+      },
+      "properties": {
+        "case_id": "C7A144516",
+        "event_id": "C7A144516_secondary_2",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "C"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          599,
+          664
+        ],
+        "SceneObservation": "B/C碰後波及坐自行車停等E受傷，未明載實際配對。",
+        "review_note": "停等者不當另一騎行自行車流，無精確PDF態。",
+        "ContactParties": [
+          "B",
+          "C",
+          "E"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "B",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "碰後波及、配對未定",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 180.9,
+            "OutgoingBearingDeg": 176.1
+          },
+          {
+            "ActorID": "C",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "碰後波及、配對未定",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 180.9,
+            "OutgoingBearingDeg": 176.1
+          },
+          {
+            "ActorID": "E",
+            "FromLegID": null,
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": null,
+            "Lane": "坐自行車停等者",
+            "MovementScope": "stationary_sidewalk_person",
+            "AdjacentLegID": "W",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": null
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case065\\C7A144516_001_01.png",
+        "SourceSHA256": "9b81bca3313ba4e5679e630f0aab7e70aeb5f61d2d245eccb730e8ddfc20caf7",
+        "EvidenceImage": "evidence/C7A144516_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.522119641304,
+            25.064851679885553
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

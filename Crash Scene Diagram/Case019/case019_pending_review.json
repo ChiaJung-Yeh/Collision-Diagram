@@ -1,0 +1,222 @@
+{
+  "CaseID": "case019",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [
+    {
+      "ProblemKey": "left_shared:W",
+      "PossibleProblem": "直左共用配置可能干擾轉向準備與續行",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H1"
+      ],
+      "RelatedLegIDs": [
+        "W"
+      ],
+      "Reasons": [
+        "直行與左轉準備共享通行空間，動向在核心分離或交叉；這支持該帶共用配置的可能關聯，不把未繪專用道當成整條道路都無專用道。"
+      ],
+      "AvailableEvidence": [
+        "現場圖反覆出現斜向／交叉行穿線、W左轉兼直行標線與東側對向箭頭；原航照可核對公園N/S及W貴陽街，但東側通道在航照受建物／樹蔭影響，原GIS也未劃東側路肢，故不作東側車道精確定位。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "核對完整車道功能及左轉停等錄影"
+      ],
+      "ManualChecks": [
+        "核對所述共用車道的合法行向、左轉等待與選道位置，觀察是否與續行車互相干擾。",
+        "核對完整車道功能及左轉停等錄影"
+      ],
+      "RequiredData": [
+        "核對完整車道功能及左轉停等錄影"
+      ],
+      "ConfidenceLevels": [
+        "Low"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:1",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "W"
+          ],
+          "RuleID": "R_Problem_02"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0001",
+        "E0003",
+        "E0004",
+        "E0008",
+        "E0009"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H1",
+          "LegID": "W",
+          "Clues": [
+            "現場圖反覆出現斜向／交叉行穿線、W左轉兼直行標線與東側對向箭頭；原航照可核對公園N/S及W貴陽街，但東側通道在航照受建物／樹蔭影響，原GIS也未劃東側路肢，故不作東側車道精確定位。"
+          ],
+          "InferenceBasis": [
+            "直行與左轉準備共享通行空間，動向在核心分離或交叉；這支持該帶共用配置的可能關聯，不把未繪專用道當成整條道路都無專用道。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "核對完整車道功能及左轉停等錄影"
+          ],
+          "ManualChecks": [
+            "核對所述共用車道的合法行向、左轉等待與選道位置，觀察是否與續行車互相干擾。",
+            "核對完整車道功能及左轉停等錄影"
+          ],
+          "SceneEvidenceIDs": [
+            "E0001",
+            "E0003",
+            "E0004",
+            "E0008",
+            "E0009"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0001",
+            "E0003",
+            "E0004",
+            "E0008",
+            "E0009"
+          ],
+          "Grounding": [
+            {
+              "Kind": "SiteFact",
+              "ObservationID": null,
+              "SiteFactID": "site_W",
+              "LegID": "W",
+              "DerivedRuleID": "R_Problem_02",
+              "PositiveFacts": [
+                "marked_shared_left"
+              ],
+              "Observation": "現場圖反覆出現斜向／交叉行穿線、W左轉兼直行標線與東側對向箭頭；原航照可核對公園N/S及W貴陽街，但東側通道在航照受建物／樹蔭影響，原GIS也未劃東側路肢，故不作東側車道精確定位。",
+              "FacilitySceneEvidenceIDs": [
+                "E0001",
+                "E0003",
+                "E0004",
+                "E0008",
+                "E0009"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0001",
+                "E0003",
+                "E0004",
+                "E0008",
+                "E0009"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "以原圖所示時期與通行帶為限；未確定與航照同日。"
+            }
+          ],
+          "RuleIDs": [
+            "R_Problem_02"
+          ],
+          "IndependentCrashCounts": [
+            5
+          ]
+        }
+      ],
+      "PendingID": "P001",
+      "Confidence": "Low"
+    }
+  ],
+  "SourceCoverageKeys": [
+    "H1:DIAGNOSIS:1"
+  ],
+  "ItemCount": 1,
+  "SourceCount": 1,
+  "SelectionAudit": [
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C12",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C13",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C14",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C15",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C16",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C17",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C18",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C19",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H1:DESIGN:W:0:0",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H1:DESIGN:W:0:1",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H1:DESIGN:W:0:2",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "UnconfirmedDesignCondition",
+      "SourceKey": "H1:DESIGN:W:0:3",
+      "Decision": "Excluded",
+      "Reason": "未知或缺少資料不是問題線索；有實際配置線索者由圖證問題合併處理。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    }
+  ],
+  "ExcludedSourceCount": 13
+}

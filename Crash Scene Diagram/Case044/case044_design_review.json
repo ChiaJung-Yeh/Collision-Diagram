@@ -1,0 +1,105 @@
+{
+  "CaseID": "case044",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "NNE",
+      "LaneScope": null,
+      "Facts": {
+        "skewed_path": true
+      },
+      "Observation": "NNE同第3前後接觸，核心導引在此裁圖不全；未知不等於缺乏。",
+      "SceneEvidenceIDs": [
+        "E0015"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0015",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case044\\CIA074656_002_01.png",
+          "SHA256": "fa86f1fdd823d07bcf85265c324a5649fcd4420708bb3ef14de5314efcd05b5f",
+          "EventID": "CIA074656_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "SSW",
+      "LaneScope": null,
+      "Facts": {
+        "guidance_present": true,
+        "skewed_path": true
+      },
+      "Observation": "SSW同向多車前後接觸，斜交核心已有導引；無號誌時序證據。",
+      "SceneEvidenceIDs": [
+        "E0013"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0013",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case044\\CIA074577_001_01.png",
+          "SHA256": "448f90ea5645d0a6bc77757612c88745bd9ac133e4bb67c68f6e23e4fb6f0de6",
+          "EventID": "CIA074577_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O003",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "guidance_present": true,
+        "skewed_path": true
+      },
+      "Observation": "W外側同向路徑右偏，對側承接車道需精確配準後才可判銜接不良，圖中導引已存在。",
+      "SceneEvidenceIDs": [
+        "E0020"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0020",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case044\\CIA075287_003_01.png",
+          "SHA256": "1fa57cec0d0f2abfa43b494d78f7c0818791bf8f33fbc292836a43fcc7f014da",
+          "EventID": "CIA075287_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\orthophoto.png",
+    "SHA256": "ed144623619eeeec5a158ede2d0b06e0197f1235a8623e54363e47fe4d2774c7",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "NNE",
+    "SSW",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0013",
+    "E0015",
+    "E0020"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

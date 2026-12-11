@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.55473262071611,
+          25.06203085589611
+        ]
+      },
+      "properties": {
+        "case_id": "CBA092849",
+        "event_id": "CBA092849_secondary_1",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "C",
+          "B": null
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 5,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          681,
+          623
+        ],
+        "SceneObservation": "C自述第4直行見A右轉煞車左倒，未載接觸。",
+        "review_note": "同來源的附加非接觸狀態，不算新事故或另一支持接觸。",
+        "ContactParties": [
+          "C"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "C",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "4見右轉車煞車自摔",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 264.9,
+            "OutgoingBearingDeg": 263.5
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case030\\CBA092849_002_01.png",
+        "SourceSHA256": "c5a3c668ecbec3ddd50bcea95efbdd503f7c1b9539a8404ba823a79d99a3560d",
+        "EvidenceImage": "evidence/CBA092849_002_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.55473262071611,
+            25.06203085589611
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

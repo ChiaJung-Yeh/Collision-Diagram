@@ -1,0 +1,16 @@
+{
+  "CaseID": "case023",
+  "Pass": true,
+  "Version": "v3",
+  "Hotspots": 1,
+  "ExtendedDiagnoses": 0,
+  "SourceImages": 14,
+  "SourceHashesVerified": true,
+  "OriginalGISUnchanged": true,
+  "OriginalV2Unchanged": true,
+  "CanonicalGlyphsAndRotationsUnchanged": true,
+  "HotspotGeometryAndMembershipUnchanged": true,
+  "ExistingLegIDsOnly": true,
+  "NoEmptyDiagnosisLegRows": true,
+  "EvidenceGatesVerified": true
+}

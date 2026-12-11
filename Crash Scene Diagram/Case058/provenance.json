@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "aef09c042bb884319999819a29ed4a6ace82901c76d8c8d447a50e4127e4226a",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\road_legs.geojson",
+        "SHA256": "734242e5ee0813e4ae2aee538adbb958ea8097951fd585d3904cc5377aa44824"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\directional_carriageways.geojson",
+        "SHA256": "0149a2695eee1ba1cd67e92d783f82af4d8d25e5f07157d8855acc4a1648c9c1"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\orthophoto.json",
+        "SHA256": "7e1a5b984346063e3fbaf37ce5f34656417d6651fefc2e86849f2cf7a3463141"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\orthophoto.png",
+        "SHA256": "89127609fb88d8b6ce8e0f19fdcceeef44e702c5d86126dfa94f956843cdd550"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\intersection_core.geojson",
+        "SHA256": "7d67456094fcc83363dfc1643b25dfe5fe960fb6e88072858c8fda88dd403694"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case058_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "3eb9966521c9097101bb6af4aa9621aa79d1250d6f40de48adec81ea1f1e3f10",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\road_legs.geojson",
+      "SHA256": "734242e5ee0813e4ae2aee538adbb958ea8097951fd585d3904cc5377aa44824"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\directional_carriageways.geojson",
+      "SHA256": "0149a2695eee1ba1cd67e92d783f82af4d8d25e5f07157d8855acc4a1648c9c1"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\orthophoto.json",
+      "SHA256": "7e1a5b984346063e3fbaf37ce5f34656417d6651fefc2e86849f2cf7a3463141"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\orthophoto.png",
+      "SHA256": "89127609fb88d8b6ce8e0f19fdcceeef44e702c5d86126dfa94f956843cdd550"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\intersection_core.geojson",
+      "SHA256": "7d67456094fcc83363dfc1643b25dfe5fe960fb6e88072858c8fda88dd403694"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "6ab7928e228b05c092e89b62b6c709fc231e938311948d740b0324120c1b8131",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

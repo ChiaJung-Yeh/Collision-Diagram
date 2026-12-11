@@ -1,0 +1,59 @@
+{
+  "CaseID": "case030",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "taxi_queue_present": true,
+        "core_entry_crossing": true
+      },
+      "Observation": "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。",
+      "SceneEvidenceIDs": [
+        "E0006",
+        "E0011"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case030\\CBA086210_001_01.png",
+          "SHA256": "c5ac06d039ff37744f90fd77d1adedf0381e142f0b00958868f3d63e2939aa97",
+          "EventID": "CBA086210_primary"
+        },
+        {
+          "EvidenceID": "E0011",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case030\\CBA092984_001_01.png",
+          "SHA256": "6f32fd4f3cc37c75ad6b34f3f4e56ae5771dc97a736065fd28e6f9cd116aa018",
+          "EventID": "CBA092984_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\orthophoto.png",
+    "SHA256": "622823c01376d75c538002933eeeec870b3bb2436da2f04f304c2ae230ac4310",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0006",
+    "E0011"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

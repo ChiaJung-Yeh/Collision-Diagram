@@ -1,0 +1,205 @@
+{
+  "Pass": true,
+  "Version": "v3",
+  "Destination": "G:\\Collision Diagram GenAI\\Analysis\\7_Crash Scene Diagram\\v3",
+  "SHA256VerifiedFileCopies": 5910,
+  "IntersectionCasesSynced": 48,
+  "OriginalGISUnchanged": true,
+  "PreviousV1AndV2Preserved": true,
+  "CanonicalLibraryUnmodified": true,
+  "Namespace": "crash_scene_diagram_v3",
+  "Cases": [
+    {
+      "CaseID": "case002",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case002_士商路_承德路五段_通河東街二段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case003",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case004",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case004_大龍街_民權西路_民權西路144巷_民權西路160巷_民權西路185巷\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case006",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case006_中山北路一段_中山北路二段_南京西路_南京東路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case007",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case009",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case010",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case010_中山北路三段_民族西路_民族東路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case011",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case011_中山北路四段_通河街\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case012",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case012_中正路_承德路五段_承德路四段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case013",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case015",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case015_中華路一段_中華路二段_南寧路_桂林路_愛國西路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case019",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case019_公園路_貴陽街一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case020",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case020_公館路_西安街二段_北投路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case021",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case021_公館路_承德路七段_承德路七段393巷\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case022",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case023",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case023_木柵路一段_木柵路一段76巷_試院路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case024",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case024_木柵路一段_辛亥路七段_辛亥路六段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case025",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case025_市民大道五段_東興路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case026",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case027",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case027_民權西路_承德路二段_承德路三段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case028",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case028_民權東路二段_松江路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case029",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case029_民權東路六段_民權東路六段11巷_行愛路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case030",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case034",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case035",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case037",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case037_忠孝東路五段_忠孝東路四段_基隆路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case038",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case039",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case039_承德路三段_敦煌路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case043",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case043_長安西路_重慶北路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case044",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case045",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case045_南海路_重慶南路二段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case048",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case048_桂林路_康定路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case049",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case051",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case051_西寧北路_長安西路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case052",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case052_林森北路_南京東路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case053",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case054",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case054_重慶南路二段_重慶南路三段_寧波西街\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case055",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case055_環河南路二段_環河南路二段175巷_環河南路二段250巷\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case057",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case057_南京東路五段_南京東路五段250巷_南京東路五段291巷\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case058",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case058_信義路二段_信義路三段_新生南路一段_新生南路二段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case059",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case060",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case060_忠孝東路二段_忠孝東路三段_新生南路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case061",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case061_光復南路_忠孝東路四段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case063",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case063_南港路一段_研究院路一段_經貿二路\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case064",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case065",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case065_中山北路三段_農安街\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case066",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case066_中山南路_濟南路一段\\crash_scene_diagram_v3"
+    },
+    {
+      "CaseID": "case067",
+      "Directory": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case067_內江街_康定路\\crash_scene_diagram_v3"
+    }
+  ]
+}

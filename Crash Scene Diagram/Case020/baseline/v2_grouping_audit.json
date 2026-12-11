@@ -1,0 +1,446 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "CDA088526_primary",
+        "CDA088768_primary",
+        "CDA070746_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CDA070746",
+        "CDA088526",
+        "CDA088768"
+      ],
+      "GroupingKey": [
+        "MC06",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "SW",
+              "SW_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 1.35,
+      "FactFlags": {
+        "P_left_same": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_same": {
+          "EventIDs": [
+            "CDA088526_primary",
+            "CDA088768_primary",
+            "CDA070746_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0003",
+            "E0019",
+            "E0020"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "N"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "CDA088526_primary",
+            "CDA088768_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0019",
+            "E0020"
+          ],
+          "SiteFact": {
+            "FactID": "site_N",
+            "LegID": "N",
+            "LaneScope": [
+              "1"
+            ],
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖可見斜向北投NW、公館N／SW、西安E，左轉與對向直行在不規則核心交會；部分圖將公館路畫成水平東西軸，北箭頭、街名及航照對照後仍為SW／N。N側行穿線與NW停止線分別界定近端空間。 可見N南行內側兼左轉、第2外側通行，SW北行也有左右車道，E西安為斜向受納路肢；原航照與各圖旋轉後同一核心東側交叉位置可對上。 現場圖N第1兼左轉與直行，近端有機車停等框；同車道內兩條接近軌跡分居旁側，航照可對N入口及E轉入方向。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "N"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H2",
+      "EventIDs": [
+        "CDA076595_primary",
+        "CDA080117_primary",
+        "CDA075726_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CDA075726",
+        "CDA076595",
+        "CDA080117"
+      ],
+      "GroupingKey": [
+        "MC06",
+        [
+          [
+            [
+              "leg",
+              "NW",
+              "NW_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "NW",
+              "NW_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 2.49,
+      "FactFlags": {
+        "P_left_same": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_same": {
+          "EventIDs": [
+            "CDA076595_primary",
+            "CDA080117_primary",
+            "CDA075726_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0007",
+            "E0009",
+            "E0016"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "NW"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "CDA076595_primary",
+            "CDA080117_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0009",
+            "E0016"
+          ],
+          "SiteFact": {
+            "FactID": "site_NW",
+            "LegID": "NW",
+            "LaneScope": [
+              "1"
+            ],
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖可見斜向北投NW、公館N／SW、西安E，左轉與對向直行在不規則核心交會；部分圖將公館路畫成水平東西軸，北箭頭、街名及航照對照後仍為SW／N。N側行穿線與NW停止線分別界定近端空間。 現場圖NW第1為直行兼左轉，機車停等區位於近端；NW斜向入口與E續行軸非直線延長，圖示已有導引曲線，不能因不規則就稱缺乏導引。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "NW"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H3",
+      "EventIDs": [
+        "CDA074616_primary",
+        "CDA076620_primary",
+        "CDA085523_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CDA074616",
+        "CDA076620",
+        "CDA085523"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "SW",
+              "SW_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 1.38,
+      "FactFlags": {
+        "P_left_opposed": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CDA074616_primary",
+            "CDA076620_primary",
+            "CDA085523_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0005",
+            "E0010",
+            "E0017"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "N"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "CDA074616_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0005"
+          ],
+          "SiteFact": {
+            "FactID": "site_N",
+            "LegID": "N",
+            "LaneScope": [
+              "1"
+            ],
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖可見斜向北投NW、公館N／SW、西安E，左轉與對向直行在不規則核心交會；部分圖將公館路畫成水平東西軸，北箭頭、街名及航照對照後仍為SW／N。N側行穿線與NW停止線分別界定近端空間。 可見N南行內側兼左轉、第2外側通行，SW北行也有左右車道，E西安為斜向受納路肢；原航照與各圖旋轉後同一核心東側交叉位置可對上。 現場圖N第1兼左轉與直行，近端有機車停等框；同車道內兩條接近軌跡分居旁側，航照可對N入口及E轉入方向。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "N"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H4",
+      "EventIDs": [
+        "CDA078623_primary",
+        "CDA067034_primary",
+        "CDA076097_primary",
+        "CDA075540_primary",
+        "CDA079255_primary",
+        "CDA085617_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CDA067034",
+        "CDA075540",
+        "CDA076097",
+        "CDA078623",
+        "CDA079255",
+        "CDA085617"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "SW",
+              "SW_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "SW",
+              "SW_inbound"
+            ],
+            [
+              "leg",
+              "NW",
+              "NW_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 3.42,
+      "FactFlags": {
+        "P_left_opposed": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CDA078623_primary",
+            "CDA067034_primary",
+            "CDA076097_primary",
+            "CDA075540_primary",
+            "CDA079255_primary",
+            "CDA085617_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0002",
+            "E0006",
+            "E0008",
+            "E0013",
+            "E0015",
+            "E0018"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "SW"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC06",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC06",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 6
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC06",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC06",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 6
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC06",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC06",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 3
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 6
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "CDA066818_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CDA074394_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "CDA077159_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC05"
+    },
+    {
+      "EventID": "CDA077289_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "CDA078708_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "CaseID": "case026",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "exclusive_left": true
+      },
+      "Observation": "W第1約3m僅左轉，第2直行、第3約6至6.5m直右，故不能判缺乏左轉專用道。兩側中心線端部有錯位，未由示意圖量出可靠的偏移值與眼高視線。",
+      "SceneEvidenceIDs": [
+        "E0002",
+        "E0016"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0002",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A142831_001_01.png",
+          "SHA256": "00ab1c5518b5c1a0c8af5216b88600ce846ed48f37f023c75003308a71bb4761",
+          "EventID": "C7A142831_primary"
+        },
+        {
+          "EvidenceID": "E0016",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A149570_001_01.png",
+          "SHA256": "47dd38d140bd7361741203896053b2f5230f4028cc02f198de349298e51efbcf",
+          "EventID": "C7A149570_secondary_1"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\orthophoto.png",
+    "SHA256": "94cd02e7f0f2db78bdf1a049be4884f16ab3b1b06ecb8dab280240e52b04b13c",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case026_民生東路二段_吉林路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0002",
+    "E0016"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

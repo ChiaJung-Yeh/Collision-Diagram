@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "27b80b212c4675e091a7513d58d8523a27f97e455ad9924bda21654e5c5bfbe6",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\road_legs.geojson",
+        "SHA256": "19348c4af9fff2fc7fb98801e5136b215e7389175063f823e1af5b723c0f72b9"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\directional_carriageways.geojson",
+        "SHA256": "10a2a0d9b787cb082722f90c7a37800eed6eab3e26a0fc5599d4cc6ec4078dea"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\orthophoto.json",
+        "SHA256": "12ea84e6f455ce760b313e7c13fae347431d994b24ac2baaf00abdba9fd947d0"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\orthophoto.png",
+        "SHA256": "cea2207f2a5f4fea3367d23ac0a2e3a44de700a82cdff060f26ee89f0726aec1"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\intersection_core.geojson",
+        "SHA256": "c19746e869454c4055255fe046c3a9f3e613e263c66292ce50cb07de1a80d2f9"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case049_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "c1256f8166d3ecb26cf3495d34abd10794da6d27a6c3d6aee8f7b17e6bca44df",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\road_legs.geojson",
+      "SHA256": "19348c4af9fff2fc7fb98801e5136b215e7389175063f823e1af5b723c0f72b9"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\directional_carriageways.geojson",
+      "SHA256": "10a2a0d9b787cb082722f90c7a37800eed6eab3e26a0fc5599d4cc6ec4078dea"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\orthophoto.json",
+      "SHA256": "12ea84e6f455ce760b313e7c13fae347431d994b24ac2baaf00abdba9fd947d0"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\orthophoto.png",
+      "SHA256": "cea2207f2a5f4fea3367d23ac0a2e3a44de700a82cdff060f26ee89f0726aec1"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case049_基隆路二段_通化街171巷_嘉興街216巷\\intersection_core.geojson",
+      "SHA256": "c19746e869454c4055255fe046c3a9f3e613e263c66292ce50cb07de1a80d2f9"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "49dbcde2b56bcd8ad74ee1d6ea8a54baaf4244db9771b72a58543f073bc27f90",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

@@ -1,0 +1,471 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "CEA038012_primary",
+        "CEA036707_primary",
+        "CEA033408_primary",
+        "CEA036926_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CEA033408",
+        "CEA036707",
+        "CEA036926",
+        "CEA038012"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "E",
+              "E_inbound"
+            ],
+            [
+              "leg",
+              "S",
+              "S_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 3.44,
+      "FactFlags": {
+        "P_left_opposed": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CEA038012_primary",
+            "CEA036707_primary",
+            "CEA033408_primary",
+            "CEA036926_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0001",
+            "E0014",
+            "E0017",
+            "E0019"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "E"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H2",
+      "EventIDs": [
+        "CEA035359_primary",
+        "CEA033416_primary",
+        "CEA033416_secondary_1",
+        "CEA036049_primary",
+        "CEA036187_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CEA033416",
+        "CEA035359",
+        "CEA036049",
+        "CEA036187"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "E",
+              "E_inbound"
+            ],
+            [
+              "leg",
+              "W",
+              "W_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 4.0,
+      "FactFlags": {
+        "P_left_opposed": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CEA035359_primary",
+            "CEA033416_primary",
+            "CEA033416_secondary_1",
+            "CEA036049_primary",
+            "CEA036187_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0002",
+            "E0006",
+            "E0009",
+            "E0011",
+            "E0025"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "W"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "CEA035359_primary",
+            "CEA033416_primary",
+            "CEA033416_secondary_1",
+            "CEA036049_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0002",
+            "E0006",
+            "E0009",
+            "E0025"
+          ],
+          "SiteFact": {
+            "FactID": "site_W",
+            "LegID": "W",
+            "LaneScope": null,
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖W內側兼左轉及E近端外側停等框／直行通行帶可辨，N為辛亥6受納。航照核對四路肢及主線斜向對接，原圖有路口導引曲線，不能稱完全缺乏導引。 圖面E內側左轉路徑、W內側直行及S口可對上，核心有多條導引曲線，W停等框涵蓋近端多個通行位置。航照證實同一交叉核心，不把車損後尾當一般追撞。 圖面S外側進核心後左彎W，N內側直行沿中央附近通行；S入向彎曲且路口有多重導引，原航照可對兩路肢及W受納。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。",
+            "LanePositionScope": "inner",
+            "ScopeVerification": "原圖直左共用箭頭位於內側；外側左轉及起步車道未明者不以此標籤解釋。",
+            "ScopeReviewedEvidenceImages": [
+              "CEA033416_001_01.jpg"
+            ]
+          },
+          "TargetLegIDs": [
+            "W"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H3",
+      "EventIDs": [
+        "CEA035342_primary",
+        "CEA036181_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CEA035342",
+        "CEA036181"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 0.98,
+      "FactFlags": {
+        "P_left_opposed": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CEA035342_primary",
+            "CEA036181_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0004",
+            "E0010"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "N"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "CEA035342_primary",
+            "CEA036181_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0004",
+            "E0010"
+          ],
+          "SiteFact": {
+            "FactID": "site_N",
+            "LegID": "N",
+            "LaneScope": null,
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖W內側兼左轉及E近端外側停等框／直行通行帶可辨，N為辛亥6受納。航照核對四路肢及主線斜向對接，原圖有路口導引曲線，不能稱完全缺乏導引。 現場圖N內側兼左轉、S外側通行與機車停等框位置可辨；S路肢向南彎曲，實際入向以既有S_inbound335.9°表達，並非套正北0°。 圖面S外側進核心後左彎W，N內側直行沿中央附近通行；S入向彎曲且路口有多重導引，原航照可對兩路肢及W受納。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。",
+            "LanePositionScope": "inner",
+            "ScopeVerification": "原圖直左共用箭頭位於內側；外側左轉及起步車道未明者不以此標籤解釋。",
+            "ScopeReviewedEvidenceImages": [
+              "CEA035342_001_01.jpg"
+            ]
+          },
+          "TargetLegIDs": [
+            "N"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H4",
+      "EventIDs": [
+        "CEA035349_primary",
+        "CEA038153_primary",
+        "CEA036853_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CEA035349",
+        "CEA036853",
+        "CEA038153"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "S",
+              "S_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "W",
+              "W_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 1.73,
+      "FactFlags": {
+        "P_left_opposed": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CEA035349_primary",
+            "CEA038153_primary",
+            "CEA036853_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0005",
+            "E0016",
+            "E0020"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "S"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 3
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 3
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 3
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "CEA035019_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CEA035618_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "CEA035819_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC08"
+    },
+    {
+      "EventID": "CEA036315_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CEA036346_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "NONPDF_PED"
+    },
+    {
+      "EventID": "CEA036770_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA037929_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA038263_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "CEA038524_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC08"
+    },
+    {
+      "EventID": "CEA038530_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA038668_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "CEA033416_secondary_2",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA036315_secondary_3",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CEA037929_secondary_4",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "CaseID": "case030",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [
+    {
+      "ProblemKey": "near_crossing:E",
+      "PossibleProblem": "轉向或入格導入與續行通路可能交織",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H1",
+        "H2"
+      ],
+      "RelatedLegIDs": [
+        "E"
+      ],
+      "Reasons": [
+        "格的目的位置與接近車道不在同一續行延長線，入格須橫越相鄰續行通路，形成近端交織。這支持核對待轉格導入與預先選道安排，尚不足證明上游預告缺失或駕駛停錯位置。",
+        "轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。"
+      ],
+      "AvailableEvidence": [
+        "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。",
+        "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+      ],
+      "ManualChecks": [
+        "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+        "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。",
+        "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+      ],
+      "RequiredData": [
+        "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。",
+        "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+      ],
+      "ConfidenceLevels": [
+        "Low",
+        "Medium"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:1",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "E"
+          ],
+          "RuleID": "X07"
+        },
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H2:DIAGNOSIS:1",
+          "Hotspot": "H2",
+          "LegIDs": [
+            "E"
+          ],
+          "RuleID": "X04"
+        },
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H2:DIAGNOSIS:2",
+          "Hotspot": "H2",
+          "LegIDs": [
+            "E"
+          ],
+          "RuleID": "X07"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0006",
+        "E0011"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H1",
+          "LegID": "E",
+          "Clues": [
+            "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。"
+          ],
+          "InferenceBasis": [
+            "格的目的位置與接近車道不在同一續行延長線，入格須橫越相鄰續行通路，形成近端交織。這支持核對待轉格導入與預先選道安排，尚不足證明上游預告缺失或駕駛停錯位置。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+          ],
+          "ManualChecks": [
+            "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+            "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0006",
+            "E0011"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0006"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "E",
+              "DerivedRuleID": "X07",
+              "PositiveFacts": [
+                "core_entry_crossing"
+              ],
+              "Observation": "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。",
+              "FacilitySceneEvidenceIDs": [
+                "E0006",
+                "E0011"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0006"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X07"
+          ],
+          "IndependentCrashCounts": [
+            1
+          ]
+        },
+        {
+          "Hotspot": "H2",
+          "LegID": "E",
+          "Clues": [
+            "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。"
+          ],
+          "InferenceBasis": [
+            "轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。",
+            "格的目的位置與接近車道不在同一續行延長線，入格須橫越相鄰續行通路，形成近端交織。這支持核對待轉格導入與預先選道安排，尚不足證明上游預告缺失或駕駛停錯位置。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。",
+            "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+          ],
+          "ManualChecks": [
+            "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+            "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。",
+            "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0006",
+            "E0011"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0001",
+            "E0003",
+            "E0008",
+            "E0011"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "E",
+              "DerivedRuleID": "X04",
+              "PositiveFacts": [
+                "shared_right"
+              ],
+              "Observation": "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。",
+              "FacilitySceneEvidenceIDs": [
+                "E0006",
+                "E0011"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0001",
+                "E0003",
+                "E0008",
+                "E0011"
+              ],
+              "SourceKey": "H2:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            },
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "E",
+              "DerivedRuleID": "X07",
+              "PositiveFacts": [
+                "core_entry_crossing"
+              ],
+              "Observation": "E第4直右、約2.7m，路側有約1.9至2m計程車排班帶；第3往西北待轉格的右偏線跨第4續行。排班帶存在但無實際占用阻礙影像；航照遮蔽不當成障礙物。",
+              "FacilitySceneEvidenceIDs": [
+                "E0006",
+                "E0011"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0011"
+              ],
+              "SourceKey": "H2:DIAGNOSIS:2",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X04",
+            "X07"
+          ],
+          "IndependentCrashCounts": [
+            4,
+            1
+          ]
+        }
+      ],
+      "PendingID": "P001",
+      "Confidence": "Low"
+    }
+  ],
+  "SourceCoverageKeys": [
+    "H1:DIAGNOSIS:1",
+    "H2:DIAGNOSIS:1",
+    "H2:DIAGNOSIS:2"
+  ],
+  "ItemCount": 1,
+  "SourceCount": 3,
+  "SelectionAudit": [
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C26",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C27",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C30",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C31",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C32",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C33",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C36",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C01",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C02",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C03",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C04",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C05",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C28",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:2",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    }
+  ],
+  "ExcludedSourceCount": 15
+}

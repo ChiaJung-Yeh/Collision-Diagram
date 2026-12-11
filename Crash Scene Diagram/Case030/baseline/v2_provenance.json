@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "e681ba839389e62fe7d5f9068ceb86a3c9f71b19c8b46841e013d2576aaec458",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\road_legs.geojson",
+      "SHA256": "4c7ed11e88dafae944cd56b6cb404d0f06d5bc179b2c6463f511f737d5b4b73c"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\directional_carriageways.geojson",
+      "SHA256": "f99454ebd9b8a2ccfe554b03e0cc8a940f154e5a9f51d6c95d0d1be8a907b60d"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\orthophoto.json",
+      "SHA256": "0391ad86f6e8819f4f669c42fda1c42e011d9732982e1f52b8ea49da01ab6030"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\orthophoto.png",
+      "SHA256": "622823c01376d75c538002933eeeec870b3bb2436da2f04f304c2ae230ac4310"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case030_民權東路四段_光復北路\\intersection_core.geojson",
+      "SHA256": "365d25b8e0ede763d67baf15194bfb81cf1920680284b15564186b1be18cbd6f"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case030_evidence_audit.json"
+}

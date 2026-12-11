@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.52186751365663,
+          25.049760366380553
+        ]
+      },
+      "properties": {
+        "case_id": "C7A148822",
+        "event_id": "C7A148822_secondary_pillar",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "A",
+          "B": null
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 270,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          716,
+          649
+        ],
+        "SceneObservation": "A碰B後再撞騎樓石柱C。",
+        "review_note": "固定物接觸無對應標準圖元，不畫一般兩車對撞。",
+        "ContactParties": [
+          "A"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "N",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "碰撞後",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__E_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 202.7,
+            "OutgoingBearingDeg": 103.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case007\\C7A148822_004_01.png",
+        "SourceSHA256": "b0d6ad84b73534be9fd18158c7592ab825827f6ff4adc5ec66169644949b0298",
+        "EvidenceImage": "evidence/C7A148822_004_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.52186751365663,
+            25.049760366380553
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

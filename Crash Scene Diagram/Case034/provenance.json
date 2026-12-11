@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "9e4b3728682af2187a017240c192d1b87f34af507004a15ba354db510c292254",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\road_legs.geojson",
+        "SHA256": "2c4ce857da825877824bba127d10cfc8194d89b5642c02f42c581c68ad08dd03"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\directional_carriageways.geojson",
+        "SHA256": "853ace6493cce86be31f0080f378800e992381dc66c863f3ff16b71fd2c0e8cb"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\orthophoto.json",
+        "SHA256": "f6638a6dee2433e06ffdcd4b2fb113dbcf814fc41e2ff32ef5cdb9123a8e5a0f"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\orthophoto.png",
+        "SHA256": "94cf39ccce17e5c2b92034f07b860d34d0b7e37b47a7c2528e325e9626dc0230"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\intersection_core.geojson",
+        "SHA256": "5b2731737a504803c3d0bc792ca7840b57a7c7823a3faa5bfdcb6c92cf7ebc6d"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case034_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "1e54f8d5c14089c04df95e0662718d7f7cf90bb4dd37d9700172746d278aa9ad",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\road_legs.geojson",
+      "SHA256": "2c4ce857da825877824bba127d10cfc8194d89b5642c02f42c581c68ad08dd03"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\directional_carriageways.geojson",
+      "SHA256": "853ace6493cce86be31f0080f378800e992381dc66c863f3ff16b71fd2c0e8cb"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\orthophoto.json",
+      "SHA256": "f6638a6dee2433e06ffdcd4b2fb113dbcf814fc41e2ff32ef5cdb9123a8e5a0f"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\orthophoto.png",
+      "SHA256": "94cf39ccce17e5c2b92034f07b860d34d0b7e37b47a7c2528e325e9626dc0230"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\intersection_core.geojson",
+      "SHA256": "5b2731737a504803c3d0bc792ca7840b57a7c7823a3faa5bfdcb6c92cf7ebc6d"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "0b94e871ec129068cc1fe7694e47fb9ff7396012e91d07805291bc0e4fa43a57",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

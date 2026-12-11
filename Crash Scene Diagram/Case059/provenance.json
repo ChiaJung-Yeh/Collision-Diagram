@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "46eae8f57d008d297e9fe175d8ad9d2165dbc592f2c185eee7405c2573dbb19d",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\road_legs.geojson",
+        "SHA256": "ce7604183e2dda62beecd45cdc79b9eb18511d10fb4121a4facca8e6fe1c182e"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\directional_carriageways.geojson",
+        "SHA256": "8181004042641f6771a1be32eace154778cab77c8ee7513237695b5902c1b9ca"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\orthophoto.json",
+        "SHA256": "1bad451e6a84a398bac35f2b2a4e2462d4e2d3186b6bd378dd416dcaee8c85ee"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\orthophoto.png",
+        "SHA256": "9c3338c5b50db5e16be5d80676e3c121220bb6234494bf4bda9ef9eabde60c3f"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\intersection_core.geojson",
+        "SHA256": "442439c71c91b4037dc477f2984a69eaae0cea9a5c22119e58247d4a181cf1b1"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case059_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "bcd09b753f1ec79ea4d176219138b8352aacb788ae400fa80d817a991cf36705",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\road_legs.geojson",
+      "SHA256": "ce7604183e2dda62beecd45cdc79b9eb18511d10fb4121a4facca8e6fe1c182e"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\directional_carriageways.geojson",
+      "SHA256": "8181004042641f6771a1be32eace154778cab77c8ee7513237695b5902c1b9ca"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\orthophoto.json",
+      "SHA256": "1bad451e6a84a398bac35f2b2a4e2462d4e2d3186b6bd378dd416dcaee8c85ee"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\orthophoto.png",
+      "SHA256": "9c3338c5b50db5e16be5d80676e3c121220bb6234494bf4bda9ef9eabde60c3f"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case059_承德路一段_承德路二段_南京西路\\intersection_core.geojson",
+      "SHA256": "442439c71c91b4037dc477f2984a69eaae0cea9a5c22119e58247d4a181cf1b1"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "9d08f58d2c2a5394c217943eb7bb117d2abd23ee99869979c59a4feaa92bfa04",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

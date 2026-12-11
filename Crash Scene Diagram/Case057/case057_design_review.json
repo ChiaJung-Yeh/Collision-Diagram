@@ -1,0 +1,57 @@
+{
+  "CaseID": "case057",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "兩索引同一事故；E第2連續追撞、其他來源同型可重複，但沒有停行判斷及號誌秒數資料。",
+      "SceneEvidenceIDs": [
+        "E0009",
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0009",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case057\\CBA097712_002_01.png",
+          "SHA256": "3d6e9bb0df459241255d057fa736ead78d0b9c57434752fc0daad56cfd03ce10",
+          "EventID": "CBA097712_primary"
+        },
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case057\\CBA097712_002_01.png",
+          "SHA256": "3d6e9bb0df459241255d057fa736ead78d0b9c57434752fc0daad56cfd03ce10",
+          "EventID": "CBA097712_secondary_1"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case057_南京東路五段_南京東路五段250巷_南京東路五段291巷\\orthophoto.png",
+    "SHA256": "0ba27be3fcefd0ca88a0d1f67d6a51ee7929c6dc139fd0fbb0acdce6addcae84",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case057_南京東路五段_南京東路五段250巷_南京東路五段291巷\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N2",
+    "S1",
+    "S2",
+    "W",
+    "connector"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0009",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

@@ -1,0 +1,107 @@
+{
+  "CaseID": "case039",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {
+        "core_wait_overlap": true,
+        "guidance_present": true,
+        "turn_control_caption": true
+      },
+      "Observation": "東北格起步後向西再向南的線與E內側續行通路交會；圖示格未成為一般入口，不創造額外路肢。",
+      "SceneEvidenceIDs": [
+        "E0002"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0002",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case039\\C5A066438_001_01.png",
+          "SHA256": "2c3a93bd2365924486464d27c7a490abac9436b54468c2ff45eff8c07fdc64d1",
+          "EventID": "C5A066438_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {
+        "separated_outer_band": true,
+        "grade_transition": true
+      },
+      "Observation": "N橋面第3與外側第4機慢帶由分隔線區別，右轉需跨其續行線。",
+      "SceneEvidenceIDs": [
+        "E0004"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0004",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case039\\C5A067740_001_01.png",
+          "SHA256": "ecab383bf84599cb783f9c2d81b8093cd0033852e9ed6d00a8e07e5859f5d3ce",
+          "EventID": "C5A067740_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O003",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "guidance_present": true
+      },
+      "Observation": "S第5直右共用帶、停等框及轉角已有路緣／導引，右轉與同帶續行形成前後接觸。",
+      "SceneEvidenceIDs": [
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case039\\C5A071484_001_01.png",
+          "SHA256": "62828192a7f7b1adc81fdf36440c1fbad3aab43906acad6c4610d5539654d95f",
+          "EventID": "C5A071484_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case039_承德路三段_敦煌路\\orthophoto.png",
+    "SHA256": "123f69b41021a41d54ab4bdd7cc6108c0727833e8a14ecdeca677407c395e0bb",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case039_承德路三段_敦煌路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0002",
+    "E0004",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

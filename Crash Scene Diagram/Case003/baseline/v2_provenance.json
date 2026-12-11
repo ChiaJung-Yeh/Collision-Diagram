@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "b09d7c5708cbadbb7d0d31784890112d985340058751e340b8b5ca1a1a4f32a3",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\road_legs.geojson",
+      "SHA256": "345b54db0e0c73879ece279b1193028ae30135f24ecd3eae1c647e95f88e0bc0"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\directional_carriageways.geojson",
+      "SHA256": "05925b0d3e12d6556a39f45e90cee2e0a6949f1f2a63ce5429760ae471a5c1be"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\orthophoto.json",
+      "SHA256": "d9b201a0f8112142f9f782799254600f56881a056ae97ce6057820e44f191a53"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\orthophoto.png",
+      "SHA256": "6b6a1a7fef7cad9fd93a294a4250a7d2bab92e71a798e877e9f3599d6b741830"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\intersection_core.geojson",
+      "SHA256": "3601aa9b20864402ed28b9c6a87dd52cd3118f01862a15f5ebd416ee1725adfb"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case003_evidence_audit.json"
+}

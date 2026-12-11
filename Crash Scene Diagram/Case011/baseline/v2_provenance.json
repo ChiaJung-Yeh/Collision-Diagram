@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "21f7f9d32bcb988bd5f73349cd0c383ffa9425acc850016dc667b36e898fbfcd",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case011_中山北路四段_通河街\\road_legs.geojson",
+      "SHA256": "e0a124304b0553ac7855738645f24c8c6a2034c08d7575f4ed4b694a9d841548"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case011_中山北路四段_通河街\\directional_carriageways.geojson",
+      "SHA256": "0b312dca3e083d94ae6530343d4f03c991373f561b0235b8b908f2d1ccc35f75"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case011_中山北路四段_通河街\\orthophoto.json",
+      "SHA256": "b3551b2c0dd3ffd5199a392e36dead305845132364066f6b398403ed987ae7c9"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case011_中山北路四段_通河街\\orthophoto.png",
+      "SHA256": "fd2e95ce451f0fb1437f9e995a80476051e52e481b4bc037eb3eb4fb4045dfca"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case011_中山北路四段_通河街\\intersection_core.geojson",
+      "SHA256": "f7765b6149a10cc480ce7b64a38d083bb32176b20fc5c062035a0292f8796696"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case011_evidence_audit.json"
+}

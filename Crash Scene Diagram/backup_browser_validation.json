@@ -1,0 +1,2001 @@
+{
+  "Pass": true,
+  "PagesChecked": 100,
+  "CurrentInteractiveReports": 48,
+  "HistoricalInteractiveReports": 48,
+  "Pages": [
+    {
+      "File": "Case002\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case002\\case002_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case003\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case003\\case003_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case004\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case004\\case004_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case006\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case006\\case006_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case007\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case007\\case007_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case009\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case009\\case009_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case010\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case010\\case010_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case011\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case011\\case011_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case012\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case012\\case012_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case013\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case013\\case013_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case015\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case015\\case015_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case019\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case019\\case019_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case020\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case020\\case020_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case021\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case021\\case021_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case022\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case022\\case022_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case023\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case023\\case023_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case024\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case024\\case024_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case025\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case025\\case025_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case026\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case026\\case026_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case027\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case027\\case027_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case028\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case028\\case028_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case029\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case029\\case029_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case030\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case030\\case030_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case034\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case034\\case034_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case035\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case035\\case035_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case037\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case037\\case037_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case038\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case038\\case038_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case039\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case039\\case039_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case043\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case043\\case043_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case044\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case044\\case044_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case045\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case045\\case045_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case048\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case048\\case048_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case049\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case049\\case049_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case051\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case051\\case051_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case052\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case052\\case052_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case053\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case053\\case053_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case054\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case054\\case054_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case055\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case055\\case055_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case057\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case057\\case057_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case058\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case058\\case058_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case059\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case059\\case059_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case060\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case060\\case060_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case061\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case061\\case061_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case063\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case063\\case063_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case064\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case064\\case064_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case065\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case065\\case065_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case066\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case066\\case066_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "GlyphPreview": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case067\\baseline\\v2_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "HistoricalBanner": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "Case067\\case067_hotspot_map.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "Controller": true,
+        "Zoom": true,
+        "SceneImage": true,
+        "Modal": true,
+        "Aerial": true,
+        "AllPendingItems": true,
+        "HotspotLink": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "index.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "CaseLinks": true,
+        "Search": true,
+        "Navigation": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "inference_rules\\baseline_v2_inference_rules.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "inference_rules\\collision_cause_reference\\collision_causes.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    },
+    {
+      "File": "inference_rules\\inference_rules.html",
+      "Pass": true,
+      "Checks": {
+        "Title": true,
+        "NoScriptErrors": true,
+        "NoFailedResources": true,
+        "SelfContained": true
+      },
+      "Errors": [],
+      "FailedResources": [],
+      "OutsideDependencies": []
+    }
+  ]
+}

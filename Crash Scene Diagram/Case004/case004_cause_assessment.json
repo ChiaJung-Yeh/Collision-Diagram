@@ -1,0 +1,658 @@
+{
+  "CaseID": "case004",
+  "Version": "v3",
+  "DiagnosisUnit": "整體熱區",
+  "Hotspots": [
+    {
+      "Hotspot": "H1",
+      "MainClassID": "MC02",
+      "CaseCount": 2,
+      "DesignDecisionTrace": [],
+      "CauseAssessments": [
+        {
+          "AssessmentID": "H1_C20",
+          "ReferenceRuleID": "C20",
+          "CollisionSubtype": "擦撞／同向直行擦撞／近路口換道",
+          "CandidateCause": "換道時機不當、漸變不良或車道預告不足",
+          "ReferenceMechanism": "駕駛接近路口才強行換入轉向車道，侵入鄰車空間",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡"
+          ],
+          "NextEvidence": "上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「擦撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-27；5-1～5-3",
+            "PDFPages": [
+              47,
+              143,
+              144,
+              145
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C21",
+          "ReferenceRuleID": "C21",
+          "CollisionSubtype": "擦撞／同向左轉／直行擦撞",
+          "CandidateCause": "寬大、斜交或多叉路口缺乏清楚導引",
+          "ReferenceMechanism": "路口內軌跡游移，與同向併行車路徑重疊",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向"
+          ],
+          "NextEvidence": "同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「擦撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "5-1～5-3",
+            "PDFPages": [
+              143,
+              144,
+              145
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C25",
+          "ReferenceRuleID": "C25",
+          "CollisionSubtype": "擦撞／案例補充／直行擦撞",
+          "CandidateCause": "近路口停車格或公車停靠區干擾",
+          "ReferenceMechanism": "通行空間縮減、車輛繞行或換道",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "E1"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O001",
+              "Observation": "圖註A位於紅線區，摘要述欲停於路邊，其他機車沿同一外側通行帶接近；只支持停靠操作與外側通行空間重疊，不證明停車格或公車站缺失。",
+              "SceneEvidenceIDs": [
+                "E0009"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立"
+          ],
+          "NextEvidence": "停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「擦撞」的候選機制，不改變10主類熱區。【可見部分】圖註A位於紅線區，摘要述欲停於路邊，其他機車沿同一外側通行帶接近；只支持停靠操作與外側通行空間重疊，不證明停車格或公車站缺失。【仍須查證】停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "13-2；13-8",
+            "PDFPages": [
+              244,
+              250
+            ],
+            "SourceLevel": "案例，需重新驗證"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0009"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C26",
+          "ReferenceRuleID": "C26",
+          "CollisionSubtype": "追撞／直行追撞",
+          "CandidateCause": "前車接受間距不足而切入",
+          "ReferenceMechanism": "後車煞車距離或反應時間不足，前後速差增大",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "切入前後間距、速度與煞車時間序列"
+          ],
+          "NextEvidence": "切入前後間距、速度與煞車時間序列",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】切入前後間距、速度與煞車時間序列；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-1",
+            "PDFPages": [
+              159
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C27",
+          "ReferenceRuleID": "C27",
+          "CollisionSubtype": "追撞／直行追撞",
+          "CandidateCause": "路邊停車壓縮空間使前車減速",
+          "ReferenceMechanism": "後車未及反應前車減速",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "E1"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O001",
+              "Observation": "圖註A位於紅線區，摘要述欲停於路邊，其他機車沿同一外側通行帶接近；只支持停靠操作與外側通行空間重疊，不證明停車格或公車站缺失。",
+              "SceneEvidenceIDs": [
+                "E0009"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "實際停車占用、前車減速與後車跟隨影像"
+          ],
+          "NextEvidence": "實際停車占用、前車減速與後車跟隨影像",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【可見部分】圖註A位於紅線區，摘要述欲停於路邊，其他機車沿同一外側通行帶接近；只支持停靠操作與外側通行空間重疊，不證明停車格或公車站缺失。【仍須查證】實際停車占用、前車減速與後車跟隨影像；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-27；6-1",
+            "PDFPages": [
+              47,
+              159
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0009"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C30",
+          "ReferenceRuleID": "C30",
+          "CollisionSubtype": "追撞／停等追撞",
+          "CandidateCause": "黃燈猶豫區間內前後車對停或行判斷不同",
+          "ReferenceMechanism": "前車煞停而後車預期通過",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "逐秒燈號、車速、距停止線位置、煞停時序及黃燈時長"
+          ],
+          "NextEvidence": "逐秒燈號、車速、距停止線位置、煞停時序及黃燈時長",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】逐秒燈號、車速、距停止線位置、煞停時序及黃燈時長；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-27；6-2～6-3",
+            "PDFPages": [
+              47,
+              160,
+              161
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C31",
+          "ReferenceRuleID": "C31",
+          "CollisionSubtype": "追撞／停等追撞／號誌辨識",
+          "CandidateCause": "號誌燈面位置不當、數量不足或與停止線配置不一致",
+          "ReferenceMechanism": "不同位置駕駛的號誌辨識與停止位置判斷不一致",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "各車道駕駛視角的燈面可見性、遮擋、燈面數量及與停止線關係；須連結實際煞停行為"
+          ],
+          "NextEvidence": "各車道駕駛視角的燈面可見性、遮擋、燈面數量及與停止線關係；須連結實際煞停行為",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】各車道駕駛視角的燈面可見性、遮擋、燈面數量及與停止線關係；須連結實際煞停行為；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-2～6-3；6-8",
+            "PDFPages": [
+              160,
+              161,
+              166
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C32",
+          "ReferenceRuleID": "C32",
+          "CollisionSubtype": "追撞／停等追撞／黃燈時長",
+          "CandidateCause": "黃燈秒數不足",
+          "ReferenceMechanism": "駕駛進入路口的停止或通過判斷餘裕不足",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "當時黃燈設定、進口速度、距離及減速條件；黃燈不足須量算，不能由追撞反推"
+          ],
+          "NextEvidence": "當時黃燈設定、進口速度、距離及減速條件；黃燈不足須量算，不能由追撞反推",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】當時黃燈設定、進口速度、距離及減速條件；黃燈不足須量算，不能由追撞反推；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-3",
+            "PDFPages": [
+              161
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C33",
+          "ReferenceRuleID": "C33",
+          "CollisionSubtype": "追撞／停等或直行追撞／路口尺度",
+          "CandidateCause": "停止線離路緣過遠或路口過寬",
+          "ReferenceMechanism": "增加穿越距離並可能加劇停行判斷與反應差異",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "停止線至路緣與行穿線距離、實際穿越長度、號誌視認及煞停影像"
+          ],
+          "NextEvidence": "停止線至路緣與行穿線距離、實際穿越長度、號誌視認及煞停影像",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】停止線至路緣與行穿線距離、實際穿越長度、號誌視認及煞停影像；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-3；13-15",
+            "PDFPages": [
+              161,
+              257
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C36",
+          "ReferenceRuleID": "C36",
+          "CollisionSubtype": "追撞／案例補充／直行追撞",
+          "CandidateCause": "車速過快、反應不足與不良車道配置",
+          "ReferenceMechanism": "較大的速差或較小的反應餘裕增加追撞可能",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "速度與跟車資料、反應時序及具體車道配置問題；不得把反應不足當成未驗證的萬用解釋"
+          ],
+          "NextEvidence": "速度與跟車資料、反應時序及具體車道配置問題；不得把反應不足當成未驗證的萬用解釋",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】速度與跟車資料、反應時序及具體車道配置問題；不得把反應不足當成未驗證的萬用解釋；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-12；13-2；13-8；13-15",
+            "PDFPages": [
+              170,
+              244,
+              250,
+              257
+            ],
+            "SourceLevel": "案例，需重新驗證"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        }
+      ],
+      "ExtensionRuleAudit": [
+        {
+          "RuleID": "X07",
+          "ObservationID": "V3O001",
+          "MissingFacts": [
+            "core_entry_crossing"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": false
+        },
+        {
+          "RuleID": "X08",
+          "ObservationID": "V3O001",
+          "MissingFacts": [],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": true
+        }
+      ]
+    },
+    {
+      "Hotspot": "H2",
+      "MainClassID": "MC07",
+      "CaseCount": 2,
+      "DesignDecisionTrace": [],
+      "CauseAssessments": [
+        {
+          "AssessmentID": "H2_C01",
+          "ReferenceRuleID": "C01",
+          "CollisionSubtype": "右轉側撞／同向直行與右轉",
+          "CandidateCause": "右轉車未提前靠右",
+          "ReferenceMechanism": "右轉軌跡橫越外側直行車流",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "N"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O002",
+              "Observation": "N約4m接近帶內含直行與右轉路徑，轉角前未分為兩個獨立通道。",
+              "SceneEvidenceIDs": [
+                "E0015"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向"
+          ],
+          "NextEvidence": "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】N約4m接近帶內含直行與右轉路徑，轉角前未分為兩個獨立通道。【仍須查證】同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "2-1",
+            "PDFPages": [
+              51
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0015"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H2_C02",
+          "ReferenceRuleID": "C02",
+          "CollisionSubtype": "右轉側撞／同向直行與右轉",
+          "CandidateCause": "近路口車種分流或路側設施妨礙右轉靠右",
+          "ReferenceMechanism": "機車道、機慢車優先道、慢車道、公車停靠區或停車格可能使轉向車無法提前靠右",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立"
+          ],
+          "NextEvidence": "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "2-2；13-2；13-8",
+            "PDFPages": [
+              52,
+              244,
+              250
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H2_C03",
+          "ReferenceRuleID": "C03",
+          "CollisionSubtype": "右轉側撞／停等起步",
+          "CandidateCause": "機車停等位置未依行向分流",
+          "ReferenceMechanism": "欲直行或兩段左轉機車停在右轉車外側，起步路徑交叉",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "N"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O002",
+              "Observation": "N約4m接近帶內含直行與右轉路徑，轉角前未分為兩個獨立通道。",
+              "SceneEvidenceIDs": [
+                "E0015"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定"
+          ],
+          "NextEvidence": "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【可見部分】N約4m接近帶內含直行與右轉路徑，轉角前未分為兩個獨立通道。【仍須查證】停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-28；2-2",
+            "PDFPages": [
+              48,
+              52
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0015"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H2_C04",
+          "ReferenceRuleID": "C04",
+          "CollisionSubtype": "右轉側撞／快慢實體分隔",
+          "CandidateCause": "快慢車道共用時相且快車道仍有右轉車流",
+          "ReferenceMechanism": "快車道右轉橫越同時放行的慢車道直行車流",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查"
+          ],
+          "NextEvidence": "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "2-1～2-2",
+            "PDFPages": [
+              51,
+              52
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H2_C05",
+          "ReferenceRuleID": "C05",
+          "CollisionSubtype": "右轉側撞／汽機車或機機衝突",
+          "CandidateCause": "轉彎者未注意外側或後方直行機車",
+          "ReferenceMechanism": "未能及時辨識直行車，轉彎路徑與其相交",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證"
+          ],
+          "NextEvidence": "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「右轉側撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-28",
+            "PDFPages": [
+              48
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H2_C28",
+          "ReferenceRuleID": "C28",
+          "CollisionSubtype": "追撞／左轉追撞／右轉追撞",
+          "CandidateCause": "轉向車減速或停等，與後方直行車產生速差",
+          "ReferenceMechanism": "後車未及煞停而撞上轉向車尾",
+          "Status": "PartialGeometryEvidence",
+          "StatusLabel": "部分空間條件支持；完整肇因待驗證",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [
+            "N"
+          ],
+          "SupportedObservations": [
+            {
+              "ObservationID": "V3O002",
+              "Observation": "N約4m接近帶內含直行與右轉路徑，轉角前未分為兩個獨立通道。",
+              "SceneEvidenceIDs": [
+                "E0015"
+              ]
+            }
+          ],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "前車轉向意圖與減速、車道功能、後車車速及跟車距離"
+          ],
+          "NextEvidence": "前車轉向意圖與減速、車道功能、後車車速及跟車距離",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「追撞」的候選機制，不改變10主類熱區。【可見部分】N約4m接近帶內含直行與右轉路徑，轉角前未分為兩個獨立通道。【仍須查證】前車轉向意圖與減速、車道功能、後車車速及跟車距離；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "Low",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "6-1",
+            "PDFPages": [
+              159
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [
+              "E0015"
+            ],
+            "AerialEvidenceID": "AERIAL"
+          }
+        }
+      ],
+      "ExtensionRuleAudit": [
+        {
+          "RuleID": "X04",
+          "ObservationID": "V3O002",
+          "MissingFacts": [],
+          "BlockingFacts": [],
+          "EligibleContactCount": 2,
+          "Fired": true
+        },
+        {
+          "RuleID": "X05",
+          "ObservationID": "V3O002",
+          "MissingFacts": [
+            "separated_outer_band"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 2,
+          "Fired": false
+        },
+        {
+          "RuleID": "X06",
+          "ObservationID": "V3O002",
+          "MissingFacts": [
+            "construction_forced_inner"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": false
+        },
+        {
+          "RuleID": "X07",
+          "ObservationID": "V3O002",
+          "MissingFacts": [
+            "core_entry_crossing"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": false
+        }
+      ]
+    }
+  ]
+}

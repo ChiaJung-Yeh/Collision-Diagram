@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "01edc696a73bbaca796d89b24db1456e68fef8e0f4e21f003640925f12709d7a",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\road_legs.geojson",
+      "SHA256": "3c27a536b1078e9ce2f2ccd06b3c4d3147973c5f5a27fcf5a45bd316370fc3c9"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\directional_carriageways.geojson",
+      "SHA256": "8181a21a0aa5aa328b10b30fb4a384955440b2649aa4f8f2a996a29717fabcfd"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\orthophoto.json",
+      "SHA256": "ee46cf5667e857c0d2180093229ac63b3233dbf7c3dde533176ed0e32b73d6f4"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\orthophoto.png",
+      "SHA256": "ed144623619eeeec5a158ede2d0b06e0197f1235a8623e54363e47fe4d2774c7"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case044_信義路五段_信義路四段_基隆路一段_基隆路二段\\intersection_core.geojson",
+      "SHA256": "b93ef4f4ef5ded7392eee2e1d8af5e1c65a7e4d193e29adb7991bc5c512e726d"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case044_evidence_audit.json"
+}

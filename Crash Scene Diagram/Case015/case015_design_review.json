@@ -1,0 +1,80 @@
+{
+  "CaseID": "case015",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {
+        "separated_outer_band": true,
+        "turn_control_caption": true,
+        "guidance_present": true
+      },
+      "Observation": "N快慢通行帶由實體／分隔帶區別，快車道右轉跨外側續行路徑；圖有禁止右轉標誌，未核實適用時段，不能斷言合法同步放行。",
+      "SceneEvidenceIDs": [
+        "E0006"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case015\\C6A058462_001_01.png",
+          "SHA256": "59060573a0caf89ce8de3c61aa7dc06b9c561710ad30bcb1f6ed3848b218a158",
+          "EventID": "C6A058462_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "outer_right_only": true
+      },
+      "Observation": "S第4直右、第5右轉箭頭，右轉由第4起始與第5續行位置交會；不以第5畫右轉箭頭便判其直行一定違規。",
+      "SceneEvidenceIDs": [
+        "E0016"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0016",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case015\\CAA042596_001_01.png",
+          "SHA256": "a96d508ce3b5fcf13815429c0c50b786375fe31e0cf095ecacf6b161ff4c4e76",
+          "EventID": "CAA042596_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case015_中華路一段_中華路二段_南寧路_桂林路_愛國西路\\orthophoto.png",
+    "SHA256": "ace377f2d7c0b22fc045ef4e14eec0b530f0b641487bf9bbc602f97427cdf321",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case015_中華路一段_中華路二段_南寧路_桂林路_愛國西路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W_lower",
+    "W_upper"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0006",
+    "E0016"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

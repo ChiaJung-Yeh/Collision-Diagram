@@ -1,0 +1,86 @@
+{
+  "CaseID": "case034",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "NE",
+      "LaneScope": null,
+      "Facts": {
+        "guidance_present": true,
+        "exceptional_obstruction": true
+      },
+      "Observation": "同向前後接觸，圖註另有開警鳴器車穿越；核心曲線與槽化島可見，不能推論完全無導引。",
+      "SceneEvidenceIDs": [
+        "E0006"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case034\\C6A055847_001_01.png",
+          "SHA256": "670817954a2d3b54de5dff0837942e0e692e3fbf792b26e4697eb4987f5d670a",
+          "EventID": "C6A055847_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "SW",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "guidance_present": true,
+        "skewed_path": true
+      },
+      "Observation": "SW第3直右，旁有槽化島與非正交分支；已有導引線，前後與右轉旁側接觸分為子型保留。",
+      "SceneEvidenceIDs": [
+        "E0005",
+        "E0004"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0005",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case034\\C6A055399_001_01.png",
+          "SHA256": "3c209cc06ccf19d4d64516ae129033122f393128c630ae14ba8247c453129332",
+          "EventID": "C6A055399_primary"
+        },
+        {
+          "EvidenceID": "E0004",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case034\\C6A055137_001_01.png",
+          "SHA256": "f342edd2c04c0639887b458f1a7863c0621e74bd543b0b6d5020fd8f9f77b084",
+          "EventID": "C6A055137_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\orthophoto.png",
+    "SHA256": "94cf39ccce17e5c2b92034f07b860d34d0b7e37b47a7c2528e325e9626dc0230",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case034_西園路二段_東園街\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "NE",
+    "SE",
+    "SW"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0004",
+    "E0005",
+    "E0006"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

@@ -1,0 +1,81 @@
+{
+  "CaseID": "case045",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": [
+        "2"
+      ],
+      "Facts": {
+        "exclusive_left": true,
+        "shared_left": true,
+        "guidance_present": true
+      },
+      "Observation": "E第1僅左轉、第2直左、第3直行、第4直右，核心有左轉曲線；具專用道但鄰接共用帶仍承擔左轉與續行，不能標整個入口缺專用道。",
+      "SceneEvidenceIDs": [
+        "E0003"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case045\\CAA041003_001_01.png",
+          "SHA256": "8786a1ed68d37f5d98a76804217934cee2e42873ef2d7d8199114213f803eb13",
+          "EventID": "CAA041003_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {
+        "inner_straight_only_with_turn": true,
+        "turn_control_caption": true
+      },
+      "Observation": "S內側第1畫直行而圖示有左轉；另一方向有時段禁轉標誌，完整適用管制仍待核對，未自動以缺專用道當成問題。",
+      "SceneEvidenceIDs": [
+        "E0001"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0001",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case045\\CAA040360_001_01.png",
+          "SHA256": "5b2786629b5899b7118cf9c5941dc2d468384a0aa71cc0c5cea89211229add46",
+          "EventID": "CAA040360_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case045_南海路_重慶南路二段\\orthophoto.png",
+    "SHA256": "4a0ee5c4804e1347e0f2ea654fd38f259798d321f737243253d3472b3aa2a969",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case045_南海路_重慶南路二段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0001",
+    "E0003"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

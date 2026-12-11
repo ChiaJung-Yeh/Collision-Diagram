@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5065386891365,
+          25.037284514568423
+        ]
+      },
+      "properties": {
+        "case_id": "C6A056022",
+        "event_id": "C6A056022_secondary_C_unknown",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "C",
+          "B": "A或B未確定"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          523,
+          542
+        ],
+        "SceneObservation": "C右側身有碰撞車損，未說明A或B與C配對。",
+        "review_note": "車損不能單獨決定碰撞對手與型態，保留未明。",
+        "ContactParties": [
+          "C",
+          "A或B未確定"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "C",
+            "FromLegID": null,
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": null,
+            "Lane": "同區車損",
+            "MovementScope": "core_area_origin",
+            "AdjacentLegID": "W_upper",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": null
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case015\\C6A056022_001_01.png",
+        "SourceSHA256": "204e5aebf0e867958564ee27d68917354d20b284a7a96935139d25a4cde1e93b",
+        "EvidenceImage": "evidence/C6A056022_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.5065386891365,
+            25.037284514568423
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

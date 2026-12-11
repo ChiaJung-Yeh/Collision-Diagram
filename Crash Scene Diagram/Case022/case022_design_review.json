@@ -1,0 +1,62 @@
+{
+  "CaseID": "case022",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true,
+        "shared_right": true,
+        "guidance_present": true,
+        "skewed_path": true
+      },
+      "Observation": "W內側直左、外側直右，E/W軸線彎折、內側核心虛線可見；不能稱完全缺乏導引，也未把斜交本身當作導引失效。",
+      "SceneEvidenceIDs": [
+        "E0003",
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case022\\CEA035573_001_01.png",
+          "SHA256": "184d06984c637d3ab8b9d7d2cca46337c3ddb8ed0ae4a12cce0c84dab4c2aab4",
+          "EventID": "CEA035573_primary"
+        },
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case022\\CEA042673_002_01.png",
+          "SHA256": "4e1217fb2a643efeb1032806741178494a7b2cd271f6f466dc6ae71ac3e98ea0",
+          "EventID": "CEA042673_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\orthophoto.png",
+    "SHA256": "364639cfe44903f0e83c8cbec9f32845fac8421114cec690df0871582f84725f",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case022_木柵路一段_木柵路一段59巷_和興路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0003",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

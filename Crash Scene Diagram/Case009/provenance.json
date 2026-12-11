@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "bf7074c2b9c3078ea3e05b4e47dab419f01d2109e0e5109f45fb3e4ab2c1da03",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\road_legs.geojson",
+        "SHA256": "fa959fc509b8b9a8e4caf3faf5d1762d5124766f2a3eaa89f28c25e70a74d020"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\directional_carriageways.geojson",
+        "SHA256": "c17598726da5700ad806180e926b1f8a33e4d9071adf5a2641e547d4ab9bcfd2"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\orthophoto.json",
+        "SHA256": "40cb6532599eef143b34b918bab2c98c77ebcd86f139e54fcc4bcd6c991bffaa"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\orthophoto.png",
+        "SHA256": "4a923f229fd0b1a4ff8341e561333d576e399334477648db6ed6c08660929f08"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\intersection_core.geojson",
+        "SHA256": "787bf71713cb04071e0b281599921eb6a4af87f99c3b5750fbc3f3fb4534acbd"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case009_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "40751f20fd61e25fccd977af3658b0dd926628597b47b33cf8479d3fb30c31aa",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\road_legs.geojson",
+      "SHA256": "fa959fc509b8b9a8e4caf3faf5d1762d5124766f2a3eaa89f28c25e70a74d020"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\directional_carriageways.geojson",
+      "SHA256": "c17598726da5700ad806180e926b1f8a33e4d9071adf5a2641e547d4ab9bcfd2"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\orthophoto.json",
+      "SHA256": "40cb6532599eef143b34b918bab2c98c77ebcd86f139e54fcc4bcd6c991bffaa"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\orthophoto.png",
+      "SHA256": "4a923f229fd0b1a4ff8341e561333d576e399334477648db6ed6c08660929f08"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\intersection_core.geojson",
+      "SHA256": "787bf71713cb04071e0b281599921eb6a4af87f99c3b5750fbc3f3fb4534acbd"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "8d6fabbc0d4e579b2f12d8603bb40e3939af674b31c7c9a0efb41876799d0f29",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

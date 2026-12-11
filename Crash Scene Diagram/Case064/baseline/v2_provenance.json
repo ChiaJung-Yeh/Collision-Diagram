@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "276f1d1b2f4126302157d107faac22233be4766bf78dbd1956ce1b59a914371d",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\road_legs.geojson",
+      "SHA256": "9132e32c1098c55034a3883c97c9c2d317edf79aaa0da8095752707acc280a08"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\directional_carriageways.geojson",
+      "SHA256": "8c89dc040683a60be59d516ad1f999bf7676866b7b46543e1bda0963290b0c5a"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\orthophoto.json",
+      "SHA256": "8c94125683141b0610645ff1f85a1d05a77d839d5eb796bef9104491f881c6b6"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\orthophoto.png",
+      "SHA256": "ef2067b6c268e5b1b6e75a96efbba7483edc2ea84db08f87799eb1fce160faa1"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\intersection_core.geojson",
+      "SHA256": "14f277df2957d82391152523159197e37d1abc34bd4044dc86560396885fe9ce"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case064_evidence_audit.json"
+}

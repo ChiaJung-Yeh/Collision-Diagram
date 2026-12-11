@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "989a7c835e754b4ed7c2590d3bb692dd9e7444b2b4bd47e5268d154e241d3faf",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\road_legs.geojson",
+      "SHA256": "b431a77326e4a1304bfc71aeba06d5a23cb8222fa91e54cfaf16fb6e84975ae8"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\directional_carriageways.geojson",
+      "SHA256": "fe47d1a74d82c3dbaad989059b995563ac5e33321bc06eb540b855a1d555be26"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\orthophoto.json",
+      "SHA256": "8bb893b568d958a27f32013ce2de934e170afe5a28c004512e613d9960acb365"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\orthophoto.png",
+      "SHA256": "e1e5116847322c4c345f047b8955915b31be57ece7bff7891e2fa600fa440874"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\intersection_core.geojson",
+      "SHA256": "19939da973e4dd138d56965fba4f9619df5cc1d23378a2eb92d17fbd05dc09fb"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case013_evidence_audit.json"
+}

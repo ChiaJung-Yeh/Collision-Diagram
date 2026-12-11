@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5229323506355,
+          25.068566516089543
+        ]
+      },
+      "properties": {
+        "case_id": "C7A142293",
+        "event_id": "C7A142293_secondary_BC",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "C"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          648,
+          604
+        ],
+        "SceneObservation": "B在主要碰撞後，再撞北側待轉格C左側車身。",
+        "review_note": "待轉靜止車及碰撞後偏移關係沒有吻合的原PDF型態，保留null及原始角色。",
+        "ContactParties": [
+          "B",
+          "C"
+        ],
+        "IsPrimary": false,
+        "Movements": [
+          {
+            "ActorID": "B",
+            "FromLegID": "E",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "首次碰撞後偏向北側",
+            "MovementScope": "across_core",
+            "Direction": null,
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 270.7,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "C",
+            "FromLegID": null,
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": null,
+            "Lane": "北側待轉格靜止待轉往南",
+            "MovementScope": "core_area_origin",
+            "AdjacentLegID": "N",
+            "HeadingReferenceFeatureID": "N_inbound",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": null
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case010\\C7A142293_001_01.png",
+        "SourceSHA256": "2cf2c3a3df006d548d6f650995585eb7293d601c7333f5a32884a5e79b1edde6",
+        "EvidenceImage": "evidence/C7A142293_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.5229323506355,
+            25.068566516089543
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+開啟 index.html 檢視目前48個路口的互動報告。
+本資料夾完整備份v3的報告、圖片、圖元、JSON／GeoJSON、規則及程式。
+Case*/baseline 為v2歷史快照，已標示版本並修正相對連結；歷史規則頁連至其v2資料。
+來源v3及原GIS未修改。功能連結均以本資料夾內檔案為目標。來源路徑及雜湊等稽核文字保留原始記載。
+備份清單：backup_manifest.json；連結與互動檢查：backup_validation.json。

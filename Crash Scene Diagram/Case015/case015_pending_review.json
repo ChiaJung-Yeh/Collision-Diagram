@@ -1,0 +1,325 @@
+{
+  "CaseID": "case015",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [
+    {
+      "ProblemKey": "near_crossing:N",
+      "PossibleProblem": "轉向或入格導入與續行通路可能交織",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H1"
+      ],
+      "RelatedLegIDs": [
+        "N"
+      ],
+      "Reasons": [
+        "快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。"
+      ],
+      "AvailableEvidence": [
+        "N快慢通行帶由實體／分隔帶區別，快車道右轉跨外側續行路徑；圖有禁止右轉標誌，未核實適用時段，不能斷言合法同步放行。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。"
+      ],
+      "ManualChecks": [
+        "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+        "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。"
+      ],
+      "RequiredData": [
+        "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。"
+      ],
+      "ConfidenceLevels": [
+        "Medium"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:1",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "N"
+          ],
+          "RuleID": "X05"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0006"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H1",
+          "LegID": "N",
+          "Clues": [
+            "N快慢通行帶由實體／分隔帶區別，快車道右轉跨外側續行路徑；圖有禁止右轉標誌，未核實適用時段，不能斷言合法同步放行。"
+          ],
+          "InferenceBasis": [
+            "快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。"
+          ],
+          "ManualChecks": [
+            "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+            "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0006"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0006",
+            "E0008"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "N",
+              "DerivedRuleID": "X05",
+              "PositiveFacts": [
+                "separated_outer_band"
+              ],
+              "Observation": "N快慢通行帶由實體／分隔帶區別，快車道右轉跨外側續行路徑；圖有禁止右轉標誌，未核實適用時段，不能斷言合法同步放行。",
+              "FacilitySceneEvidenceIDs": [
+                "E0006"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0006",
+                "E0008"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X05"
+          ],
+          "IndependentCrashCounts": [
+            2
+          ]
+        }
+      ],
+      "PendingID": "P001",
+      "Confidence": "Medium"
+    },
+    {
+      "ProblemKey": "near_crossing:S",
+      "PossibleProblem": "轉向或入格導入與續行通路可能交織",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H2"
+      ],
+      "RelatedLegIDs": [
+        "S"
+      ],
+      "Reasons": [
+        "轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。"
+      ],
+      "AvailableEvidence": [
+        "S第4直右、第5右轉箭頭，右轉由第4起始與第5續行位置交會；不以第5畫右轉箭頭便判其直行一定違規。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+      ],
+      "ManualChecks": [
+        "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+        "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+      ],
+      "RequiredData": [
+        "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+      ],
+      "ConfidenceLevels": [
+        "Medium"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H2:DIAGNOSIS:1",
+          "Hotspot": "H2",
+          "LegIDs": [
+            "S"
+          ],
+          "RuleID": "X04"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0016"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H2",
+          "LegID": "S",
+          "Clues": [
+            "S第4直右、第5右轉箭頭，右轉由第4起始與第5續行位置交會；不以第5畫右轉箭頭便判其直行一定違規。"
+          ],
+          "InferenceBasis": [
+            "轉向與續行使用同一接近帶，轉角分離位置同時要處理旁側掃掠及前後減速差；若右轉從較內位置起始，還會跨越外側續行通路。這支持檢查靠右與分流條件，不認定駕駛未注意或實際起步相位。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+          ],
+          "ManualChecks": [
+            "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+            "逐車種核對轉向起點、允許行向、右轉排隊及減速序列，評估提前分流。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0016"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0020"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O002",
+              "SiteFactID": null,
+              "LegID": "S",
+              "DerivedRuleID": "X04",
+              "PositiveFacts": [
+                "shared_right"
+              ],
+              "Observation": "S第4直右、第5右轉箭頭，右轉由第4起始與第5續行位置交會；不以第5畫右轉箭頭便判其直行一定違規。",
+              "FacilitySceneEvidenceIDs": [
+                "E0016"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0016",
+                "E0017",
+                "E0018",
+                "E0020"
+              ],
+              "SourceKey": "H2:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X04"
+          ],
+          "IndependentCrashCounts": [
+            4
+          ]
+        }
+      ],
+      "PendingID": "P002",
+      "Confidence": "Medium"
+    }
+  ],
+  "SourceCoverageKeys": [
+    "H1:DIAGNOSIS:1",
+    "H2:DIAGNOSIS:1"
+  ],
+  "ItemCount": 2,
+  "SourceCount": 2,
+  "SelectionAudit": [
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C01",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C02",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C03",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C04",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C05",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C28",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C01",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C02",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C03",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C04",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C05",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H2_C28",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H2:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    }
+  ],
+  "ExcludedSourceCount": 14
+}

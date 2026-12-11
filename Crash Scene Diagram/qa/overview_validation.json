@@ -1,0 +1,10 @@
+{
+  "Pass": true,
+  "Checks": {
+    "Index48": true,
+    "IndexSearch": true,
+    "Rules51": true,
+    "RuleSearch": true,
+    "MobileTable": true
+  }
+}

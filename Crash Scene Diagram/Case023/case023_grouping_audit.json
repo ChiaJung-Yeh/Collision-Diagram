@@ -1,0 +1,179 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "CEA036032_primary",
+        "CEA036139_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CEA036032",
+        "CEA036139"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "connector",
+              "connector_inbound"
+            ],
+            [
+              "leg",
+              "W",
+              "W_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 1.35,
+      "FactFlags": {
+        "P_left_opposed": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "CEA036032_primary",
+            "CEA036139_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0005",
+            "E0006"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "W"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "CEA036032_primary",
+            "CEA036139_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0005",
+            "E0006"
+          ],
+          "SiteFact": {
+            "FactID": "site_W",
+            "LegID": "W",
+            "LaneScope": null,
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖明示試院N與76巷S錯開、兩核心間有連接段；西側W入口內側兼左轉，對向西行外側通行位置接近N巷口。航照及原GISconnector分向可對上，部分圖有施工、槽化與時段禁轉標誌，但完整條件不全。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。",
+            "LanePositionScope": "inner",
+            "ScopeVerification": "原圖直左共用箭頭位於內側；外側左轉及起步車道未明者不以此標籤解釋。",
+            "ScopeReviewedEvidenceImages": [
+              "CEA036032_001_01.jpg"
+            ]
+          },
+          "TargetLegIDs": [
+            "W"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 2
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 2
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 2
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "CEA030715_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA033418_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "CEA035007_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CEA035842_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA036362_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CEA036430_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA036449_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA036670_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "CEA036714_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC01"
+    },
+    {
+      "EventID": "CEA036812_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CEA038275_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CEA042457_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    }
+  ]
+}

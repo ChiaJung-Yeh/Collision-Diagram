@@ -1,0 +1,171 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "C8A146932_primary",
+        "C8A149995_primary",
+        "C8A147709_primary",
+        "C8A148216_primary"
+      ],
+      "UniqueCrashIDs": [
+        "C8A146932",
+        "C8A147709",
+        "C8A148216",
+        "C8A149995"
+      ],
+      "GroupingKey": [
+        "MC07",
+        [
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 4.53,
+      "FactFlags": {
+        "P_right": true,
+        "R_Problem_09": true
+      },
+      "FactReceipts": {
+        "P_right": {
+          "EventIDs": [
+            "C8A146932_primary",
+            "C8A149995_primary",
+            "C8A147709_primary",
+            "C8A148216_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0008"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "S"
+          ]
+        },
+        "R_Problem_09": {
+          "EventIDs": [
+            "C8A146932_primary",
+            "C8A149995_primary",
+            "C8A147709_primary",
+            "C8A148216_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0008"
+          ],
+          "SiteFact": {
+            "FactID": "site_S",
+            "LegID": "S",
+            "LaneScope": null,
+            "Tags": [
+              "cross_slow_band"
+            ],
+            "ObservedStatement": "現場圖S有一般第1/2、公車專用帶、分隔設施及外側第4機車通路與停等框，內側右轉需跨外側續行帶；航照確認既有S入口、E受納及N續行。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "S"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 4
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 4
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 4
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "C8A128726_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "C8A136903_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C8A146919_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C8A149071_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C8A150906_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C8A152568_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "C9A053055_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C9A054286_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C8A149071_secondary_1",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "CaseID": "case009",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "E第3前後接觸，摘要記前車因行人穿越而煞車；不能改寫為黃燈不足。",
+      "SceneEvidenceIDs": [
+        "E0014"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0014",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case009\\C7A148009_001_01.png",
+          "SHA256": "a9906530d1554874fbc278420547810cb9c1b3505c5310a824187a94c9462004",
+          "EventID": "C7A148009_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "guidance_present": true,
+        "turn_control_caption": true
+      },
+      "Observation": "W內側為公車專用空間，其他車道有直行／直右箭頭；圖載05至24禁止左轉且公車除外，核心已有虛線導引，需先核對事故時段與車種管制再談一般左轉專用道。",
+      "SceneEvidenceIDs": [
+        "E0001",
+        "E0006",
+        "E0013"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0001",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case009\\C7A141245_001_01.png",
+          "SHA256": "01f26bbd5ee1210a5f6977a58a193d817f50068e37ca202bd57d542a4c568ec4",
+          "EventID": "C7A141245_primary"
+        },
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case009\\C7A142933_001_01.png",
+          "SHA256": "5b1e91a4feb3ccc45f8b1c2fc08af0135fd0c136e1f7b1082c570ec41870cfd9",
+          "EventID": "C7A142933_primary"
+        },
+        {
+          "EvidenceID": "E0013",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case009\\C7A147842_001_01.png",
+          "SHA256": "0ec9df0642bdf213574010e63e91747746676e616b2e7e18e53bfc71b099807a",
+          "EventID": "C7A147842_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O003",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true
+      },
+      "Observation": "N外側第4為直右共用，機車停等框跨近端兩位置；摘要載同第4起步右轉與直行接觸，未據此推定機車必然停錯。",
+      "SceneEvidenceIDs": [
+        "E0022"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0022",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case009\\C7A154880_001_01.png",
+          "SHA256": "47ab9d43e586a5522a65fe9fa30edab39bf8f19662e893f4905eb8fadf3b6477",
+          "EventID": "C7A154880_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\orthophoto.png",
+    "SHA256": "4a923f229fd0b1a4ff8341e561333d576e399334477648db6ed6c08660929f08",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case009_中山北路二段_民權西路_民權東路一段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0001",
+    "E0006",
+    "E0013",
+    "E0014",
+    "E0022"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

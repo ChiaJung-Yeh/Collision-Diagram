@@ -1,0 +1,301 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "C6A058965_primary",
+        "C6A058462_primary"
+      ],
+      "UniqueCrashIDs": [
+        "C6A058462",
+        "C6A058965"
+      ],
+      "GroupingKey": [
+        "MC07",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "S",
+              "S_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "W_lower",
+              "W_lower_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 2.71,
+      "FactFlags": {
+        "P_right": true,
+        "R_Problem_09": true
+      },
+      "FactReceipts": {
+        "P_right": {
+          "EventIDs": [
+            "C6A058965_primary",
+            "C6A058462_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0006",
+            "E0008"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "N"
+          ]
+        },
+        "R_Problem_09": {
+          "EventIDs": [
+            "C6A058965_primary",
+            "C6A058462_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0006",
+            "E0008"
+          ],
+          "SiteFact": {
+            "FactID": "site_N",
+            "LegID": "N",
+            "LaneScope": null,
+            "Tags": [
+              "cross_slow_band"
+            ],
+            "ObservedStatement": "現場圖N入口有快慢車道分隔，快車道右轉南寧需跨外側慢車通行帶；W_upper為桂林、W_lower才是南寧，航照及原路肢已核對。部分圖標快車道禁止右轉，但完整管制與適用條件未核實。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "N"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H2",
+      "EventIDs": [
+        "CAA044030_primary",
+        "CAA042596_primary",
+        "CAA043601_primary",
+        "CAA043546_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CAA042596",
+        "CAA043546",
+        "CAA043601",
+        "CAA044030"
+      ],
+      "GroupingKey": [
+        "MC07",
+        [
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "E",
+              "E_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "S",
+              "S_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 3.08,
+      "FactFlags": {
+        "P_right": true,
+        "R_Problem_08": true
+      },
+      "FactReceipts": {
+        "P_right": {
+          "EventIDs": [
+            "CAA044030_primary",
+            "CAA042596_primary",
+            "CAA043601_primary",
+            "CAA043546_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0016",
+            "E0017",
+            "E0018",
+            "E0020"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "S"
+          ]
+        },
+        "R_Problem_08": {
+          "EventIDs": [
+            "CAA044030_primary",
+            "CAA042596_primary",
+            "CAA043601_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0016",
+            "E0018",
+            "E0020"
+          ],
+          "SiteFact": {
+            "FactID": "site_S",
+            "LegID": "S",
+            "LaneScope": [
+              "4"
+            ],
+            "Tags": [
+              "marked_shared_right"
+            ],
+            "ObservedStatement": "現場圖S入口第4為直行兼右轉、第5也有右轉箭頭，內側第4轉向線跨外側第5路徑，前方有機車停等框及行穿線；原航照對上S入向與E受納，不因頁面旋轉把S叫西側。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "S"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 4
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 4
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 4
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "C6A055321_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A056022_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A056083_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A056148_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC06"
+    },
+    {
+      "EventID": "C6A057910_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A058610_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C6A059935_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "CAA040451_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC05"
+    },
+    {
+      "EventID": "CAA041270_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC04"
+    },
+    {
+      "EventID": "CAA041395_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CAA041543_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC10"
+    },
+    {
+      "EventID": "CAA042051_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CAA042111_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC09"
+    },
+    {
+      "EventID": "CAA043814_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "C6A056022_secondary_C_unknown",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "CaseID": "case060",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [
+    {
+      "ProblemKey": "near_crossing:S",
+      "PossibleProblem": "轉向或入格導入與續行通路可能交織",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H1"
+      ],
+      "RelatedLegIDs": [
+        "S"
+      ],
+      "Reasons": [
+        "快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。",
+        "圖示封閉／交通錐壓縮原接近路徑，轉向車改由內側進入轉角，再跨仍開放的外側續行通路；施工交通維持的轉向導入可能與機車通路不相容。此機制只適用有施工圖證的時期子群。"
+      ],
+      "AvailableEvidence": [
+        "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+        "取得同時期交維圖與交通錄影，核對封閉階段、車種分流、提前轉向預告及替代導入。"
+      ],
+      "ManualChecks": [
+        "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+        "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+        "取得同時期交維圖與交通錄影，核對封閉階段、車種分流、提前轉向預告及替代導入。"
+      ],
+      "RequiredData": [
+        "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+        "取得同時期交維圖與交通錄影，核對封閉階段、車種分流、提前轉向預告及替代導入。"
+      ],
+      "ConfidenceLevels": [
+        "Low"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:1",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "S"
+          ],
+          "RuleID": "X05"
+        },
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:2",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "S"
+          ],
+          "RuleID": "X06"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0005"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H1",
+          "LegID": "S",
+          "Clues": [
+            "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。"
+          ],
+          "InferenceBasis": [
+            "快慢／機車通路已有分隔，而內側轉向曲線在分隔端橫越外側續行通路；可能使提前靠右與保持車種分流的要求難以同時滿足。圖示路徑支持空間矛盾，同步放行與合法管制尚未知。",
+            "圖示封閉／交通錐壓縮原接近路徑，轉向車改由內側進入轉角，再跨仍開放的外側續行通路；施工交通維持的轉向導入可能與機車通路不相容。此機制只適用有施工圖證的時期子群。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+            "取得同時期交維圖與交通錄影，核對封閉階段、車種分流、提前轉向預告及替代導入。"
+          ],
+          "ManualChecks": [
+            "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+            "核對分隔端開口、禁轉條件、兩通路放行及右轉導入位置；不能僅因分隔存在要求拆除。",
+            "取得同時期交維圖與交通錄影，核對封閉階段、車種分流、提前轉向預告及替代導入。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0005"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0004",
+            "E0005",
+            "E0006",
+            "E0008"
+          ],
+          "Grounding": [
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "S",
+              "DerivedRuleID": "X05",
+              "PositiveFacts": [
+                "separated_outer_band"
+              ],
+              "Observation": "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。",
+              "FacilitySceneEvidenceIDs": [
+                "E0005"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0004",
+                "E0005",
+                "E0006",
+                "E0008"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            },
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "S",
+              "DerivedRuleID": "X06",
+              "PositiveFacts": [
+                "construction_forced_inner"
+              ],
+              "Observation": "S有一般車道、公車帶、分隔及外側機車通路；E0005明畫交通錐及外側施工封閉，摘要記轉向車受封閉改走內側第1再右轉跨外側續行。僅該施工時期子群有此證據。",
+              "FacilitySceneEvidenceIDs": [
+                "E0005"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0005"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:2",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "X05",
+            "X06"
+          ],
+          "IndependentCrashCounts": [
+            4,
+            1
+          ]
+        }
+      ],
+      "PendingID": "P001",
+      "Confidence": "Low"
+    }
+  ],
+  "SourceCoverageKeys": [
+    "H1:DIAGNOSIS:1",
+    "H1:DIAGNOSIS:2"
+  ],
+  "ItemCount": 1,
+  "SourceCount": 2,
+  "SelectionAudit": [
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C01",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C02",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C03",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C04",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C05",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C28",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:2",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    }
+  ],
+  "ExcludedSourceCount": 7
+}

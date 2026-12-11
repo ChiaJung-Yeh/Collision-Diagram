@@ -1,0 +1,110 @@
+{
+  "CaseID": "case048",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "N",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true
+      },
+      "Observation": "N內側直左、外側直右，跨帶左轉與內側續行相遇；以原N行向而非頁面右側命名。",
+      "SceneEvidenceIDs": [
+        "E0014"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0014",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case048\\C6A060057_001_01.png",
+          "SHA256": "cf2963388896bf0f61a5d65ae27e1a32e7d8f890a4d3d4312814bfe224970a20",
+          "EventID": "C6A060057_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "E",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true,
+        "turn_control_caption": true
+      },
+      "Observation": "E桂林內側直左共用，現場圖另有時段禁轉紅牌，需核實適用，不能由有左轉碰撞證明號誌未分隔。",
+      "SceneEvidenceIDs": [
+        "E0007"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0007",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case048\\C6A057061_C6A057061_001_02_9999_202505162158403133_1.png",
+          "SHA256": "0d50110419207b60c07ecb987c17dcfd6ffc33b6579d2a33f1dfe9ffdb03d224",
+          "EventID": "C6A057061_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O003",
+      "LegID": "S",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true
+      },
+      "Observation": "S康定內側直左共用，對向外側續行穿過左轉曲線；核心另有交叉行穿線。",
+      "SceneEvidenceIDs": [
+        "E0006"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case048\\C6A056699_001_01.png",
+          "SHA256": "21ddd2ad57c9cda87e7064ba25780984cb039e41d78972b7227a1157c3d156e8",
+          "EventID": "C6A056699_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case048_桂林路_康定路\\orthophoto.png",
+    "SHA256": "aa3590c1fbc2c497218d7382315335f646c3250333c088db498d409082f6f60a",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case048_桂林路_康定路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0006",
+    "E0007",
+    "E0014"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

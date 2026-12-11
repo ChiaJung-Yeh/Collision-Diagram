@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "9cec54d85d242a214054c3756b00c4898ffbd1001dd5e1230e8715d817cabcc9",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\road_legs.geojson",
+      "SHA256": "b892567b8be1aa55453203b09c2303c4a0a520c50cb5f66e744e87637b370b4d"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\directional_carriageways.geojson",
+      "SHA256": "7324fee80528d11d421c9a66ba78acfde8a86849deac5843d6e373115b6c9464"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\orthophoto.json",
+      "SHA256": "4a1e16dcd7b0eaf2a3d3b0f4cff3104290c2dfd109d82549efdf412d2615066a"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\orthophoto.png",
+      "SHA256": "c974752642b3eec1778c005d8d027c97fa012e552905966138ef9f31cb2e6e33"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case053_長安西路_塔城街\\intersection_core.geojson",
+      "SHA256": "fa930109cf9be2b49b12bf8c97789c651fb7ddf11309caa1b82643f0fbf7dcfb"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case053_evidence_audit.json"
+}

@@ -1,0 +1,1630 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50766521692273,
+          25.048783534033202
+        ]
+      },
+      "properties": {
+        "case_id": "C5A068086",
+        "event_id": "C5A068086_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "C"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 90,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          674,
+          520
+        ],
+        "SceneObservation": "北字朝右；B/C N第2右轉W稱路面不明油漬各自摔倒，皆稱未碰其他車；A圖註為不明油漬人路物。",
+        "review_note": "非接觸多車自摔，油漬為自述／現場註記而非已鑑定共同碰撞原因，不畫B-C。",
+        "ContactParties": [
+          "B",
+          "C"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "B",
+            "FromLegID": "N",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "2自摔",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__W_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 196.0,
+            "OutgoingBearingDeg": 283.7
+          },
+          {
+            "ActorID": "C",
+            "FromLegID": "N",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "2自摔",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__W_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 196.0,
+            "OutgoingBearingDeg": 283.7
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C5A068086_001_01Z.jpg",
+        "SourceSHA256": "c8b74b0b3c4e5a28dcff9c71e7839826aae9c8b77b6d52f263e6421c1e60db56",
+        "EvidenceImage": "evidence/C5A068086_001_01Z.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50766521692273,
+            25.048783534033202
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50786638259885,
+          25.04864745726768
+        ]
+      },
+      "properties": {
+        "case_id": "C5A071263",
+        "event_id": "C5A071263_primary",
+        "symbol_type": "同向直行擦撞",
+        "SymbolID": "S07",
+        "TemplateVariantID": "S07_V1",
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "A"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "E_inbound",
+        "north_screen_deg": 165,
+        "compass_aerial_consistency": "rotated_schematic_axes_checked_against_written_streets_and_aerial",
+        "anchor_pixel": [
+          749,
+          576
+        ],
+        "SceneObservation": "北字朝下偏右15度；A E西行第3右偏，右身與同向第4B左身擦撞。",
+        "review_note": "E來源側移，不與W下橋跨平面混群；依實際字母映射內側A向外。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "3向右偏",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 284.5,
+            "OutgoingBearingDeg": 283.7
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "4",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 284.5,
+            "OutgoingBearingDeg": 283.7
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C5A071263_001_01.png",
+        "SourceSHA256": "82646e6fee927995076bd7ba198240c3d8efe8f68beb98011fe8f421a262ee12",
+        "EvidenceImage": "evidence/C5A071263_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50786638259885,
+            25.04864745726768
+          ]
+        },
+        "CompassStatus": "rotated_schematic_axes_checked_against_written_streets_and_aerial",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC02",
+        "MainClass": "直行車輛同向碰撞",
+        "reference_bearing_deg": 284.5,
+        "rotation_deg_cw": 194.5,
+        "rotation_deg_ccw": 165.5,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S07_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50760352611539,
+          25.04873493520571
+        ]
+      },
+      "properties": {
+        "case_id": "C5A079180",
+        "event_id": "C5A079180_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 270,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          651,
+          540
+        ],
+        "SceneObservation": "北字朝左；A/B皆橋面W東行第5左轉N，摘要只說交通事故，未載接觸部位／先後。",
+        "review_note": "無法確認同向雙左側擦或左轉前後追撞，留null。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "橋面5左轉",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 16.1
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "橋面5左轉",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 16.1
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C5A079180_001_01.png",
+        "SourceSHA256": "7ee8b4056e25a0e4d1771fa91231a4780e653b2a6634edafe2b951d03383817a",
+        "EvidenceImage": "evidence/C5A079180_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50760352611539,
+            25.04873493520571
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50752842426296,
+          25.048540539703094
+        ]
+      },
+      "properties": {
+        "case_id": "C6A053327",
+        "event_id": "C6A053327_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          623,
+          620
+        ],
+        "SceneObservation": "A橋面W東行第4向右往南側核心待轉區，與平面W東行B接觸。",
+        "review_note": "共同橋4跨平面帶，部位未載，採S15路徑候選；待轉目的不是S一般出口，ToLeg=null。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "4",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "南側核心待轉區",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A053327_001_01.png",
+        "SourceSHA256": "07bcf4fef00b5f88fc54bee1c043324a4d799c58311d8d27b7982a6d21d5d011",
+        "EvidenceImage": "evidence/C6A053327_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50752842426296,
+            25.048540539703094
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50753647089003,
+          25.048538109757363
+        ]
+      },
+      "properties": {
+        "case_id": "C6A053807",
+        "event_id": "C6A053807_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          626,
+          621
+        ],
+        "SceneObservation": "A橋面W第4向右往東南角待轉區，右前身與平面東行B左前身碰撞。",
+        "review_note": "橋面向右與平面直行近接，保留兩來源道路層次而不假設同車道。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "4",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "南側核心待轉區",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A053807_001_01.png",
+        "SourceSHA256": "bc17cf2fd2315f5bc25602aa9712c3dcee6938f682625f5833f36fde7dffb124",
+        "EvidenceImage": "evidence/C6A053807_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50753647089003,
+            25.048538109757363
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50753915309905,
+          25.048533249865745
+        ]
+      },
+      "properties": {
+        "case_id": "C6A055741",
+        "event_id": "C6A055741_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          627,
+          623
+        ],
+        "SceneObservation": "A橋面W第4東行右轉過程，與平面W東行B碰撞，圖示近南側核心帶。",
+        "review_note": "共同接觸階段跨平面帶；未把未載最終目的補成已完成S右轉或待轉。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "4",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "右轉過程，最終目的未載",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A055741_001_01.png",
+        "SourceSHA256": "4cdc83d7aa00ab6b4de62421b344f49769d19eba380d94129c1d6fdca0151946",
+        "EvidenceImage": "evidence/C6A055741_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50753915309905,
+            25.048533249865745
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50760084390639,
+          25.048460351468467
+        ]
+      },
+      "properties": {
+        "case_id": "C6A056373",
+        "event_id": "C6A056373_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "S_inbound",
+        "north_screen_deg": 20,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          650,
+          653
+        ],
+        "SceneObservation": "A西寧S北行右轉忠孝E，與同向A右側B碰撞；圖示約6.2m共用入口帶。",
+        "review_note": "同來源右轉／旁側直行，與S右轉側撞群；未載確切車道編號。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "S",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "共用入口帶內側",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__E_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 14.1,
+            "OutgoingBearingDeg": 104.8
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "S",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "同入口A右側",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__N_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 14.1,
+            "OutgoingBearingDeg": 16.1
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A056373_001_01.png",
+        "SourceSHA256": "569e1faa46330a11f54b3a09b44dc4016d6f368ec8d1bf9fc1d45197d7f3ba0a",
+        "EvidenceImage": "evidence/C6A056373_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50760084390639,
+            25.048460351468467
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 14.1,
+        "rotation_deg_cw": 284.1,
+        "rotation_deg_ccw": 75.9,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.507531106472,
+          25.048540539703094
+        ]
+      },
+      "properties": {
+        "case_id": "C6A056622",
+        "event_id": "C6A056622_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 345,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          624,
+          620
+        ],
+        "SceneObservation": "北字偏左15度；平面W東行B左前頭撞橋面第3向右往南側待轉格A右身。",
+        "review_note": "橋面第3起始與H1第4不同，單列不增加群案數。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "3",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "南側核心待轉區",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A056622_001_01.png",
+        "SourceSHA256": "0f3214e4b4a03133ba2976e336656a8380d39e9b55a0c1621feb30ad58b02a00",
+        "EvidenceImage": "evidence/C6A056622_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.507531106472,
+            25.048540539703094
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50754183530806,
+          25.04853567981158
+        ]
+      },
+      "properties": {
+        "case_id": "C6A056955",
+        "event_id": "C6A056955_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 15,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          628,
+          622
+        ],
+        "SceneObservation": "北字偏右15度；A橋面W第4下橋後往西寧S側南向北待轉區，與平面東行B碰撞。",
+        "review_note": "部位未載，但同第4跨平面帶及核心南側位置，候選疊合；不冒稱兩車同道。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "4",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "南側核心待轉區",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A056955_001_01.png",
+        "SourceSHA256": "f4116cd6a2c310312b077da0a04b95feb4bf6cea6f5a314d39be7569520a02d0",
+        "EvidenceImage": "evidence/C6A056955_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50754183530806,
+            25.04853567981158
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50747209787366,
+          25.048603718275253
+        ]
+      },
+      "properties": {
+        "case_id": "C6A057341",
+        "event_id": "C6A057341_primary",
+        "symbol_type": "同向直行擦撞",
+        "SymbolID": "S07",
+        "TemplateVariantID": "S07_V1",
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "A"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          602,
+          594
+        ],
+        "SceneObservation": "AB橋面W第4東行同時右換道，A右身撞B左身。",
+        "review_note": "雙方側移仍屬同向直行擦撞，非雙右轉S10；不與橋面跨平面接觸混群。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "橋面4右換道，較內側",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "橋面4右換道，較外側",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A057341_001_01.png",
+        "SourceSHA256": "d3e0d0e5a5260fefbd7a9a24530c4b3305d38569631d7a3ca911bcf861194f08",
+        "EvidenceImage": "evidence/C6A057341_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50747209787366,
+            25.048603718275253
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC02",
+        "MainClass": "直行車輛同向碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S07_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50754183530806,
+          25.048530819919872
+        ]
+      },
+      "properties": {
+        "case_id": "C6A057485",
+        "event_id": "C6A057485_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          628,
+          624
+        ],
+        "SceneObservation": "A橋機車道東行右轉前頭碰平面東行B左前身。",
+        "review_note": "橋面初始編號未知，不補第4；同類空間衝突只列單案。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "橋機車道，編號未載",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "右轉，最終目的未載",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A057485_001_01.png",
+        "SourceSHA256": "4828410c634ba3cf406490801fe94fa1048f42b4509dfad0155fa018bfca173c",
+        "EvidenceImage": "evidence/C6A057485_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50754183530806,
+            25.048530819919872
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50753378868102,
+          25.04854296964878
+        ]
+      },
+      "properties": {
+        "case_id": "C6A057620",
+        "event_id": "C6A057620_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          625,
+          619
+        ],
+        "SceneObservation": "A橋面W第4右轉，其右前頭與平面東行B左前頭碰撞，圖示近南側共同跨越帶。",
+        "review_note": "兩前角接觸的轉向／直行拓撲為S15，不誤當對向正碰；最終目的未知留null。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "4",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "右轉，最終目的未載",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A057620_001_01.png",
+        "SourceSHA256": "2fa3161e7c2027f12d1e985db2d2a6cfd48c9c0ac46249412271cd30c799e866",
+        "EvidenceImage": "evidence/C6A057620_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50753378868102,
+            25.04854296964878
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50753915309905,
+          25.048528389973942
+        ]
+      },
+      "properties": {
+        "case_id": "C6A058526",
+        "event_id": "C6A058526_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          627,
+          625
+        ],
+        "SceneObservation": "A忠孝橋東行向右往南側待轉區，與平面東行B碰撞。",
+        "review_note": "未載橋面編號及精確部位，單列路徑候選，不為湊第4群補車道。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "橋面未明編號",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "南側核心待轉區",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A058526_002_01.png",
+        "SourceSHA256": "a93b1f3cbe64381954e6122d769ae26f2cfc1393c20294aa42100bf6c05219c8",
+        "EvidenceImage": "evidence/C6A058526_002_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50753915309905,
+            25.048528389973942
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5074265003204,
+          25.04861100810841
+        ]
+      },
+      "properties": {
+        "case_id": "C6A058636",
+        "event_id": "C6A058636_primary",
+        "symbol_type": "同向直行擦撞",
+        "SymbolID": "S07",
+        "TemplateVariantID": "S07_V1",
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "A"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 20,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          585,
+          591
+        ],
+        "SceneObservation": "A從忠孝橋機車停等框右移入圖編橋面第1，與沿第1B接觸，位置在停止線前。",
+        "review_note": "A是框內起步而非一般W入口；PDF只表內向外近接候選，部位不足，保留FromLeg=null。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": null,
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "橋面停等框右移入橋1",
+            "MovementScope": "core_box_to_bridge_approach",
+            "AdjacentLegID": "W",
+            "HeadingReferenceFeatureID": "W_inbound",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": 104.8
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "橋面1",
+            "MovementScope": "across_core",
+            "RoadLevel": "橋面入口",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A058636_001_01.png",
+        "SourceSHA256": "0015601e2342470279b7b481eb6d08539dec50ffad2d57926e2b08d7d8158f03",
+        "EvidenceImage": "evidence/C6A058636_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.5074265003204,
+            25.04861100810841
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": "MC02",
+        "MainClass": "直行車輛同向碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S07_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.507531106472,
+          25.048538109757363
+        ]
+      },
+      "properties": {
+        "case_id": "C6A058644",
+        "event_id": "C6A058644_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          624,
+          621
+        ],
+        "SceneObservation": "A自述橋面第1，CCTV示第2，東行右轉西寧S時撞平面東行B。",
+        "review_note": "採CCTV第2保留自述差異；與橋面第4群不同，無精確部位僅路徑候選。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": null,
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": null,
+            "Lane": "2（CCTV；自述1）",
+            "MovementScope": "bridge_right_turn_cross_surface_lane",
+            "RoadLevel": "忠孝橋下橋車流",
+            "IntendedCoreDestination": "向西寧S右轉",
+            "AdjacentLegID": "S",
+            "Direction": null,
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": null,
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": null
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A058644_001_01.png",
+        "SourceSHA256": "e9e51690cd01bf5289bfd5e01065d1c4a7ff6bc3eff7ead73a99ff3ebe8fa21d",
+        "EvidenceImage": "evidence/C6A058644_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.507531106472,
+            25.048538109757363
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50760620832442,
+          25.048457921521145
+        ]
+      },
+      "properties": {
+        "case_id": "C6A059049",
+        "event_id": "C6A059049_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "S_inbound",
+        "north_screen_deg": 75,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          652,
+          654
+        ],
+        "SceneObservation": "北字約朝右75度；A西寧S北行右轉E，右身與同向欲直行N的B左身碰撞。",
+        "review_note": "同S共用入口帶右轉／外側直行，與H2同向及相對位置；車道編號均未分明。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "S",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "共用入口帶內側",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__E_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 14.1,
+            "OutgoingBearingDeg": 104.8
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "S",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "同入口A右側",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__N_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 14.1,
+            "OutgoingBearingDeg": 16.1
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A059049_001_01.png",
+        "SourceSHA256": "9df400356c310699d710e6c6c9a9e72ce89e730e0e8eeebf6ec5136c313d94bd",
+        "EvidenceImage": "evidence/C6A059049_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50760620832442,
+            25.048457921521145
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 14.1,
+        "rotation_deg_cw": 284.1,
+        "rotation_deg_ccw": 75.9,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50755792856216,
+          25.048540539703094
+        ]
+      },
+      "properties": {
+        "case_id": "C6A059677",
+        "event_id": "C6A059677_primary",
+        "symbol_type": "同向直行擦撞",
+        "SymbolID": "S07",
+        "TemplateVariantID": "S07_V1",
+        "TemplateActorMap": {
+          "A": "B",
+          "B": "A"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          634,
+          620
+        ],
+        "SceneObservation": "A橋面W第4東行向右偏欲接忠孝西路東行第5，右身撞平面東行B左前頭。",
+        "review_note": "本案最終續東行，接觸是向右匯接，不與確定右彎向南或待轉的S15群混合。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "橋面4欲接東行5",
+            "MovementScope": "across_core",
+            "RoadLevel": "橋面下橋後向平面接續",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "平面東行",
+            "MovementScope": "across_core",
+            "RoadLevel": "忠孝西路二段平面道路",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 104.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A059677_001_01.png",
+        "SourceSHA256": "c0acd39a39a823cdcb762c90f293c329ada12203a817acd1226c9b4629a44ebb",
+        "EvidenceImage": "evidence/C6A059677_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50755792856216,
+            25.048540539703094
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC02",
+        "MainClass": "直行車輛同向碰撞",
+        "reference_bearing_deg": 104.2,
+        "rotation_deg_cw": 14.2,
+        "rotation_deg_ccw": 345.8,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S07_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.50746673345563,
+          25.048598858386242
+        ]
+      },
+      "properties": {
+        "case_id": "C6A060086",
+        "event_id": "C6A060086_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 10,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          600,
+          596
+        ],
+        "SceneObservation": "A橋面第5東行左轉N，與前方同5往左至機車停等區停下的B碰撞，未載部位。",
+        "review_note": "轉向／停格階段及碰撞部位不足，不強套S04或雙左側擦，留null。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "橋面5左轉",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 16.1
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "同5往左停於機車停等區",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 104.2,
+            "OutgoingBearingDeg": 16.1
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case035\\C6A060086_002_01.png",
+        "SourceSHA256": "3b97323b0649d323dce79a546e63e1a91fc3e191013dc89c71b6b080dd17bee6",
+        "EvidenceImage": "evidence/C6A060086_002_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.50746673345563,
+            25.048598858386242
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

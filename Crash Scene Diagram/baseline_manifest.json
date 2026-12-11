@@ -1,0 +1,392 @@
+{
+  "Version": "v3",
+  "BaselineDirectory": "G:\\Collision Diagram GenAI\\Analysis\\7_Crash Scene Diagram\\v2",
+  "Cases": [
+    {
+      "CaseID": "case002",
+      "SourceImages": 33,
+      "V2DiagnosisSHA256": "5622c2c0b8401d996f61302da5d14167eab81d8d604aad9312c670edba6994e5",
+      "V2FactsSHA256": "ca57c255ad3388582f1b2fd155f76317b98d24883dec4d9a8a7576c3cfa87c54",
+      "V2HotspotSHA256": "416c0f41dca3d86c48449013045d5d4ebc19e73ac571ea48eafe734fbcbba5df",
+      "V3ReviewSHA256": "e5e655fbe55457d2142eb053cba0fb686f9ce9975f65d509a548650ed5a2851b"
+    },
+    {
+      "CaseID": "case003",
+      "SourceImages": 30,
+      "V2DiagnosisSHA256": "1364eba05ccd7de2e068eb89d4136c238dc9ccaba3dadca226b9aece3c869471",
+      "V2FactsSHA256": "b09d7c5708cbadbb7d0d31784890112d985340058751e340b8b5ca1a1a4f32a3",
+      "V2HotspotSHA256": "145a508864544db51402b245547702fdfc6f6ee99abee577a7052684bbfca936",
+      "V3ReviewSHA256": "1547511f18a42e7c367c3015bf4918b0c047ec70598e62bb4903fcdef0a1120d"
+    },
+    {
+      "CaseID": "case004",
+      "SourceImages": 19,
+      "V2DiagnosisSHA256": "32f1c2b06ff2081f4e6408f45d57c5871459bb6a37d05275220107fdc72cee0d",
+      "V2FactsSHA256": "be431e3b4f3d2970a1d44372bce7691aa98cbc5ae4d56f3266af69db573b553c",
+      "V2HotspotSHA256": "b4ff6beada3d640e0b46eb8f0184835bb0aaf806cdf095c3696f289f2cd88cc7",
+      "V3ReviewSHA256": "660d4312a81439b624dccbd3cde6b90fd929ed2282171c25b14253d0f7ac0857"
+    },
+    {
+      "CaseID": "case006",
+      "SourceImages": 18,
+      "V2DiagnosisSHA256": "a2b803b3b7da9b25ae7ec95bb9fe74ef82c5640eafd6c4142764caf4d2165d41",
+      "V2FactsSHA256": "acedb95c81dcd6bccfd05f550a715219721bc5c704af59d657d3d74a688046aa",
+      "V2HotspotSHA256": "5b121d2afa6499c7fed057c711f682fe801ef48ae99699596671aaba81118a7d",
+      "V3ReviewSHA256": "4f7ef5657637eecff89e71c2ee9d1ec0cab3f30fa1e0369bc985db960d393e66"
+    },
+    {
+      "CaseID": "case007",
+      "SourceImages": 22,
+      "V2DiagnosisSHA256": "f4ca19c3ffac66b546317a6572fbf451c68cfa1f5261e4a6423747f79f6eca41",
+      "V2FactsSHA256": "5b8e50fd35a73c2d5866d8157750283e11de0a71d1faca3e1d8d6ddfc52d4dc9",
+      "V2HotspotSHA256": "cc8259df42891ac65711daad6eda2e3236555311b19db7f263e2ebcc6c657848",
+      "V3ReviewSHA256": "c29292178edfb9c280bc4379d520d791d04455d7946cfd5ee1371d8749c7dd01"
+    },
+    {
+      "CaseID": "case009",
+      "SourceImages": 22,
+      "V2DiagnosisSHA256": "40751f20fd61e25fccd977af3658b0dd926628597b47b33cf8479d3fb30c31aa",
+      "V2FactsSHA256": "bf7074c2b9c3078ea3e05b4e47dab419f01d2109e0e5109f45fb3e4ab2c1da03",
+      "V2HotspotSHA256": "3ff40194a3b3a5acfb89cd26ce7d107ab447bb283562858acc31b76d8b2db92d",
+      "V3ReviewSHA256": "8d6fabbc0d4e579b2f12d8603bb40e3939af674b31c7c9a0efb41876799d0f29"
+    },
+    {
+      "CaseID": "case010",
+      "SourceImages": 19,
+      "V2DiagnosisSHA256": "c6dc4efa933586998375e5d0b5c13403495944da10e78bf5c0a5007d96eb5013",
+      "V2FactsSHA256": "84fbf3346e4c1f8f196d3aafd10fbc90eb9b7af3e2055d4f183caa688e898af2",
+      "V2HotspotSHA256": "28df6e4c90be66f829e944985e6a97ebc36fb93594d2e2ede3e10e57ce01c317",
+      "V3ReviewSHA256": "8cc6bbeb7d1224fb2392a720246e7776eed9045b209c2b55438306a1d6c18c49"
+    },
+    {
+      "CaseID": "case011",
+      "SourceImages": 13,
+      "V2DiagnosisSHA256": "d4847a4ef3fc12155d427faf38309560d782b14bcceec29ae8b4ef282cec9283",
+      "V2FactsSHA256": "21f7f9d32bcb988bd5f73349cd0c383ffa9425acc850016dc667b36e898fbfcd",
+      "V2HotspotSHA256": "4d30eb2384127304fdec2ceabf689ae85e7fac211a4a077aa8274326c4b4a2fb",
+      "V3ReviewSHA256": "de58863020ab7eda9c7083bfc90b2ccb7378eb20eed80ec29d7f21a11d9c2df1"
+    },
+    {
+      "CaseID": "case012",
+      "SourceImages": 23,
+      "V2DiagnosisSHA256": "5d26ff2b9b526173eae117397f359522546a06c59ed9cb381c2e6fadd7d778f8",
+      "V2FactsSHA256": "a4946670a58e896cd0166f7555677e9427368498aae113e893dd49bd5a4c1612",
+      "V2HotspotSHA256": "af4416ddac5ff9e6eafa85aa7b35acf34fd8dda32629175a364db9a93f1e87ad",
+      "V3ReviewSHA256": "44ddfb18e90aa307d1f2bfff757ec5da0fb7dd11518714b7ce706fb1d548a3a3"
+    },
+    {
+      "CaseID": "case013",
+      "SourceImages": 16,
+      "V2DiagnosisSHA256": "96815f86e2af2cdd5d18a6b472a7e42fcc653de9d00a02b2bef4ee9fad3e8b3a",
+      "V2FactsSHA256": "989a7c835e754b4ed7c2590d3bb692dd9e7444b2b4bd47e5268d154e241d3faf",
+      "V2HotspotSHA256": "1cfb869e5c78224f537f29b36f6ed57f50318bcbabc18dfeea984d12c4362bd9",
+      "V3ReviewSHA256": "060e4735053ba1c396d19de2f78cebd18d2c534414daa5ab1d1cc9f366ce5be0"
+    },
+    {
+      "CaseID": "case015",
+      "SourceImages": 20,
+      "V2DiagnosisSHA256": "38138288c1c6dad30acaecb59bc7c0e2c97bd3ada5867929087ed1dc3d018389",
+      "V2FactsSHA256": "cdc9745147a1e033dbc0037eaf9dfcfbff106b228c41d6d89cf0d7b6331daadb",
+      "V2HotspotSHA256": "a44b77593b7aea819d4bdfb1f5e01f40aeab5502b46a4be8123f16eec395be43",
+      "V3ReviewSHA256": "4d8f8e259c9f9a8d05c83d619d7af194b3618ec2224baf1826dfb1a2081f7048"
+    },
+    {
+      "CaseID": "case019",
+      "SourceImages": 12,
+      "V2DiagnosisSHA256": "7a40865050d24ba03339a7d631746afcba2517228e5f0b37e2b89d059b751409",
+      "V2FactsSHA256": "bd7dab543454c2de188650d8c64a91640a57f54f19c13c6b6e34301b7431ddf7",
+      "V2HotspotSHA256": "210e7c6a8b7657568871c3c615864f322d578a60ef8c9785e2686ce0e0c3b556",
+      "V3ReviewSHA256": "9dd12f88b2568ab18d3237402bdca9d08b69d97069afe64efc391439be3ff2d0"
+    },
+    {
+      "CaseID": "case020",
+      "SourceImages": 20,
+      "V2DiagnosisSHA256": "305a7fcfa30617375676e19cbde652a3fcfd6756a3214526a101c8fca5f9f756",
+      "V2FactsSHA256": "ef3c2b5997997985eb9c2f749d362f966d6c7812aad0c9c8ca5cc6a861ddc891",
+      "V2HotspotSHA256": "97879cb30cd00c447420e958f1db3f594affb0512aa240e17c05ea580390e11a",
+      "V3ReviewSHA256": "b79ef7840e873d05485e2559e17662bd1e95f16fa3768b741133b01d6986c258"
+    },
+    {
+      "CaseID": "case021",
+      "SourceImages": 19,
+      "V2DiagnosisSHA256": "61db16356f7f083a9b59ccd34b4a75236ff5dd331229aee80383a8ef984f12c6",
+      "V2FactsSHA256": "fdf154e68c43c637301c7d141993fcad93f68c57d1ae88c88b73317aaac472d8",
+      "V2HotspotSHA256": "39991b9a84f4da24d5eef1914b740645e15f5cbc3887c20646242bb664fe4378",
+      "V3ReviewSHA256": "7e9388abfcf4d5781316bcce8319ab0dbf772001a50ef164fcc66ac71e759a8f"
+    },
+    {
+      "CaseID": "case022",
+      "SourceImages": 13,
+      "V2DiagnosisSHA256": "37e64debbd467213267c9b5b73e7022189133b5fb9a38c493636d792a1f555ac",
+      "V2FactsSHA256": "d464a64615089326eab6521a013f53595d2dd6c8591406a790106749cffba463",
+      "V2HotspotSHA256": "2ff6fd812f5e947669aa0b4a0d383cf7e56352b069ca9980b2c01439cf4c0137",
+      "V3ReviewSHA256": "765706c20dc9df7f8668c5cb126424ac6dbd9817e62e72785939d91a71cc5e33"
+    },
+    {
+      "CaseID": "case023",
+      "SourceImages": 14,
+      "V2DiagnosisSHA256": "c0f4206e149d9885f854d86222222333b3032a5efec8e821135ad337cc71ceb4",
+      "V2FactsSHA256": "ba6a41639c8604eab157052cea608a793e01462ef0c126eddafc2127adfb433f",
+      "V2HotspotSHA256": "3f37c857f8788b152caff2d5ce09ddcc57006478d4d9bea3391bed3dfdd70034",
+      "V3ReviewSHA256": "010e80ade66416c0053a8e855b23db7f7cb8da7329e4655e94f2d0c08050ec23"
+    },
+    {
+      "CaseID": "case024",
+      "SourceImages": 24,
+      "V2DiagnosisSHA256": "f2c365b636187f3909496552bd69bac237a0560584f6a64214f0b20d9647354b",
+      "V2FactsSHA256": "c9f5051a5dfd53e7fcde5fa6b86f399d5c10d2101538d6ebb536ae95de1ea1d1",
+      "V2HotspotSHA256": "3a216e4d429abd0d2285d7240f66065659c8147bb0485d18a24e4560e9abd666",
+      "V3ReviewSHA256": "22b79f8f40d3092d8ac6cadea60a91fc79b01f60ae07376dd94849671e82b9aa"
+    },
+    {
+      "CaseID": "case025",
+      "SourceImages": 18,
+      "V2DiagnosisSHA256": "52932eebd0d70dad9cfede177e6d5a72f7ab204f35cd47c0195cf1979eeba738",
+      "V2FactsSHA256": "a3d5570c08e9ecb2cbb51883c0f203bfbf3766c0c3cd88ef1959cc80238b9c1f",
+      "V2HotspotSHA256": "7f3b39ee4dc029b80c8ffd51f5da6cb605304395af676e64524ca82ae0fe7d69",
+      "V3ReviewSHA256": "8d46ef799f39a7a688c2de8af1da1df0fbaa24530ed211e8315e919053ad6a53"
+    },
+    {
+      "CaseID": "case026",
+      "SourceImages": 15,
+      "V2DiagnosisSHA256": "b45f83e161ad127dbeb24ef17a30f308bc42f9583e3e38058a56fdcecc28e691",
+      "V2FactsSHA256": "036636d78d7be9dd748921e9bf61b6d1b8bd49aa5e7b1a93ca534793cee1b68e",
+      "V2HotspotSHA256": "9433014a25222096433de311f79df9cb0e15e6eda61b5fdf1ba81c649bf6bb1b",
+      "V3ReviewSHA256": "8c39866d25da947043c6d7e4670320ade65a758c76406dea54ec375d971faaaa"
+    },
+    {
+      "CaseID": "case027",
+      "SourceImages": 37,
+      "V2DiagnosisSHA256": "5404893b8bd318b1861a84f707f468f6725a37708448ea6e8d3bca2a793c28d7",
+      "V2FactsSHA256": "2c47f599e3e08c7baaed5b6e52f99cd8641b0af90a3d24ef3d4c5ff9fee99848",
+      "V2HotspotSHA256": "8552958fe221e7d294ff168b076407aa08f8c1059993919a123a5a8099f09653",
+      "V3ReviewSHA256": "88176a1aa82c61774e7107b274ea2ac7a3a648953201142279b7c3b35191685c"
+    },
+    {
+      "CaseID": "case028",
+      "SourceImages": 13,
+      "V2DiagnosisSHA256": "ebd50bf08eb2609add8586e745c4448dd1cea03e77024de398d083adad905dd8",
+      "V2FactsSHA256": "54b4c45de5edcf2edde0679e0a3498a808055da2d57076aed22167eb9fbf058f",
+      "V2HotspotSHA256": "6bfda8fdaef903177aae78dbd61290e7f318e289c02fd0920f652e2b78fb1b63",
+      "V3ReviewSHA256": "d457b0d8e148365768868b6eaa424f851e64a8c183288f1c740d07348ad16e04"
+    },
+    {
+      "CaseID": "case029",
+      "SourceImages": 20,
+      "V2DiagnosisSHA256": "90a2073c4ddccc0a65c33cbd8bafd60545ee8cee3b635ce4b67f29c4fda604ee",
+      "V2FactsSHA256": "ebf14f21539755b759c14320bd718d0a7e29115bdb84ce1a6035446ee7816549",
+      "V2HotspotSHA256": "5eb646483d68a98bde506532e855398413b530e60b2da0b1dc0b2c234066cb70",
+      "V3ReviewSHA256": "9d08f9c502cdf2c143234826d0613aff40e07d847595838a0edea88c67c3c2f0"
+    },
+    {
+      "CaseID": "case030",
+      "SourceImages": 14,
+      "V2DiagnosisSHA256": "447b9a6a5671040b5dcd814eda7fd57acb8d02b9a40dcff4fd67ba56b92566ec",
+      "V2FactsSHA256": "e681ba839389e62fe7d5f9068ceb86a3c9f71b19c8b46841e013d2576aaec458",
+      "V2HotspotSHA256": "69fe160ac9469dd3af2257dcdf94a5b03ee7f30c494ef54baefccf94d025a355",
+      "V3ReviewSHA256": "56681d11d287ae5cb2dda042ca3ff6065231a76a42e5d862597ef31d51ec370a"
+    },
+    {
+      "CaseID": "case034",
+      "SourceImages": 13,
+      "V2DiagnosisSHA256": "1e54f8d5c14089c04df95e0662718d7f7cf90bb4dd37d9700172746d278aa9ad",
+      "V2FactsSHA256": "9e4b3728682af2187a017240c192d1b87f34af507004a15ba354db510c292254",
+      "V2HotspotSHA256": "604b09982d4f5d61a14d983cdbc655e5b4129d633de08c6a1f28c4f4c82fb6a5",
+      "V3ReviewSHA256": "0b94e871ec129068cc1fe7694e47fb9ff7396012e91d07805291bc0e4fa43a57"
+    },
+    {
+      "CaseID": "case035",
+      "SourceImages": 18,
+      "V2DiagnosisSHA256": "cd4af9df475a432379c70d056c1b94a28c5914588547f826189f5825e256662e",
+      "V2FactsSHA256": "cc8744017b348a83be901b71ca80f2eb2a567b70a14f177f695d7d1686cf79e1",
+      "V2HotspotSHA256": "e02b5c4ae6f6c1ff6371e75e5bebc3ced60b99bf41db0b17de05d33037d901d1",
+      "V3ReviewSHA256": "365a7467d80784007cf05d0ec5bb0ffb5b2772351d49a7c197dc82cb4e76e1f0"
+    },
+    {
+      "CaseID": "case037",
+      "SourceImages": 29,
+      "V2DiagnosisSHA256": "0e1773484435a5ceaa294a6a79be7c36ad9853ee2b34e13b271482a1f1fc5e30",
+      "V2FactsSHA256": "389cf17f8d2cdb102781dca5dbb06cba10c3bdce60d33882a8941b3c14b42006",
+      "V2HotspotSHA256": "f78ae9c598f9a70b17a88225706fc81bd1cb1f179882ec1f95b6b9d4d8e9004c",
+      "V3ReviewSHA256": "a1fffa20b6eb24e8d4c6af02a6d050a821605d4f4126d996bc43157a19d8c639"
+    },
+    {
+      "CaseID": "case038",
+      "SourceImages": 12,
+      "V2DiagnosisSHA256": "091a1bb129a758b34beeac2f9e61c2cdabbf8230e0392beddaa9b047e7198a2e",
+      "V2FactsSHA256": "14e5a7658133f3e3d2be94006e29fbbea0a5cb66fdf7a39c0b744b338a8ef03e",
+      "V2HotspotSHA256": "adccf7e1661275bcc97993ed1cb45532116072256292194b88f99c4c3e94e713",
+      "V3ReviewSHA256": "43425b7f2f5f7c53eae50bcac39a20a851030cac8b59647e28b4b06df105e18a"
+    },
+    {
+      "CaseID": "case039",
+      "SourceImages": 23,
+      "V2DiagnosisSHA256": "63098b64a3e50c37cfa1b79206ccb4c906eeb4809d0dabe9eefc246768415cae",
+      "V2FactsSHA256": "b62c577795df6842850e692a5713ff87b354f1835ce1dc005e3c770b495efba2",
+      "V2HotspotSHA256": "a08500654b760ffdf693dd12620a8fa9f3c165b173a439f50cb2cd44ccd21f79",
+      "V3ReviewSHA256": "51beeb38c38f03af68729d675f2121a29c2eec455c7cbcafcc22e591e50680d3"
+    },
+    {
+      "CaseID": "case043",
+      "SourceImages": 20,
+      "V2DiagnosisSHA256": "fc1393fec2ebb7b67c036b8b927209678c445ee69e723052fddc2d47206e5341",
+      "V2FactsSHA256": "1b8d3a6a2c134d764cfa17fe2aa7452cb6f684cec3c22eb69788d83d6e769bd6",
+      "V2HotspotSHA256": "7be3e6f31873bd9425a69a917c90560956a404544467e3196d2dfbefd2572441",
+      "V3ReviewSHA256": "30b0f258f3a39322df88cbce1b8fcd1506fc9edcae63b431a48c16e8ba1a7a4b"
+    },
+    {
+      "CaseID": "case044",
+      "SourceImages": 22,
+      "V2DiagnosisSHA256": "38bdd2c5279c0d281592b220675fbf0540c1c6ae30ac8cab73a95d2b6792ebd6",
+      "V2FactsSHA256": "01edc696a73bbaca796d89b24db1456e68fef8e0f4e21f003640925f12709d7a",
+      "V2HotspotSHA256": "dc467043a23ff5525497410f6c0aaf18a9f5668d2851788eb03bb94e217f7aec",
+      "V3ReviewSHA256": "86d67e13e8fe82fc9fce526e3e68395b4d460dc12c4f6d9ba77e592c5f6fa4df"
+    },
+    {
+      "CaseID": "case045",
+      "SourceImages": 18,
+      "V2DiagnosisSHA256": "ac3174f7480ba3fdfca89287490529d8b596c569d36da230277f651b0337ce14",
+      "V2FactsSHA256": "8b002e53524b2d619b421300396363305d8773a43dce397e108764a642275ac2",
+      "V2HotspotSHA256": "23e6ac9aaa8b2dd835b335d985c0fcf65f70f56e23b8566737e5d850e3de2789",
+      "V3ReviewSHA256": "85c88652e67747c88fe78f907f113c6b51c051b9b5eb15332e373e2464ed58d0"
+    },
+    {
+      "CaseID": "case048",
+      "SourceImages": 14,
+      "V2DiagnosisSHA256": "3e4671bd065e4cccf75fed85bba95472e303d386c0e8c75b0ec6ff6b0184d4d7",
+      "V2FactsSHA256": "3c066142ff86e0242efc3386d7558162e971ded016fe7cff3248d5dd97e50c94",
+      "V2HotspotSHA256": "5e3b31feb7bc5b3544be54e237f31f8ff0d8052230cb2cc811d2a9c03348381e",
+      "V3ReviewSHA256": "c131ea2c959ec94be17a2ab262e11f04fba9a08c5055f80c15cd36f206043cff"
+    },
+    {
+      "CaseID": "case049",
+      "SourceImages": 18,
+      "V2DiagnosisSHA256": "c1256f8166d3ecb26cf3495d34abd10794da6d27a6c3d6aee8f7b17e6bca44df",
+      "V2FactsSHA256": "27b80b212c4675e091a7513d58d8523a27f97e455ad9924bda21654e5c5bfbe6",
+      "V2HotspotSHA256": "d7058d0570df246edcdd8a894f72975804ba252996925afc8be662db7178eb9c",
+      "V3ReviewSHA256": "49dbcde2b56bcd8ad74ee1d6ea8a54baaf4244db9771b72a58543f073bc27f90"
+    },
+    {
+      "CaseID": "case051",
+      "SourceImages": 11,
+      "V2DiagnosisSHA256": "2ccea49d5a6486d77f1dd666d1b93208e1f04e8f8e6f7b4e34f961d15be870dd",
+      "V2FactsSHA256": "41f99de01af624cd7545233c2cf04ce17c8f377c46aeb6ce11799a9d653bbbf9",
+      "V2HotspotSHA256": "f38485e9b94a008775a244d6c62157fde8ff045b6097ee1fbe4e193a723e6d45",
+      "V3ReviewSHA256": "a50b698d270483ee14e8e644d9bef54a0b4d7f8feec588df9f08374ab25c6f4c"
+    },
+    {
+      "CaseID": "case052",
+      "SourceImages": 11,
+      "V2DiagnosisSHA256": "1a4c99c51144d4295dbf6c5b76b432824f4f329f75b93cc75f48d992a3a56a67",
+      "V2FactsSHA256": "8e7e5d711138ae03502f793f1e18ac6313e920b8769f47e9aa8ccee1830c9378",
+      "V2HotspotSHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4",
+      "V3ReviewSHA256": "0ca1c0991942bd0778aa5c4f423676afa32f1e3ee89eb3aa914fc972ee0b8899"
+    },
+    {
+      "CaseID": "case053",
+      "SourceImages": 11,
+      "V2DiagnosisSHA256": "aab7acee9b41d1ab3a0fcaaaaaeb95c9f8fe63db9b70711ca8f3bf97a5ef5d15",
+      "V2FactsSHA256": "9cec54d85d242a214054c3756b00c4898ffbd1001dd5e1230e8715d817cabcc9",
+      "V2HotspotSHA256": "1bfb93a278b381dad28dcdf78f4f8f493287b7b37d807a5bb9e0119833cd8f84",
+      "V3ReviewSHA256": "206d404c13333007322ce7a61e01f5e07e7ed7144f369dc4051ec3ae05b634f1"
+    },
+    {
+      "CaseID": "case054",
+      "SourceImages": 10,
+      "V2DiagnosisSHA256": "2cb4939271917aa34293abe04afd8fab0b9a3b01061ef2445616825925d8d76f",
+      "V2FactsSHA256": "60302599e1a9c27c54204f023af481ad3898b22efae91f42ad6114fe6c62d1fc",
+      "V2HotspotSHA256": "0b9b7c6e6e8e20110299c52c29ea51279f7a2b1fb2da43bd2e71b0dcb91f3a79",
+      "V3ReviewSHA256": "790c9aa3ab494afff596c11260c794a06a86d7aa0db760c9cab0dcb70b6e5351"
+    },
+    {
+      "CaseID": "case055",
+      "SourceImages": 11,
+      "V2DiagnosisSHA256": "255332a43a6186e13ec60ea3bea17b0a8171a2d6133d84762f86f30724d2cf66",
+      "V2FactsSHA256": "261a7ae50665f90da62260fc23195072a64b27671329eb199032d928f50c91c3",
+      "V2HotspotSHA256": "54a75ce61b1c0526458fd7ec14cfac9b3ed2ceb51a0ac51dc7b0d3804fe6b1db",
+      "V3ReviewSHA256": "95dee6e9ef33c56d5fdc8d497bb69ce159dea6c2239897bac19cdfcf38d85e41"
+    },
+    {
+      "CaseID": "case057",
+      "SourceImages": 11,
+      "V2DiagnosisSHA256": "803d8221dd820eea138544bb5e86d01e6345733e706a708f6af7124ca6204912",
+      "V2FactsSHA256": "4190fb4f02eae928bc76614082e63f6f11cc9cbcbc34f21c04c26f2cd72076e5",
+      "V2HotspotSHA256": "65a3cd0a7c3cab57bf20c842cd147a336512b90cba9088b78ded5b0d8f9c02f3",
+      "V3ReviewSHA256": "5892c8629b3990a63610b4344db8603595a61ccdbbf5def66c1f7ffe289e5a21"
+    },
+    {
+      "CaseID": "case058",
+      "SourceImages": 12,
+      "V2DiagnosisSHA256": "3eb9966521c9097101bb6af4aa9621aa79d1250d6f40de48adec81ea1f1e3f10",
+      "V2FactsSHA256": "aef09c042bb884319999819a29ed4a6ace82901c76d8c8d447a50e4127e4226a",
+      "V2HotspotSHA256": "8db408ad87d2f96326400ab66c44da3b400113a74c63e6d19a8a1455b6e32b7a",
+      "V3ReviewSHA256": "6ab7928e228b05c092e89b62b6c709fc231e938311948d740b0324120c1b8131"
+    },
+    {
+      "CaseID": "case059",
+      "SourceImages": 12,
+      "V2DiagnosisSHA256": "bcd09b753f1ec79ea4d176219138b8352aacb788ae400fa80d817a991cf36705",
+      "V2FactsSHA256": "46eae8f57d008d297e9fe175d8ad9d2165dbc592f2c185eee7405c2573dbb19d",
+      "V2HotspotSHA256": "a88be6fff719989858f30edff44ac1c724f9959530b325df1d39fc8f7ac73099",
+      "V3ReviewSHA256": "9d08f58d2c2a5394c217943eb7bb117d2abd23ee99869979c59a4feaa92bfa04"
+    },
+    {
+      "CaseID": "case060",
+      "SourceImages": 12,
+      "V2DiagnosisSHA256": "89c584a6ccc55b012867ee8d2ce1c7b777aca4e0cab25fbc32489fa57c6405da",
+      "V2FactsSHA256": "6ef2ba6b5fce1ad81b9e3a902b6b0b17d865cecc018f8fc594246d1bee506c86",
+      "V2HotspotSHA256": "7bbf640cf2933502efa2e648f7f9d3c502e3d37afe480eef315c7197e009730d",
+      "V3ReviewSHA256": "ee11b0aa00040060d832f2aa12a1f9d29131b6a8031541fcf44fa8c4981e035e"
+    },
+    {
+      "CaseID": "case061",
+      "SourceImages": 12,
+      "V2DiagnosisSHA256": "6b986b05cc713d2941c2e811efcf427d29d0e5d4cd6da34465cb6d0d319f157d",
+      "V2FactsSHA256": "1c0394e71d67d3c0a16e8c72c8487af83c17ca4fbac3089bd960bcfe703bc2ff",
+      "V2HotspotSHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4",
+      "V3ReviewSHA256": "90692214f5758240b4c81f0fc96ad5f4fc76ee5406e68e2742611d70797f5fe9"
+    },
+    {
+      "CaseID": "case063",
+      "SourceImages": 13,
+      "V2DiagnosisSHA256": "e91a9bbe5bba65fd1dab97de8e47cce3571a7034629064eb55825445ad651099",
+      "V2FactsSHA256": "5dc973e75bb7f81b3ed153483988e576c40648c6b7479e1c6c49ba88cdb6dcc1",
+      "V2HotspotSHA256": "cbb3e66913dbcba101e925b1d37705353867b43008541958f280a9cf380af5d3",
+      "V3ReviewSHA256": "cb5a098ff56b0dfe1919c8e6704f99b2884bf2207fc17d30fb4991675d941bb7"
+    },
+    {
+      "CaseID": "case064",
+      "SourceImages": 9,
+      "V2DiagnosisSHA256": "60c87aa3d68d2fdee5ca9660f9fc5257b6f45693abbb662e7dcd3640c320a951",
+      "V2FactsSHA256": "276f1d1b2f4126302157d107faac22233be4766bf78dbd1956ce1b59a914371d",
+      "V2HotspotSHA256": "64fe498445302badf10fc32d008058112a5ccff4f79df333d410a060418ffaf1",
+      "V3ReviewSHA256": "135fa929cc8c032df01588e11da5690b68d8289f6d4a206eeb7042bf0a159223"
+    },
+    {
+      "CaseID": "case065",
+      "SourceImages": 9,
+      "V2DiagnosisSHA256": "cc2344ed70552ac6e0ce70b3d45e9fc6127386e33e49c5107dcaa5b8d1d7f0da",
+      "V2FactsSHA256": "9a5ca3f2286d793a06e5936a4f770ab4f2b2c5fc4012ccafa5c5b38ae93ff87e",
+      "V2HotspotSHA256": "5b7cbd2b7cdf400c748d23ea468c54b4bce02182d104e22eb67d624933d63dd1",
+      "V3ReviewSHA256": "d482855f31c5b18024aba8d1821c717549c6655594286a778dd825d1d312f4e8"
+    },
+    {
+      "CaseID": "case066",
+      "SourceImages": 9,
+      "V2DiagnosisSHA256": "0766d42e09b52ef403c04aaf96b5d161dd63727640f3e871ec1a1618072aa940",
+      "V2FactsSHA256": "16bce59286dd27371bb4b43c99e3e0bde92d4d9299df514badf7ae8ffed2f775",
+      "V2HotspotSHA256": "d770736b178aa9ada155b2601534f36b182f31bbfc32e8664dd3fcad4a67bc20",
+      "V3ReviewSHA256": "27648cc6d2f48bcb02ff6106ac2a439ebe18f2e299cb29507592587de4aaf10d"
+    },
+    {
+      "CaseID": "case067",
+      "SourceImages": 9,
+      "V2DiagnosisSHA256": "81787a2e5bc20472a4cb981b65ccb9e6d01dc4ef03a2bbae7842e7dc03d23c32",
+      "V2FactsSHA256": "d6171af0e9c4ce0caa438297bb06d6ca20335576015262eac420de79dc6d9056",
+      "V2HotspotSHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4",
+      "V3ReviewSHA256": "47923f7af70c55fc19e6d3df4e416d9ef347b583e541aaf72e70b056095d043e"
+    }
+  ],
+  "OriginalV2Preserved": true,
+  "HotspotReclustering": false
+}

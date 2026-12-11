@@ -1,0 +1,1282 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53019577264786,
+          25.057946498666535
+        ]
+      },
+      "properties": {
+        "case_id": "C7A142084",
+        "event_id": "C7A142084_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 270,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          649,
+          653
+        ],
+        "SceneObservation": "北字朝左；A吉林N第1南行左轉E，B對向第2煞車自摔，明示雙方未碰撞。",
+        "review_note": "與左轉背景相似仍非直接接觸，不納碰撞熱區案數。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "N",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "1左轉",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__E_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 91.0
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "S",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "2煞車自摔",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__N_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 359.5,
+            "OutgoingBearingDeg": 359.6
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A142084_001_01.png",
+        "SourceSHA256": "dd51f6ddacf3c215f7ba413d8d1531b295c79566f15e955afe5370f532833620",
+        "EvidenceImage": "evidence/C7A142084_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53019577264786,
+            25.057946498666535
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53017431497572,
+          25.05801453190663
+        ]
+      },
+      "properties": {
+        "case_id": "C7A142831",
+        "event_id": "C7A142831_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "E_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          641,
+          625
+        ],
+        "SceneObservation": "北字朝上；圖示A民生W第1東行左轉N，B E第2西行直行，兩車已移離且摘要空白。",
+        "review_note": "圖示路徑支持對向左轉拓撲，碰撞部位及實際交點未載；作H1候選，信心受摘要空白限制。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 359.6
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "2",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 270.7,
+            "OutgoingBearingDeg": 269.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A142831_001_01.png",
+        "SourceSHA256": "00ab1c5518b5c1a0c8af5216b88600ce846ed48f37f023c75003308a71bb4761",
+        "EvidenceImage": "evidence/C7A142831_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53017431497572,
+            25.05801453190663
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 270.7,
+        "rotation_deg_cw": 0.7,
+        "rotation_deg_ccw": 359.3,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53010994195935,
+          25.05795378794407
+        ]
+      },
+      "properties": {
+        "case_id": "C7A142917",
+        "event_id": "C7A142917_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "N_inbound",
+        "north_screen_deg": 270,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          617,
+          650
+        ],
+        "SceneObservation": "北字朝左；A吉林南往西左轉，右前頭撞對向N第2南行B前頭。",
+        "review_note": "與N左轉E反向，也不同W左轉N來源，單列。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "S",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__W_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 359.5,
+            "OutgoingBearingDeg": 269.8
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "2",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 179.7
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A142917_001_01.png",
+        "SourceSHA256": "e0560cb2ba137f267148684ba8501065eecbabc95acac880c019076ac0d2ac2d",
+        "EvidenceImage": "evidence/C7A142917_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53010994195935,
+            25.05795378794407
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 179.5,
+        "rotation_deg_cw": 269.5,
+        "rotation_deg_ccw": 90.5,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53016090393065,
+          25.05795378794407
+        ]
+      },
+      "properties": {
+        "case_id": "C7A143574",
+        "event_id": "C7A143574_primary",
+        "symbol_type": "左側交叉撞",
+        "SymbolID": "S18",
+        "TemplateVariantID": "S18_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 180,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          636,
+          650
+        ],
+        "SceneObservation": "北字朝下；旋轉後A吉林N第2南行，B民生W第3東行，圖示垂直交叉。",
+        "review_note": "參考B東向，A從其左側N來；非以圖上向上當北。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "2",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 179.7
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "3",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 91.0
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A143574_001_01.png",
+        "SourceSHA256": "3169152ffefb42003e987ec80a18df1e7c682377b77daa28ab509aaf99957fb8",
+        "EvidenceImage": "evidence/C7A143574_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53016090393065,
+            25.05795378794407
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC09",
+        "MainClass": "直行車輛交叉碰撞",
+        "reference_bearing_deg": 90.1,
+        "rotation_deg_cw": 0.1,
+        "rotation_deg_ccw": 359.9,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S18_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53017431497572,
+          25.05795378794407
+        ]
+      },
+      "properties": {
+        "case_id": "C7A144850",
+        "event_id": "C7A144850_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          641,
+          650
+        ],
+        "SceneObservation": "A民生E西行內側左彎S，與對向W第2東行B碰撞。",
+        "review_note": "左右來源反於H1，不能只以左轉型態混群。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "E",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__S_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 270.7,
+            "OutgoingBearingDeg": 179.7
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "2",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 91.0
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A144850_001_01.png",
+        "SourceSHA256": "da8072af1fcc027de1baa15ae6985742a91941eb6a5b2dc5983db7b37d14c91c",
+        "EvidenceImage": "evidence/C7A144850_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53017431497572,
+            25.05795378794407
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 90.1,
+        "rotation_deg_cw": 180.1,
+        "rotation_deg_ccw": 179.9,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53013676404952,
+          25.057905192752344
+        ]
+      },
+      "properties": {
+        "case_id": "C7A145522",
+        "event_id": "C7A145522_primary",
+        "symbol_type": "右轉側撞",
+        "SymbolID": "S15",
+        "TemplateVariantID": "S15_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "A",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          627,
+          670
+        ],
+        "SceneObservation": "A民生W東行第3右轉S，前頭與南側人行道東行腳踏車B後尾接觸，圖註穿越道為人車共用。",
+        "review_note": "B不是一般W車道入口，Direction=null；同向右轉跨旁側自行車線採S15拓撲，接觸後尾另存，不套對向左轉。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "3",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__S_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 179.7
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": null,
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "民生南側人行道東行跨南口",
+            "MovementScope": "sidewalk_crossing",
+            "AdjacentLegID": "W",
+            "HeadingReferenceFeatureID": "W_inbound",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": 91.0
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A145522_002_01.png",
+        "SourceSHA256": "8f88439df3abecf6e309570fd2d24f110a820d1475c5dff403f0e058810b6e86",
+        "EvidenceImage": "evidence/C7A145522_002_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53013676404952,
+            25.057905192752344
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "reference_bearing_deg": 90.1,
+        "rotation_deg_cw": 0.1,
+        "rotation_deg_ccw": 359.9,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S15_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "case_id": "C7A148080",
+        "event_id": "C7A148080_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": null,
+          "B": null
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "source_junction_mismatch",
+        "anchor_pixel": null,
+        "SceneObservation": "圖標民權東路2段／吉林，GPS緯度25.062457，畫有大型分隔島與公車專用道。",
+        "review_note": "航照本案為民生吉林（約25.058），路名與形制皆不符；不定位到本案。",
+        "ContactParties": [],
+        "IsPrimary": true,
+        "Movements": [],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A148080_001_01.png",
+        "SourceSHA256": "ed3fcb41c0a882c8ef586244b1e2d6340cd77cc74a8ce99e1f0bdecad1f18659",
+        "EvidenceImage": "evidence/C7A148080_001_01.jpg",
+        "Geometry": null,
+        "CompassStatus": "source_junction_mismatch",
+        "CandidateEvidence": false,
+        "ExclusionReason": "source_junction_mismatch",
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53019577264786,
+          25.05795378794407
+        ]
+      },
+      "properties": {
+        "case_id": "C7A148181",
+        "event_id": "C7A148181_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "S_inbound",
+        "north_screen_deg": 90,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          649,
+          650
+        ],
+        "SceneObservation": "北字朝右；A吉林N第1南行左轉民生E，B吉林S第2北行，對向左轉碰撞。",
+        "review_note": "另張相同背景為未碰撞自摔，不拿來湊重複碰撞群。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "N",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__E_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 91.0
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "S",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "2",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__N_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 359.5,
+            "OutgoingBearingDeg": 359.6
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A148181_001_01.png",
+        "SourceSHA256": "e34e450b542c7935b49657aa4b1d418a483992931792eeaf5b1de19cc0e07e3a",
+        "EvidenceImage": "evidence/C7A148181_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53019577264786,
+            25.05795378794407
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 359.5,
+        "rotation_deg_cw": 89.5,
+        "rotation_deg_ccw": 270.5,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53018504381177,
+          25.058031540210752
+        ]
+      },
+      "properties": {
+        "case_id": "C7A148388",
+        "event_id": "C7A148388_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "E_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          645,
+          618
+        ],
+        "SceneObservation": "A民生W第1東行左轉N，右頭撞E第3西行B前頭。",
+        "review_note": "對向第3與H1第2不同，保留單案，不擴張同一相對車道群。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 359.6
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "3",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 270.7,
+            "OutgoingBearingDeg": 269.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A148388_001_01.png",
+        "SourceSHA256": "29d6beb9af316a50630564a18291562d48fccd6a10072288dbcd7e90ed8c7e91",
+        "EvidenceImage": "evidence/C7A148388_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53018504381177,
+            25.058031540210752
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 270.7,
+        "rotation_deg_cw": 0.7,
+        "rotation_deg_ccw": 359.3,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5301179885864,
+          25.058077705595753
+        ]
+      },
+      "properties": {
+        "case_id": "C7A148462",
+        "event_id": "C7A148462_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 270,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          620,
+          599
+        ],
+        "SceneObservation": "北字朝左；A N第2南行向左切，B同向第1右倒，自述無與其他人車碰撞。",
+        "review_note": "非接觸側移背景，不能畫同向擦撞。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "2向左切",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 179.7
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "N",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "1自摔",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__S_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 179.7
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A148462_001_01.png",
+        "SourceSHA256": "97e561e70b31fee96ccb400afb9f2b9d410e44e17b269c9198f7dc01b98baed6",
+        "EvidenceImage": "evidence/C7A148462_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.5301179885864,
+            25.058077705595753
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5301179885864,
+          25.057917341552077
+        ]
+      },
+      "properties": {
+        "case_id": "C7A149570",
+        "event_id": "C7A149570_primary",
+        "symbol_type": null,
+        "SymbolID": null,
+        "TemplateVariantID": null,
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": null,
+        "ReferenceHeadingFeatureID": null,
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          620,
+          665
+        ],
+        "SceneObservation": "B W第3東行前頭撞同向右轉S的A，B左倒，C前頭再撞倒地B後右倒；A未留場。",
+        "review_note": "未載A接觸部位，無法區別S14追撞／S15側撞，主圖元留null，兩者僅候選。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "S",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "S_outbound",
+            "Lane": "同向右轉未留現場",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__S_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "S_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 179.7
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "3",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 91.0
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A149570_001_01.png",
+        "SourceSHA256": "47dd38d140bd7361741203896053b2f5230f4028cc02f198de349298e51efbcf",
+        "EvidenceImage": "evidence/C7A149570_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.5301179885864,
+            25.057917341552077
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": true,
+        "ExclusionReason": null,
+        "MainClassID": null,
+        "MainClass": null,
+        "reference_bearing_deg": null,
+        "rotation_deg_cw": null,
+        "rotation_deg_ccw": null,
+        "PDFZeroReferenceBearingDeg": null,
+        "TemplateAsset": null,
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53016626834868,
+          25.058016961664503
+        ]
+      },
+      "properties": {
+        "case_id": "C7A151999",
+        "event_id": "C7A151999_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "E_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          638,
+          624
+        ],
+        "SceneObservation": "A民生W第1東行左轉N左身與E第2西行B左身碰撞，圖示B依監視器。",
+        "review_note": "與H1同來源、同第1對第2穿越帶；部位車側不改變左轉跨對向拓撲。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 359.6
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "E",
+            "ToLegID": "W",
+            "FromCarriagewayFeatureID": "E_inbound",
+            "ToCarriagewayFeatureID": "W_outbound",
+            "Lane": "2",
+            "MovementScope": "across_core",
+            "Direction": "E_leg__TO__W_leg",
+            "FromLegFeatureID": "E_leg",
+            "ToLegFeatureID": "W_leg",
+            "IncomingBearingDeg": 270.7,
+            "OutgoingBearingDeg": 269.8
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A151999_001_01.png",
+        "SourceSHA256": "f2afcbf3f2c8ba2c2d4208f5fb960a30472531a624c1143ad377ef74d085eb6b",
+        "EvidenceImage": "evidence/C7A151999_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53016626834868,
+            25.058016961664503
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 270.7,
+        "rotation_deg_cw": 0.7,
+        "rotation_deg_ccw": 359.3,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": "H1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53021186590193,
+          25.057922201071634
+        ]
+      },
+      "properties": {
+        "case_id": "C7A152754",
+        "event_id": "C7A152754_primary",
+        "symbol_type": "左轉穿越側撞",
+        "SymbolID": "S16",
+        "TemplateVariantID": "S16_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "S_inbound",
+        "north_screen_deg": 90,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          655,
+          663
+        ],
+        "SceneObservation": "北字朝右；A吉林N第1左轉民生E，右後視鏡與沿吉林東側穿越道北行B腳踏車左後身接觸。",
+        "review_note": "B沿穿越道而非S第2正常直行；借S軸定朝北但FromLeg=null，不與一般車道N左轉群合併。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "N",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "N_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "N_leg__TO__E_leg",
+            "FromLegFeatureID": "N_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 179.5,
+            "OutgoingBearingDeg": 91.0
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": null,
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": null,
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "吉林東側行人穿越道北行",
+            "MovementScope": "crosswalk_cycle_movement",
+            "AdjacentLegID": "S",
+            "HeadingReferenceFeatureID": "S_inbound",
+            "Direction": null,
+            "FromLegFeatureID": null,
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": null,
+            "OutgoingBearingDeg": 359.6
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A152754_001_01.png",
+        "SourceSHA256": "05f9ba55cb87152dc69018c6025959bdd63afd3f91b6839b8557689d57933a64",
+        "EvidenceImage": "evidence/C7A152754_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53021186590193,
+            25.057922201071634
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "reference_bearing_deg": 359.5,
+        "rotation_deg_cw": 89.5,
+        "rotation_deg_ccw": 270.5,
+        "PDFZeroReferenceBearingDeg": 270,
+        "TemplateAsset": "standard_symbols/S16_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53005093336104,
+          25.057961077221165
+        ]
+      },
+      "properties": {
+        "case_id": "C7A153432",
+        "event_id": "C7A153432_primary",
+        "symbol_type": "左轉側撞",
+        "SymbolID": "S12",
+        "TemplateVariantID": "S12_V1",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "B",
+        "ReferenceHeadingFeatureID": "W_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          595,
+          647
+        ],
+        "SceneObservation": "圖示A W東行第2向左彎，B同向第1直行，摘要A左彎與同向B碰撞。",
+        "review_note": "同向左彎跨內側直行，採S12；不是對向S16，也未明示A後尾以套S11。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "W",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "2向左彎",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__N_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 359.6
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "W",
+            "ToLegID": "E",
+            "FromCarriagewayFeatureID": "W_inbound",
+            "ToCarriagewayFeatureID": "E_outbound",
+            "Lane": "1",
+            "MovementScope": "across_core",
+            "Direction": "W_leg__TO__E_leg",
+            "FromLegFeatureID": "W_leg",
+            "ToLegFeatureID": "E_leg",
+            "IncomingBearingDeg": 90.1,
+            "OutgoingBearingDeg": 91.0
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A153432_001_01.png",
+        "SourceSHA256": "8ff0d080f8ed2ebd59c8c2590767e6da94e78be59572054f8e7f92199a73e782",
+        "EvidenceImage": "evidence/C7A153432_001_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53005093336104,
+            25.057961077221165
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC06",
+        "MainClass": "左轉與同向直行車碰撞",
+        "reference_bearing_deg": 90.1,
+        "rotation_deg_cw": 0.1,
+        "rotation_deg_ccw": 359.9,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S12_V1.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.53012603521343,
+          25.057978085532707
+        ]
+      },
+      "properties": {
+        "case_id": "C7A153849",
+        "event_id": "C7A153849_primary",
+        "symbol_type": "同向直行擦撞",
+        "SymbolID": "S07",
+        "TemplateVariantID": "S07_V2",
+        "TemplateActorMap": {
+          "A": "A",
+          "B": "B"
+        },
+        "ReferenceParty": "A",
+        "ReferenceHeadingFeatureID": "S_inbound",
+        "north_screen_deg": 0,
+        "compass_aerial_consistency": "visually_consistent",
+        "anchor_pixel": [
+          623,
+          640
+        ],
+        "SceneObservation": "A/B同吉林S往N，A右側與B左側身碰撞，圖示雙線斜向但無明示左彎或確定變道方。",
+        "review_note": "依摘要同向直行及相對旁側選S07 A內B外原例；不把斜向示意線當迴轉或斷言B變道，精確側移未明。",
+        "ContactParties": [
+          "A",
+          "B"
+        ],
+        "IsPrimary": true,
+        "Movements": [
+          {
+            "ActorID": "A",
+            "FromLegID": "S",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "相對內側",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__N_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 359.5,
+            "OutgoingBearingDeg": 359.6
+          },
+          {
+            "ActorID": "B",
+            "FromLegID": "S",
+            "ToLegID": "N",
+            "FromCarriagewayFeatureID": "S_inbound",
+            "ToCarriagewayFeatureID": "N_outbound",
+            "Lane": "相對外側",
+            "MovementScope": "across_core",
+            "Direction": "S_leg__TO__N_leg",
+            "FromLegFeatureID": "S_leg",
+            "ToLegFeatureID": "N_leg",
+            "IncomingBearingDeg": 359.5,
+            "OutgoingBearingDeg": 359.6
+          }
+        ],
+        "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case026\\C7A153849_002_01.png",
+        "SourceSHA256": "cde8457ec70f15d5f80a5128f76fafa3e6da866648ab500bdef47469d91a22fa",
+        "EvidenceImage": "evidence/C7A153849_002_01.jpg",
+        "Geometry": {
+          "type": "Point",
+          "coordinates": [
+            121.53012603521343,
+            25.057978085532707
+          ]
+        },
+        "CompassStatus": "visually_consistent",
+        "CandidateEvidence": false,
+        "ExclusionReason": null,
+        "MainClassID": "MC02",
+        "MainClass": "直行車輛同向碰撞",
+        "reference_bearing_deg": 359.5,
+        "rotation_deg_cw": 269.5,
+        "rotation_deg_ccw": 90.5,
+        "PDFZeroReferenceBearingDeg": 90,
+        "TemplateAsset": "standard_symbols/S07_V2.svg",
+        "Version": "v2",
+        "hotspot_id": null
+      }
+    }
+  ]
+}

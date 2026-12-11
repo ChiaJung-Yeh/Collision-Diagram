@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "60302599e1a9c27c54204f023af481ad3898b22efae91f42ad6114fe6c62d1fc",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case054_重慶南路二段_重慶南路三段_寧波西街\\road_legs.geojson",
+      "SHA256": "2fec52516195d024f1d6311f3b10985eabbbb5ff2495a39dc4240a5e19bd9cdc"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case054_重慶南路二段_重慶南路三段_寧波西街\\directional_carriageways.geojson",
+      "SHA256": "5d08377774fad1b72c1a61e2a44c6d72110e3ba5df698aef1b01d051218d26c2"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case054_重慶南路二段_重慶南路三段_寧波西街\\orthophoto.json",
+      "SHA256": "2fae18f6740d4bb1cdb91c1db6b9a40a9f2e269ccaf017574553c03b6bcaaec3"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case054_重慶南路二段_重慶南路三段_寧波西街\\orthophoto.png",
+      "SHA256": "1255448803cacab09b7965f32926ef9dd350b75b7615abd6846ec92bc87cc3fb"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case054_重慶南路二段_重慶南路三段_寧波西街\\intersection_core.geojson",
+      "SHA256": "a27c614631f7dc36a65069bffd38f6fb4b432ec91060926cd405aa1a979f5039"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case054_evidence_audit.json"
+}

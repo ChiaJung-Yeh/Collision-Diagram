@@ -1,0 +1,12 @@
+{
+  "CaseID": "case062",
+  "Version": "v3",
+  "Status": "MissingSceneSources",
+  "Responses": [
+    {
+      "Hotspots": []
+    }
+  ],
+  "DiagnosisLogic": "缺少事故現場圖，不套用專家答案或補造熱區。",
+  "DiagnosisConfidence": "NotAssessed"
+}

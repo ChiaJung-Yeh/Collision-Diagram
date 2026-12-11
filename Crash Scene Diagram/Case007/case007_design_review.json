@@ -1,0 +1,77 @@
+{
+  "CaseID": "case007",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "S第2向右變換與第3直行接觸，出口及完整上游漸變未齊，未認定預告不足。",
+      "SceneEvidenceIDs": [
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case007\\C7A147159_001_01.png",
+          "SHA256": "a83f48a4a5aeab3046850a2998507460bb352f4af711030196070b8bbd057648",
+          "EventID": "C7A147159_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "W",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true,
+        "shared_right": true
+      },
+      "Observation": "W第1標直左、第2標直右，框內同向旁側位置可辨；不足以把停等接觸歸因號誌時制。",
+      "SceneEvidenceIDs": [
+        "E0002"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0002",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case007\\C7A129270_C7A129270_001_02_9999_202503212057401695_1.png",
+          "SHA256": "468c066259f1b7cda9e03ab63aea18543c3f50c625f85c54bfbcea9d06067d36",
+          "EventID": "C7A129270_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\orthophoto.png",
+    "SHA256": "c8c7fd452e78e644062a140fcec584cbc3277ab4e8cd3f7141abb2a228a379a8",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case007_中山北路一段_長安西路_長安東路一段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0002",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

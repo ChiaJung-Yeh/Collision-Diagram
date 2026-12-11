@@ -1,0 +1,70 @@
+{
+  "Version": "v3",
+  "BaseV2Provenance": {
+    "Version": "v2",
+    "FactsSHA256": "cc8744017b348a83be901b71ca80f2eb2a567b70a14f177f695d7d1686cf79e1",
+    "OriginalFiles": [
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\road_legs.geojson",
+        "SHA256": "89ec0351427a57de252c8bae6c2d795620d8b88273e70ec30677a9e6b59d6dcd"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\directional_carriageways.geojson",
+        "SHA256": "c7b80c1c1ad00c8e139861b5028402ed03111bc16525241ba614216f20a7dcfe"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\orthophoto.json",
+        "SHA256": "555fa77ac77a53f2c5dd323a1d0daa215f32e1d8100a053bd9359f3842f0a6e6"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\orthophoto.png",
+        "SHA256": "e8be21dc2eda88255bb943f13666976599a7cf2d0a6544ac72b840ae85a9b84f"
+      },
+      {
+        "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\intersection_core.geojson",
+        "SHA256": "aef89315e0ac37783763681d819d4243d91789784a8ea8398575afadfd718717"
+      }
+    ],
+    "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+    "NoExpertPerCaseAnswersRead": true,
+    "ReusedVisualFacts": true,
+    "SourceAdapter": "prepare_facts.py",
+    "InferenceEngine": "reanalyze.py",
+    "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+    "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+    "EvidenceAuditFile": "case035_evidence_audit.json"
+  },
+  "BaseDiagnosisSHA256": "cd4af9df475a432379c70d056c1b94a28c5914588547f826189f5825e256662e",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\road_legs.geojson",
+      "SHA256": "89ec0351427a57de252c8bae6c2d795620d8b88273e70ec30677a9e6b59d6dcd"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\directional_carriageways.geojson",
+      "SHA256": "c7b80c1c1ad00c8e139861b5028402ed03111bc16525241ba614216f20a7dcfe"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\orthophoto.json",
+      "SHA256": "555fa77ac77a53f2c5dd323a1d0daa215f32e1d8100a053bd9359f3842f0a6e6"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\orthophoto.png",
+      "SHA256": "e8be21dc2eda88255bb943f13666976599a7cf2d0a6544ac72b840ae85a9b84f"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case035_西寧北路_西寧南路_忠孝西路二段\\intersection_core.geojson",
+      "SHA256": "aef89315e0ac37783763681d819d4243d91789784a8ea8398575afadfd718717"
+    }
+  ],
+  "ExtendedEngineSHA256": "b45e1a0c2124757bb403a3e7a8d44c78ec75fe47bf6681f6ef9ddf0c475de44d",
+  "BuildProgramSHA256": "4448077695bde6d0b0a10c26b63fc0862fc61b8d3806382badca0dddd5915171",
+  "DesignReviewSHA256": "365a7467d80784007cf05d0ec5bb0ffb5b2772351d49a7c197dc82cb4e76e1f0",
+  "CauseReferenceSHA256": "7a9ada6cfcb07f4592c87dbb923a4ed46c64c0dcc6e281a29cca99b29159572e",
+  "NoExpertAnswersRead": true,
+  "HotspotsRetainedFromValidatedV2": true,
+  "RepresentativeImagesRechecked": true,
+  "All803ImagesNewlyReviewed": false,
+  "ConfirmedCause": null
+}

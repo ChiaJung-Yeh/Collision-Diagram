@@ -1,0 +1,60 @@
+{
+  "CaseID": "case051",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true,
+        "skewed_path": true
+      },
+      "Observation": "E內側3.5m直左、外側5m直右；E/W主線對接彎折；兩索引為同一原事故的不同接觸，不增獨立件數。",
+      "SceneEvidenceIDs": [
+        "E0008",
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0008",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case051\\C5A073094_001_01.png",
+          "SHA256": "87922e88f7b42856859801cd6a02033dc197b4db28bc71f6b793ccf79a8596b3",
+          "EventID": "C5A073094_primary"
+        },
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case051\\C5A073094_001_01.png",
+          "SHA256": "87922e88f7b42856859801cd6a02033dc197b4db28bc71f6b793ccf79a8596b3",
+          "EventID": "C5A073094_secondary_1"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case051_西寧北路_長安西路\\orthophoto.png",
+    "SHA256": "471a50a80857a8d1fed047610eb3ece7765dc27ef762d093f67df52f3b18c3ef",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case051_西寧北路_長安西路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0008",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

@@ -1,0 +1,60 @@
+{
+  "CaseID": "case064",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true,
+        "turn_deceleration_caption": true
+      },
+      "Observation": "E側一向通行的最內側第1約4.9m直左共用，左轉路徑跨行穿線，摘要另記讓行人暫停後同帶前後接觸；不據此推定行人燈太短。",
+      "SceneEvidenceIDs": [
+        "E0006",
+        "E0009"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0006",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case064\\C9A055445_002_01.png",
+          "SHA256": "fa0309a60fde183abc7821242bda46308f22523955ed61ad70f06fa537e87c4a",
+          "EventID": "C9A055445_primary"
+        },
+        {
+          "EvidenceID": "E0009",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case064\\C9A056347_001_01.png",
+          "SHA256": "af777771a02d53e8c325bdd8610a78a987b38834c06606f5e2a01a9e48eb11b9",
+          "EventID": "C9A056347_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\orthophoto.png",
+    "SHA256": "ef2067b6c268e5b1b6e75a96efbba7483edc2ea84db08f87799eb1fce160faa1",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case064_仁愛路二段_金山南路一段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0006",
+    "E0009"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

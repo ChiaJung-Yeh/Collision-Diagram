@@ -1,0 +1,244 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "CCA117152_primary",
+        "CCA117157_primary",
+        "CCA113366_primary",
+        "CCA126068_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CCA113366",
+        "CCA117152",
+        "CCA117157",
+        "CCA126068"
+      ],
+      "GroupingKey": [
+        "MC02",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "S",
+              "S_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "S",
+              "S_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 11.51,
+      "FactFlags": {
+        "P_rear": true
+      },
+      "FactReceipts": {
+        "P_rear": {
+          "EventIDs": [
+            "CCA117152_primary",
+            "CCA117157_primary",
+            "CCA113366_primary",
+            "CCA126068_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0002",
+            "E0006",
+            "E0007",
+            "E0013"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "N"
+          ]
+        }
+      }
+    },
+    {
+      "Hotspot": "H2",
+      "EventIDs": [
+        "CCA121474_primary",
+        "CCA119323_primary"
+      ],
+      "UniqueCrashIDs": [
+        "CCA119323",
+        "CCA121474"
+      ],
+      "GroupingKey": [
+        "MC07",
+        [
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "S",
+              "S_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "leg",
+              "N",
+              "N_inbound"
+            ],
+            [
+              "leg",
+              "W",
+              "W_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 0.86,
+      "FactFlags": {
+        "P_right": true,
+        "R_Problem_08": true
+      },
+      "FactReceipts": {
+        "P_right": {
+          "EventIDs": [
+            "CCA121474_primary",
+            "CCA119323_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0008",
+            "E0010"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "N"
+          ]
+        },
+        "R_Problem_08": {
+          "EventIDs": [
+            "CCA121474_primary",
+            "CCA119323_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0008",
+            "E0010"
+          ],
+          "SiteFact": {
+            "FactID": "site_N",
+            "LegID": "N",
+            "LaneScope": [
+              "4"
+            ],
+            "Tags": [
+              "marked_shared_right"
+            ],
+            "ObservedStatement": "現場圖第4車道為直行兼右轉，停止線及機車停等區前後相接；航照對上N入口、W通河街與三路肢核心。圖面未顯示第4直行與右轉在接近轉角時有獨立通道。 現場圖顯示N第3為直行、第4為直行兼右轉並有機車停等區；轉向觸發線由內側第3向W跨過外側第4。航照確認此為N口前與W轉角附近，不補造不存在的E路肢。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。"
+          },
+          "TargetLegIDs": [
+            "N"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC02",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC02",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC02",
+        "UniqueCrashes": 4
+      },
+      {
+        "MainClassID": "MC07",
+        "UniqueCrashes": 2
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "CCA111622_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CCA114794_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC10"
+    },
+    {
+      "EventID": "CCA116498_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CCA116540_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CCA120249_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CCA123154_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CCA125876_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "CCA111622_secondary_BC",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC02"
+    },
+    {
+      "EventID": "CCA116540_secondary_BC_foot",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    }
+  ]
+}

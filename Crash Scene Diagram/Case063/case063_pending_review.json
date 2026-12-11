@@ -1,0 +1,200 @@
+{
+  "CaseID": "case063",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [
+    {
+      "ProblemKey": "near_crossing:W",
+      "PossibleProblem": "轉向或入格導入與續行通路可能交織",
+      "Status": "ImageClueRequiresManualVerification",
+      "ConfirmedProblem": false,
+      "RelatedHotspots": [
+        "H1"
+      ],
+      "RelatedLegIDs": [
+        "W"
+      ],
+      "Reasons": [
+        "不同功能或車種的路徑在該處共用或跨越，支持混合通行配置與路徑競合的可能關聯。",
+        "格的目的位置與接近車道不在同一續行延長線，入格須橫越相鄰續行通路，形成近端交織。這支持核對待轉格導入與預先選道安排，尚不足證明上游預告缺失或駕駛停錯位置。"
+      ],
+      "AvailableEvidence": [
+        "現場圖W東行第1快車道及2/3慢車道、近端機車框，往研究院待轉格曲線跨續行第3；航照與原W/S/E路肢核對，待轉格是核心目的而非一般S入口。",
+        "W快車道第1、慢車道第2／3與右轉箭頭可辨；第2往待轉格路徑和近端第3通行空間交會，沒有上游預告可視距資料。"
+      ],
+      "EvidenceGaps": [
+        "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+        "分車種軌跡及帶狀空間使用",
+        "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+      ],
+      "ManualChecks": [
+        "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+        "分車種軌跡及帶狀空間使用",
+        "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+      ],
+      "RequiredData": [
+        "分車種軌跡及帶狀空間使用",
+        "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+      ],
+      "ConfidenceLevels": [
+        "Low"
+      ],
+      "Sources": [
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:1",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "W"
+          ],
+          "RuleID": "R_Problem_15"
+        },
+        {
+          "SourceKind": "ImageGroundedDiagnosis",
+          "SourceKey": "H1:DIAGNOSIS:2",
+          "Hotspot": "H1",
+          "LegIDs": [
+            "W"
+          ],
+          "RuleID": "X07"
+        }
+      ],
+      "SceneEvidenceIDs": [
+        "E0002",
+        "E0004"
+      ],
+      "Contexts": [
+        {
+          "Hotspot": "H1",
+          "LegID": "W",
+          "Clues": [
+            "現場圖W東行第1快車道及2/3慢車道、近端機車框，往研究院待轉格曲線跨續行第3；航照與原W/S/E路肢核對，待轉格是核心目的而非一般S入口。",
+            "W快車道第1、慢車道第2／3與右轉箭頭可辨；第2往待轉格路徑和近端第3通行空間交會，沒有上游預告可視距資料。"
+          ],
+          "InferenceBasis": [
+            "不同功能或車種的路徑在該處共用或跨越，支持混合通行配置與路徑競合的可能關聯。",
+            "格的目的位置與接近車道不在同一續行延長線，入格須橫越相鄰續行通路，形成近端交織。這支持核對待轉格導入與預先選道安排，尚不足證明上游預告缺失或駕駛停錯位置。"
+          ],
+          "StillUncertain": [
+            "圖面支持配置與路徑的空間關聯，尚未確認它造成碰撞的程度。",
+            "分車種軌跡及帶狀空間使用",
+            "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+          ],
+          "ManualChecks": [
+            "核對所述起始通行帶、分隔端點、目的位置與允許行向，錄製導入路徑及續行車的相遇時序。",
+            "分車種軌跡及帶狀空間使用",
+            "補完整上游標線及入格錄影，比較提早分流、導引起點與待轉格可達性。"
+          ],
+          "SceneEvidenceIDs": [
+            "E0002",
+            "E0004"
+          ],
+          "SupportingSceneEvidenceIDs": [
+            "E0002",
+            "E0004"
+          ],
+          "Grounding": [
+            {
+              "Kind": "SiteFact",
+              "ObservationID": null,
+              "SiteFactID": "site_W",
+              "LegID": "W",
+              "DerivedRuleID": "R_Problem_15",
+              "PositiveFacts": [
+                "mixed_carriageway_bands"
+              ],
+              "Observation": "現場圖W東行第1快車道及2/3慢車道、近端機車框，往研究院待轉格曲線跨續行第3；航照與原W/S/E路肢核對，待轉格是核心目的而非一般S入口。",
+              "FacilitySceneEvidenceIDs": [
+                "E0002",
+                "E0004"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0002",
+                "E0004"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:1",
+              "LaneScope": null,
+              "TemporalScope": "以原圖所示時期與通行帶為限；未確定與航照同日。"
+            },
+            {
+              "Kind": "DesignReview",
+              "ObservationID": "V3O001",
+              "SiteFactID": null,
+              "LegID": "W",
+              "DerivedRuleID": "X07",
+              "PositiveFacts": [
+                "core_entry_crossing"
+              ],
+              "Observation": "W快車道第1、慢車道第2／3與右轉箭頭可辨；第2往待轉格路徑和近端第3通行空間交會，沒有上游預告可視距資料。",
+              "FacilitySceneEvidenceIDs": [
+                "E0002"
+              ],
+              "SupportingSceneEvidenceIDs": [
+                "E0002"
+              ],
+              "SourceKey": "H1:DIAGNOSIS:2",
+              "LaneScope": null,
+              "TemporalScope": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態"
+            }
+          ],
+          "RuleIDs": [
+            "R_Problem_15",
+            "X07"
+          ],
+          "IndependentCrashCounts": [
+            2,
+            1
+          ]
+        }
+      ],
+      "PendingID": "P001",
+      "Confidence": "Low"
+    }
+  ],
+  "SourceCoverageKeys": [
+    "H1:DIAGNOSIS:1",
+    "H1:DIAGNOSIS:2"
+  ],
+  "ItemCount": 1,
+  "SourceCount": 2,
+  "SelectionAudit": [
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C20",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C21",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "CandidateCause",
+      "SourceKey": "H1_C25",
+      "Decision": "Excluded",
+      "Reason": "參考肇因本身及同類碰撞不是具體配置線索，不單獨產生可能問題。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:0",
+      "Decision": "Excluded",
+      "Reason": "只有碰撞路徑或類型，沒有可追溯的具體道路配置／操作線索。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:1",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    },
+    {
+      "SourceKind": "Diagnosis",
+      "SourceKey": "H1:DIAGNOSIS:2",
+      "Decision": "Retained",
+      "Reason": "有同路肢、相應通行帶／時期的具體圖面線索及原圖索引。"
+    }
+  ],
+  "ExcludedSourceCount": 4
+}

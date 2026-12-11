@@ -1,0 +1,71 @@
+{
+  "CaseID": "case003",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "NE",
+      "LaneScope": [
+        "1"
+      ],
+      "Facts": {
+        "shared_left": true,
+        "wide_parallel_band": true,
+        "skewed_path": true,
+        "guidance_present": true,
+        "protected_phase_caption": true
+      },
+      "Observation": "NE第1約3.5m為直左共用，第2約3m、第3約4.3m；主線向W彎折且與SW分支相鄰，核心已有虛線導引。多張表頭記左轉保護三時相，不能反推完全無保護時相。",
+      "SceneEvidenceIDs": [
+        "E0001",
+        "E0003",
+        "E0009"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0001",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case003\\C7A115154_001_01.png",
+          "SHA256": "f05d66059b7651f10e2ca561776c5b05f87fc625465a05f0844091ae5e6ec9d3",
+          "EventID": "C7A115154_primary"
+        },
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case003\\C7A141239_001_01.png",
+          "SHA256": "afe598bdf536296ea1ab205aac6d49e996d4098f7668254d0e76479191079170",
+          "EventID": "C7A141239_primary"
+        },
+        {
+          "EvidenceID": "E0009",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case003\\C7A145584_001_01.png",
+          "SHA256": "d9f0a7999612a70269430fe3223cbee4b67bafcf836a614b100bb5405550138d",
+          "EventID": "C7A145584_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\orthophoto.png",
+    "SHA256": "6b6a1a7fef7cad9fd93a294a4250a7d2bab92e71a798e877e9f3599d6b741830",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case003_大直街_北安路_北安路458巷41弄\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "NE",
+    "NW",
+    "SW",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0001",
+    "E0003",
+    "E0009"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

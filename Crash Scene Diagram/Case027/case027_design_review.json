@@ -1,0 +1,115 @@
+{
+  "CaseID": "case027",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "E",
+      "LaneScope": null,
+      "Facts": {
+        "shared_right": true,
+        "guidance_present": true,
+        "protected_phase_caption": true
+      },
+      "Observation": "E第3直右、其內續行，核心已有虛線導引；表頭部分記左轉保護時相，未據此擴大為所有事故時段。",
+      "SceneEvidenceIDs": [
+        "E0027",
+        "E0004"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0027",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case027\\C5A072552_001_01.png",
+          "SHA256": "8e66e5d61abb8fa7b4fdc6381a8b1f5fe5902ca02c457dcd1a93e024d5dce949",
+          "EventID": "C5A072552_primary"
+        },
+        {
+          "EvidenceID": "E0004",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case027\\C5A066533_001_01.png",
+          "SHA256": "51070dee1de674692418afc218cd53c240f423408b89eac15920c3cd697b2fc5",
+          "EventID": "C5A066533_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {
+        "core_entry_crossing": true,
+        "guidance_present": true
+      },
+      "Observation": "N第4進西南待轉格的偏向線跨第5續行位置；與停止線及角落格位置可對上，不能推論缺上游標誌。",
+      "SceneEvidenceIDs": [
+        "E0031"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0031",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case027\\C5A073091_001_01.png",
+          "SHA256": "f41afbbe60b9f053757dd63fbe1fa8998a02972ac14a41b4f7a10fffc147b96a",
+          "EventID": "C5A073091_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O003",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "exceptional_obstruction": true,
+        "guidance_present": true
+      },
+      "Observation": "圖註涉及救護車禮讓及前車停下，這是特定事件背景，不是本熱區共同固定設施缺陷。",
+      "SceneEvidenceIDs": [
+        "E0003"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case027\\C5A066359_001_01.png",
+          "SHA256": "5f52b53393eab208ac1d130960a78ca962cdb99c6de4d4cb9e9949e77e57f4e6",
+          "EventID": "C5A066359_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case027_民權西路_承德路二段_承德路三段\\orthophoto.png",
+    "SHA256": "d68f853ff81808544eb3651c4b8cf4ae4e02b8ba9dfa548be114621da2f73abe",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case027_民權西路_承德路二段_承德路三段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0003",
+    "E0004",
+    "E0027",
+    "E0031"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

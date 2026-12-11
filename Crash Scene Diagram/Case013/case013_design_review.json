@@ -1,0 +1,57 @@
+{
+  "CaseID": "case013",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "NE",
+      "LaneScope": null,
+      "Facts": {
+        "turn_control_caption": true,
+        "construction_caption": true
+      },
+      "Observation": "圖中可見直行、直右箭頭、近端施工區及時段禁轉標誌；左轉起於內側位置但專用功能與時期一致性未完全確認。",
+      "SceneEvidenceIDs": [
+        "E0011",
+        "E0016"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0011",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case013\\CCA119656_002_01.png",
+          "SHA256": "61b038d5524c95dfc172f7b879880db270673a01b6f6d3c46bae7386898a4f87",
+          "EventID": "CCA119656_primary"
+        },
+        {
+          "EvidenceID": "E0016",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case013\\CCA122627_002_01.png",
+          "SHA256": "f1540269ad1bde077cd477d8e61820f5550547e3c9e605e7c255114fe359a69a",
+          "EventID": "CCA122627_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\orthophoto.png",
+    "SHA256": "e1e5116847322c4c345f047b8955915b31be57ece7bff7891e2fa600fa440874",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case013_中正路_福港街\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "NE",
+    "SE",
+    "SW"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0011",
+    "E0016"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

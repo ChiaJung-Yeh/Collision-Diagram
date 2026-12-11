@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "c9f5051a5dfd53e7fcde5fa6b86f399d5c10d2101538d6ebb536ae95de1ea1d1",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case024_木柵路一段_辛亥路七段_辛亥路六段\\road_legs.geojson",
+      "SHA256": "4f4af1d74f974c7c378bf33044300d86e972028f8f8c4666b65a9ff91f41465f"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case024_木柵路一段_辛亥路七段_辛亥路六段\\directional_carriageways.geojson",
+      "SHA256": "2d72abe07554da2f535fb09189fed8dc3d3f62655e8e83d4afa930b974756a18"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case024_木柵路一段_辛亥路七段_辛亥路六段\\orthophoto.json",
+      "SHA256": "c3e7f38949448f544ab374af85516086185b097f0c22469ac0a35ed9ff3bf412"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case024_木柵路一段_辛亥路七段_辛亥路六段\\orthophoto.png",
+      "SHA256": "00b7ae51fadbeaf2bb76b70a9f2155ac022b8cf971ed3c0f8d4990775e3b7c03"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case024_木柵路一段_辛亥路七段_辛亥路六段\\intersection_core.geojson",
+      "SHA256": "20cbd24d3be6d199f10776677c71e93cfbf89a96b9d90648bf6fcc3cc1169b59"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case024_evidence_audit.json"
+}

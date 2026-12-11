@@ -1,0 +1,71 @@
+{
+  "CaseID": "case066",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "N第4前後接觸，圖上另有垃圾桶文字，沒有眼高視線或實際遮擋軌跡，未判視距不足。",
+      "SceneEvidenceIDs": [
+        "E0008"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0008",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case066\\C9A055094_001_01.png",
+          "SHA256": "a61fe8c205faae191e14491e3dd14a77b07bb968b08fcccf34a9c97911f21476",
+          "EventID": "C9A055094_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    },
+    {
+      "ObservationID": "V3O002",
+      "LegID": "S",
+      "LaneScope": null,
+      "Facts": {},
+      "Observation": "S圖示同帶旁側及前後關係，A左偏和B近左側接觸；不能由偏向線反推磨損或車道預告不足。",
+      "SceneEvidenceIDs": [
+        "E0004"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0004",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case066\\C9A053999_001_01.png",
+          "SHA256": "3c950b84fd4d8fc73961aa67e57bc155676297bac5fbd35974080e54132da36e",
+          "EventID": "C9A053999_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case066_中山南路_濟南路一段\\orthophoto.png",
+    "SHA256": "dd855db2adecd824e7cb3a05487199d6fb8bfac4ec0aacdb7ff161eb759cfcf0",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case066_中山南路_濟南路一段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0004",
+    "E0008"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

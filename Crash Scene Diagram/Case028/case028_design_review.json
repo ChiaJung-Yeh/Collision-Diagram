@@ -1,0 +1,57 @@
+{
+  "CaseID": "case028",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "protected_phase_caption": true
+      },
+      "Observation": "第2直行前後接觸，外側直右及停等框可見；公車停靠空間存在不代表它造成第2車道追撞。",
+      "SceneEvidenceIDs": [
+        "E0005",
+        "E0013"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0005",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case028\\C7A145293_001_01.png",
+          "SHA256": "dc7b74b20c4f600e153e4cc551e4a956d156efdcc7174f2ba73dabaf17d8a227",
+          "EventID": "C7A145293_primary"
+        },
+        {
+          "EvidenceID": "E0013",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case028\\C7A155570_001_01.png",
+          "SHA256": "81e339dbc4127a19d9f5f701c53e42b287467474f9e76837f15ff695dff3af1e",
+          "EventID": "C7A155570_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case028_民權東路二段_松江路\\orthophoto.png",
+    "SHA256": "3f9f0392c314b7a9c2e9c6fc9a738f319969b1913cdd41bd619871d167dbbea8",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case028_民權東路二段_松江路\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0005",
+    "E0013"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

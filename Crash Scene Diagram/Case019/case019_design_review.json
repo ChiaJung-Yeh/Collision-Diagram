@@ -1,0 +1,56 @@
+{
+  "CaseID": "case019",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "W",
+      "LaneScope": null,
+      "Facts": {
+        "skewed_path": true
+      },
+      "Observation": "東西通道斜交、交叉行穿線與左右通行位置明確；東側通道在航照受遮蔽且原GIS未劃E，不能補造E路肢或量測東側偏心。",
+      "SceneEvidenceIDs": [
+        "E0011",
+        "E0012"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0011",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case019\\C9A055621_001_01.png",
+          "SHA256": "6d98935b9a237d34296e6acc0047ce1a898faeaa099249453bcb23a7dbd9f555",
+          "EventID": "C9A055621_primary"
+        },
+        {
+          "EvidenceID": "E0012",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case019\\C9A055813_001_01.png",
+          "SHA256": "da9062b26c5a3e3c81f49c91db8f2959cc8335b62b42dd134c5e9af1342d23ba",
+          "EventID": "C9A055813_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case019_公園路_貴陽街一段\\orthophoto.png",
+    "SHA256": "de3c2958d2b3bc4e72ee8c4c1847fd233f0b85c89a770abab67d60acf99ea4fd",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case019_公園路_貴陽街一段\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0011",
+    "E0012"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

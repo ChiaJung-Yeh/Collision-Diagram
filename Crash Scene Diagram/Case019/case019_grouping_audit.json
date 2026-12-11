@@ -1,0 +1,172 @@
+{
+  "Groups": [
+    {
+      "Hotspot": "H1",
+      "EventIDs": [
+        "C9A053330_primary",
+        "C9A052863_primary",
+        "C9A052046_primary",
+        "C9A054487_primary",
+        "C9A054497_primary",
+        "C9A055621_primary"
+      ],
+      "UniqueCrashIDs": [
+        "C9A052046",
+        "C9A052863",
+        "C9A053330",
+        "C9A054487",
+        "C9A054497",
+        "C9A055621"
+      ],
+      "GroupingKey": [
+        "MC08",
+        [
+          [
+            [
+              "leg",
+              "W",
+              "W_inbound"
+            ],
+            [
+              "leg",
+              "N",
+              "N_outbound"
+            ],
+            ""
+          ],
+          [
+            [
+              "unmapped",
+              "",
+              "W_outbound",
+              ""
+            ],
+            [
+              "leg",
+              "W",
+              "W_outbound"
+            ],
+            ""
+          ]
+        ],
+        ""
+      ],
+      "MaxGroundDistanceM": 4.97,
+      "FactFlags": {
+        "P_left_opposed": true,
+        "R_Problem_02": true
+      },
+      "FactReceipts": {
+        "P_left_opposed": {
+          "EventIDs": [
+            "C9A053330_primary",
+            "C9A052863_primary",
+            "C9A052046_primary",
+            "C9A054487_primary",
+            "C9A054497_primary",
+            "C9A055621_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0001",
+            "E0003",
+            "E0004",
+            "E0008",
+            "E0009",
+            "E0011"
+          ],
+          "SiteFact": null,
+          "TargetLegIDs": [
+            "W"
+          ]
+        },
+        "R_Problem_02": {
+          "EventIDs": [
+            "C9A053330_primary",
+            "C9A052863_primary",
+            "C9A052046_primary",
+            "C9A054487_primary",
+            "C9A054497_primary"
+          ],
+          "SceneEvidenceIDs": [
+            "E0001",
+            "E0003",
+            "E0004",
+            "E0008",
+            "E0009"
+          ],
+          "SiteFact": {
+            "FactID": "site_W",
+            "LegID": "W",
+            "LaneScope": null,
+            "Tags": [
+              "marked_shared_left"
+            ],
+            "ObservedStatement": "現場圖反覆出現斜向／交叉行穿線、W左轉兼直行標線與東側對向箭頭；原航照可核對公園N/S及W貴陽街，但東側通道在航照受建物／樹蔭影響，原GIS也未劃東側路肢，故不作東側車道精確定位。",
+            "Origin": "previously_visual_checked_scene_site_facts_only",
+            "Recheck": "本輪核對來源雜湊、既有航照及輸出地圖；不把舊問題標籤或機制當證據。",
+            "LanePositionScope": "inner",
+            "ScopeVerification": "原圖直左共用箭頭位於內側；外側左轉及起步車道未明者不以此標籤解釋。",
+            "ScopeReviewedEvidenceImages": [
+              "C9A052046_001_01.jpg"
+            ]
+          },
+          "TargetLegIDs": [
+            "W"
+          ]
+        }
+      }
+    }
+  ],
+  "Sensitivity": {
+    "25": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 6
+      }
+    ],
+    "35": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 6
+      }
+    ],
+    "45": [
+      {
+        "MainClassID": "MC08",
+        "UniqueCrashes": 6
+      }
+    ]
+  },
+  "ExcludedOrSingletonEvents": [
+    {
+      "EventID": "C9A052348_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C9A053506_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC06"
+    },
+    {
+      "EventID": "C9A054147_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": null
+    },
+    {
+      "EventID": "C9A054476_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC07"
+    },
+    {
+      "EventID": "C9A055157_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC08"
+    },
+    {
+      "EventID": "C9A055813_primary",
+      "Reason": "主分類／方向／相對位置未明或未達兩件重複",
+      "MainClassID": "MC06"
+    }
+  ]
+}

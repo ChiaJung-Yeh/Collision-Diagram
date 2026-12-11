@@ -1,0 +1,24 @@
+{
+  "CaseID": "case024",
+  "Pass": true,
+  "Items": 3,
+  "Checks": {
+    "Title": true,
+    "AllVisible": true,
+    "NotCollapsed": true,
+    "DetailedChecks": true,
+    "ConfidenceFilter": true,
+    "HotspotFilter": true,
+    "MainHotspotLink": true,
+    "ContextScope": true,
+    "AllButtonClearsFilters": true,
+    "Search": true,
+    "Reset": true,
+    "MapLink": true,
+    "Aerial": true,
+    "ProofPreservesHotspot": true,
+    "Mobile": true,
+    "NoErrors": true
+  },
+  "Errors": []
+}

@@ -1,0 +1,134 @@
+{
+  "CaseID": "case063",
+  "Version": "v3",
+  "DiagnosisUnit": "整體熱區",
+  "Hotspots": [
+    {
+      "Hotspot": "H1",
+      "MainClassID": "MC02",
+      "CaseCount": 2,
+      "DesignDecisionTrace": [],
+      "CauseAssessments": [
+        {
+          "AssessmentID": "H1_C20",
+          "ReferenceRuleID": "C20",
+          "CollisionSubtype": "擦撞／同向直行擦撞／近路口換道",
+          "CandidateCause": "換道時機不當、漸變不良或車道預告不足",
+          "ReferenceMechanism": "駕駛接近路口才強行換入轉向車道，侵入鄰車空間",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡"
+          ],
+          "NextEvidence": "上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「擦撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "1-27；5-1～5-3",
+            "PDFPages": [
+              47,
+              143,
+              144,
+              145
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C21",
+          "ReferenceRuleID": "C21",
+          "CollisionSubtype": "擦撞／同向左轉／直行擦撞",
+          "CandidateCause": "寬大、斜交或多叉路口缺乏清楚導引",
+          "ReferenceMechanism": "路口內軌跡游移，與同向併行車路徑重疊",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向"
+          ],
+          "NextEvidence": "同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「擦撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "5-1～5-3",
+            "PDFPages": [
+              143,
+              144,
+              145
+            ],
+            "SourceLevel": "通則"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        },
+        {
+          "AssessmentID": "H1_C25",
+          "ReferenceRuleID": "C25",
+          "CollisionSubtype": "擦撞／案例補充／直行擦撞",
+          "CandidateCause": "近路口停車格或公車停靠區干擾",
+          "ReferenceMechanism": "通行空間縮減、車輛繞行或換道",
+          "Status": "NeedsEvidence",
+          "StatusLabel": "尚待圖證／動態資料，不列缺失",
+          "ConfirmedCause": null,
+          "TargetLegIDs": [],
+          "SupportedObservations": [],
+          "CounterEvidence": [],
+          "UnknownEvidence": [
+            "停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立"
+          ],
+          "NextEvidence": "停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立",
+          "DiagnosisLogic": "【啟動理由】本熱區以實際路徑及細圖元對照「擦撞」的候選機制，不改變10主類熱區。【圖證界限】目前圖證未涵蓋此肇因必要的全部幾何／動態條件。【仍須查證】停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立；因此不把手冊候選原因當作已確認事故肇因。",
+          "DiagnosisConfidence": "NotAssessed",
+          "Source": {
+            "ReferenceFile": "inference_rules/collision_cause_reference/collision_causes.json",
+            "PrintedPages": "13-2；13-8",
+            "PDFPages": [
+              244,
+              250
+            ],
+            "SourceLevel": "案例，需重新驗證"
+          },
+          "EvidenceBasis": {
+            "SceneEvidenceIDs": [],
+            "AerialEvidenceID": "AERIAL"
+          }
+        }
+      ],
+      "ExtensionRuleAudit": [
+        {
+          "RuleID": "X07",
+          "ObservationID": "V3O001",
+          "MissingFacts": [],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": true
+        },
+        {
+          "RuleID": "X08",
+          "ObservationID": "V3O001",
+          "MissingFacts": [
+            "curb_stopping_overlap"
+          ],
+          "BlockingFacts": [],
+          "EligibleContactCount": 1,
+          "Fired": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "Version": "PDF_MAIN_1.0",
+  "PDF": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Knowledge Base\\碰撞構圖表.pdf",
+  "PDFSHA256": "22e15e765367472b278ffc4e9dd64ef203ced202b25f417be33b4023294cb55f",
+  "CanonicalLibrary": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Knowledge Base\\碰撞構圖圖元",
+  "Groups": [
+    {
+      "MainClassID": "MC01",
+      "MainClass": "直行車輛對向碰撞",
+      "SymbolIDs": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "MainClassID": "MC02",
+      "MainClass": "直行車輛同向碰撞",
+      "SymbolIDs": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "MainClassID": "MC03",
+      "MainClass": "左轉車輛對向碰撞",
+      "SymbolIDs": [
+        "S08"
+      ]
+    },
+    {
+      "MainClassID": "MC04",
+      "MainClass": "左轉車輛同向碰撞",
+      "SymbolIDs": [
+        "S09"
+      ]
+    },
+    {
+      "MainClassID": "MC05",
+      "MainClass": "右轉車輛同向碰撞",
+      "SymbolIDs": [
+        "S10"
+      ]
+    },
+    {
+      "MainClassID": "MC06",
+      "MainClass": "左轉與同向直行車碰撞",
+      "SymbolIDs": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "MainClassID": "MC07",
+      "MainClass": "右轉與同向直行車碰撞",
+      "SymbolIDs": [
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "MainClassID": "MC08",
+      "MainClass": "左轉穿越側撞",
+      "SymbolIDs": [
+        "S16"
+      ]
+    },
+    {
+      "MainClassID": "MC09",
+      "MainClass": "直行車輛交叉碰撞",
+      "SymbolIDs": [
+        "S17",
+        "S18"
+      ]
+    },
+    {
+      "MainClassID": "MC10",
+      "MainClass": "左轉車與右轉車碰撞",
+      "SymbolIDs": [
+        "S19"
+      ]
+    }
+  ],
+  "Rule": "不因起始車道、同帶／跨帶、前後／旁側接觸或不確定細位置再拆出重疊的同類熱區；這些保留為子型。需同主分類、行向與道路層次相容，且符合空間相鄰與重複證據門檻。",
+  "VerifiedPages": [
+    1,
+    2,
+    3
+  ]
+}

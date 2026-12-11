@@ -1,0 +1,57 @@
+{
+  "CaseID": "case065",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "N",
+      "LaneScope": null,
+      "Facts": {
+        "separated_outer_band": true
+      },
+      "Observation": "同一原事故多筆接觸；N右切由內側經第3至第4機車位置，分隔與停等框可見；外側切入不證明缺上游預告或公共運輸設施干擾。",
+      "SceneEvidenceIDs": [
+        "E0003",
+        "E0011"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case065\\C7A144516_001_01.png",
+          "SHA256": "9b81bca3313ba4e5679e630f0aab7e70aeb5f61d2d245eccb730e8ddfc20caf7",
+          "EventID": "C7A144516_primary"
+        },
+        {
+          "EvidenceID": "E0011",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case065\\C7A144516_001_01.png",
+          "SHA256": "9b81bca3313ba4e5679e630f0aab7e70aeb5f61d2d245eccb730e8ddfc20caf7",
+          "EventID": "C7A144516_secondary_2"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case065_中山北路三段_農安街\\orthophoto.png",
+    "SHA256": "6321fe8a6debb9d7d1bc7b41ff4e5809f8b6f6262cab8956586b8f75d7ae21cb",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case065_中山北路三段_農安街\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "E",
+    "N",
+    "S",
+    "W"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0003",
+    "E0011"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

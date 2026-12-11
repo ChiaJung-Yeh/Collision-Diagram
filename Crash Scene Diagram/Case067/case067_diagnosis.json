@@ -1,0 +1,54 @@
+{
+  "CaseID": "case067",
+  "Version": "v3",
+  "AnalysisType": "manual_cause_reference_extended_evidence_gated_hotspot",
+  "Method": "保留v2相鄰同主分類且行向相容的熱區；以41條肇因參考及設計分支規則查證圖證、反證與未知，只列有圖證的路肢可能問題。",
+  "DiagnosisUnit": "整體熱區，個別事故僅留稽核",
+  "SourceSummary": {
+    "SourceImages": 9,
+    "ContactRecords": 9,
+    "Hotspots": 0,
+    "UniqueCrashesAssigned": 0,
+    "CandidateHotspots": 0
+  },
+  "DirectionConvention": {
+    "RoadLegSource": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case067_內江街_康定路\\road_legs.geojson",
+    "CarriagewaySource": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case067_內江街_康定路\\directional_carriageways.geojson",
+    "ExistingLegIDs": [
+      "E",
+      "N",
+      "S",
+      "W"
+    ],
+    "Format": "原feature_id__TO__原feature_id",
+    "CoreOriginPolicy": "核心待轉／行穿起點保留null，AdjacentLegID僅為相鄰關聯，不是假造入向"
+  },
+  "CaseAssessment": {
+    "Finding": "目前未形成符合主分類、行向、相對位置及相鄰範圍的兩案重複群。",
+    "DiagnosisLogic": "所有可用接觸按新主分類重新檢查；未知行向、未匹配、非接觸及不同車道／來源的零星事故不補成共同設施原因。未形成熱區不表示沒有風險。",
+    "DiagnosisConfidence": "Low",
+    "NextEvidence": "新增事故與錄影，確認未明接觸及路徑；不回填原專家答案。"
+  },
+  "Responses": [
+    {
+      "RespondentID": "AI_evidence_inference_v3",
+      "RespondentType": "AI_not_survey_response",
+      "Hotspots": []
+    }
+  ],
+  "KnowledgeBase": {
+    "Rules": "../inference_rules/inference_rules.json",
+    "RulesSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+    "Taxonomy": "../inference_rules/collision_main_classes.json",
+    "CaseAnswerLookup": false,
+    "ExpertDiagnosisFilesReadDuringInference": false,
+    "UnseenCaseAccuracyClaim": false
+  },
+  "Limitations": [
+    "來源為既有逐圖事實之重新推論，不宣稱本輪重看全部影像。",
+    "源圖未畫出設施不等於現地不存在；航照與事故時間可能不同。",
+    "候選與靜態因果限制保留，信心不是校準機率。"
+  ],
+  "CauseReferenceFile": "../inference_rules/collision_cause_reference/collision_causes.json",
+  "ConfirmedCausePolicy": "所有肇因未經動態驗證，ConfirmedCause維持null；診斷分圖示機制與圖證支持的配置假說。"
+}

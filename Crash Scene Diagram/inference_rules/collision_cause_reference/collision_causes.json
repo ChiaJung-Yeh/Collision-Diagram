@@ -1,0 +1,968 @@
+{
+  "version": "MANUAL_CAUSE_REFERENCE_1.0",
+  "compiled_date": "2026-12-11",
+  "source": {
+    "path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Knowledge Base\\事故碰撞型態導向之路口交通工程設計範例參考手冊.pdf",
+    "title": "事故碰撞型態導向之路口交通工程設計範例參考手冊2.0版",
+    "publication": "2025年4月",
+    "sha256": "8a005f295a636e5fb1dab945ed41b4d8a96bb8e9df9b901762739124f4d93aa6",
+    "total_pdf_pages": 264
+  },
+  "scope": "彙整手冊肇因章節、分類與概述，另標示設計條件及案例補充；不將個案答案當成其他路口既定事實。",
+  "interpretation": "所有candidate_cause皆為待驗證假說；required_evidence為本次分析操作化，不是原文逐字引述或已驗證的因果模型。",
+  "taxonomy": [
+    {
+      "family": "側撞",
+      "subtype": "右轉側撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "側撞",
+      "subtype": "左轉側撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "側撞",
+      "subtype": "左轉穿越側撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "側撞",
+      "subtype": "右轉匯入側撞",
+      "coverage": "分類圖列名，無獨立肇因分析",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": null
+    },
+    {
+      "family": "側撞",
+      "subtype": "左轉匯入側撞",
+      "coverage": "分類圖列名，無獨立肇因分析",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": null
+    },
+    {
+      "family": "擦撞",
+      "subtype": "同向直行擦撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "擦撞",
+      "subtype": "同向右轉擦撞",
+      "coverage": "概述及案例",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "擦撞",
+      "subtype": "同向左轉擦撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "擦撞",
+      "subtype": "對向擦撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "擦撞",
+      "subtype": "匯入擦撞",
+      "coverage": "第5章正文另列，圖1-23未單獨列名",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "交叉撞",
+      "subtype": "右側交叉撞",
+      "coverage": "共用第7章肇因",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "交叉撞",
+      "subtype": "左側交叉撞",
+      "coverage": "共用第7章肇因",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "追撞",
+      "subtype": "直行追撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "追撞",
+      "subtype": "右轉追撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "追撞",
+      "subtype": "左轉追撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "追撞",
+      "subtype": "倒車撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "追撞",
+      "subtype": "停等追撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "追撞",
+      "subtype": "臨停追撞",
+      "coverage": "詳述",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": "見rules"
+    },
+    {
+      "family": "對撞",
+      "subtype": "直行對撞",
+      "coverage": "僅列分類，肇因保留null",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": null
+    },
+    {
+      "family": "對撞",
+      "subtype": "左轉對撞",
+      "coverage": "僅列分類，肇因保留null",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": null
+    },
+    {
+      "family": "其他",
+      "subtype": "失控肇事",
+      "coverage": "僅列分類，肇因保留null",
+      "source_printed_pages": "1-26；1-29；各相關章",
+      "cause": null
+    }
+  ],
+  "rules": [
+    {
+      "id": "C01",
+      "group": "右轉側撞",
+      "subtype": "同向直行與右轉",
+      "candidate_cause": "右轉車未提前靠右",
+      "mechanism": "右轉軌跡橫越外側直行車流",
+      "required_evidence": "同一入口右轉與直行軌跡、轉彎前車道位置及碰撞點；核對車道允許行向",
+      "printed_pages": "2-1",
+      "pdf_pages": [
+        51
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C02",
+      "group": "右轉側撞",
+      "subtype": "同向直行與右轉",
+      "candidate_cause": "近路口車種分流或路側設施妨礙右轉靠右",
+      "mechanism": "機車道、機慢車優先道、慢車道、公車停靠區或停車格可能使轉向車無法提前靠右",
+      "required_evidence": "完整標線及管制現況，並有停車、停靠或分流實際阻礙靠右的影像；設施存在本身不足以成立",
+      "printed_pages": "2-2；13-2；13-8",
+      "pdf_pages": [
+        52,
+        244,
+        250
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C03",
+      "group": "右轉側撞",
+      "subtype": "停等起步",
+      "candidate_cause": "機車停等位置未依行向分流",
+      "mechanism": "欲直行或兩段左轉機車停在右轉車外側，起步路徑交叉",
+      "required_evidence": "停等位置、預定行向與綠燈起步軌跡；不可由停等區形狀單獨推定",
+      "printed_pages": "1-28；2-2",
+      "pdf_pages": [
+        48,
+        52
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C04",
+      "group": "右轉側撞",
+      "subtype": "快慢實體分隔",
+      "candidate_cause": "快慢車道共用時相且快車道仍有右轉車流",
+      "mechanism": "快車道右轉橫越同時放行的慢車道直行車流",
+      "required_evidence": "快慢分隔型式、各車道燈號及轉向管制、同步放行與實際右轉影像；取締狀況另查",
+      "printed_pages": "2-1～2-2",
+      "pdf_pages": [
+        51,
+        52
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C05",
+      "group": "右轉側撞",
+      "subtype": "汽機車或機機衝突",
+      "candidate_cause": "轉彎者未注意外側或後方直行機車",
+      "mechanism": "未能及時辨識直行車，轉彎路徑與其相交",
+      "required_evidence": "連續錄影及駕駛可視範圍；未注意之心理狀態需調查佐證",
+      "printed_pages": "1-28",
+      "pdf_pages": [
+        48
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C06",
+      "group": "左轉側撞",
+      "subtype": "同向左轉與直行",
+      "candidate_cause": "左轉車未於適當內側車道左轉",
+      "mechanism": "由外側左轉橫越內側直行車流",
+      "required_evidence": "轉彎前車道、合法轉向配置及同向直行車軌跡；須排除允許多車道左轉情形",
+      "printed_pages": "3-1；13-15",
+      "pdf_pages": [
+        87,
+        257
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C07",
+      "group": "左轉側撞",
+      "subtype": "直左共用車道",
+      "candidate_cause": "直行機車鑽行於左轉車左側",
+      "mechanism": "同一車道內，左轉與直行起步路徑不相容",
+      "required_evidence": "最內側車道功能、車種管制與機車左側鑽行影像；共用車道本身不是充分證據",
+      "printed_pages": "3-1",
+      "pdf_pages": [
+        87
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C08",
+      "group": "左轉側撞",
+      "subtype": "近路口選道",
+      "candidate_cause": "上游車道指向標線或車道預告不足",
+      "mechanism": "駕駛不易提前選對轉向車道",
+      "required_evidence": "完整上游標誌標線、駕駛可辨識距離及臨時選道或錯道軌跡",
+      "printed_pages": "3-2",
+      "pdf_pages": [
+        88
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C09",
+      "group": "左轉側撞",
+      "subtype": "機車左轉",
+      "candidate_cause": "非正交或主流向左轉路口之兩段左轉設計與實際需求不合",
+      "mechanism": "可能出現機車違規直接左轉，與同向直行車衝突",
+      "required_evidence": "路型、主流向、現行兩段左轉管制、需求量及實際違規左轉衝突影像；不得僅憑路型診斷",
+      "printed_pages": "3-2",
+      "pdf_pages": [
+        88
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C10",
+      "group": "左轉側撞",
+      "subtype": "多叉路口",
+      "candidate_cause": "不同方向車流未適當空間或時相分隔",
+      "mechanism": "多股流向在同時同處交會",
+      "required_evidence": "實際道路分支與行向、車道化設計、號誌時相及衝突軌跡",
+      "printed_pages": "3-2",
+      "pdf_pages": [
+        88
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C11",
+      "group": "左轉側撞",
+      "subtype": "同向多車道左轉",
+      "candidate_cause": "多車道左轉缺乏清楚車道區隔",
+      "mechanism": "併行左轉軌跡偏移、相互侵入",
+      "required_evidence": "左轉車道數、導引標線清晰度、出口承接車道與併行軌跡",
+      "printed_pages": "1-28",
+      "pdf_pages": [
+        48
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C12",
+      "group": "左轉穿越側撞",
+      "subtype": "左轉與對向直行",
+      "candidate_cause": "左轉視距不足",
+      "mechanism": "前方或對向車遮擋來車，左轉車未察覺後續直行車",
+      "required_evidence": "駕駛眼高視線、遮蔽物、等待位置及對向來車時間序列；空拍圖不足以確認動態遮擋",
+      "printed_pages": "4-1～4-2",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C13",
+      "group": "左轉穿越側撞",
+      "subtype": "左轉與對向直行",
+      "candidate_cause": "左轉與衝突車流未適當時相分隔",
+      "mechanism": "同時放行下，左轉需穿越對向車流",
+      "required_evidence": "號誌時相、允許行向、左轉需求及可接受間隙與實際衝突；無專用時相不等於設計必然不當",
+      "printed_pages": "4-1～4-2",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C14",
+      "group": "左轉穿越側撞",
+      "subtype": "時相切換",
+      "candidate_cause": "轉換時相間全紅時間不足",
+      "mechanism": "前一時相直行車未清空，下一時相左轉車已啟動",
+      "required_evidence": "逐秒燈號與進出衝突區時間、實際清道距離和車速；須確認涉事故時相組合",
+      "printed_pages": "4-1～4-2",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C15",
+      "group": "左轉穿越側撞",
+      "subtype": "左轉導引",
+      "candidate_cause": "左彎專用車道、左彎待轉區線或上游漸變設計不周",
+      "mechanism": "等待與選道位置不明或路徑不穩，侵入衝突車流",
+      "required_evidence": "完整左轉車道及漸變測繪、待轉區位置、上游提示、實際排隊及轉彎軌跡",
+      "printed_pages": "4-1～4-2",
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C16",
+      "group": "左轉穿越側撞",
+      "subtype": "寬大或斜交路口",
+      "candidate_cause": "路口行車導引不足或難以理解",
+      "mechanism": "左轉車不易維持路徑或辨識出口方向",
+      "required_evidence": "路口角度與尺度、導引線可讀性、出口承接車道及偏移軌跡",
+      "printed_pages": "1-28；4-2",
+      "pdf_pages": [
+        48,
+        114
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C17",
+      "group": "左轉穿越側撞",
+      "subtype": "T字路口待轉機車",
+      "candidate_cause": "待轉機車與支道左轉車共用綠燈且欠缺適當早開分隔",
+      "mechanism": "待轉區駛入支道的機車與支道左轉駛入幹道車路徑交叉",
+      "required_evidence": "待轉區位置、兩股實際路徑、燈號及放行時間；限定原文所述T字路口動線",
+      "printed_pages": "4-2",
+      "pdf_pages": [
+        114
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C18",
+      "group": "左轉穿越側撞",
+      "subtype": "案例補充",
+      "candidate_cause": "左轉停等空間或左轉可用時間不足",
+      "mechanism": "等待位置受壓縮，或車流尚未完成左轉即遇衝突流",
+      "required_evidence": "等待區尺寸、排隊位置、左轉需求與時相利用及清空時間；可用綠燈不足與全紅不足須分開查證",
+      "printed_pages": "1-28；13-2；13-8",
+      "pdf_pages": [
+        48,
+        244,
+        250
+      ],
+      "source_level": "概述與案例，需重新驗證",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C19",
+      "group": "左轉穿越側撞",
+      "subtype": "概述補充",
+      "candidate_cause": "對向內側直行車速較快且反應不及",
+      "mechanism": "左轉與對向直行相遇時避讓餘裕不足",
+      "required_evidence": "對向來車速度、首次可見時間與反應過程；不可只由撞擊位置推定超速",
+      "printed_pages": "1-28",
+      "pdf_pages": [
+        48
+      ],
+      "source_level": "概述",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C20",
+      "group": "擦撞",
+      "subtype": "同向直行擦撞／近路口換道",
+      "candidate_cause": "換道時機不當、漸變不良或車道預告不足",
+      "mechanism": "駕駛接近路口才強行換入轉向車道，侵入鄰車空間",
+      "required_evidence": "上游完整標誌標線、漸變尺寸、換道位置及相鄰車軌跡",
+      "printed_pages": "1-27；5-1～5-3",
+      "pdf_pages": [
+        47,
+        143,
+        144,
+        145
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C21",
+      "group": "擦撞",
+      "subtype": "同向左轉／直行擦撞",
+      "candidate_cause": "寬大、斜交或多叉路口缺乏清楚導引",
+      "mechanism": "路口內軌跡游移，與同向併行車路徑重疊",
+      "required_evidence": "同一進出口配對、道路軸線、導引線及併行軌跡；不能將不同出口車流混為同向",
+      "printed_pages": "5-1～5-3",
+      "pdf_pages": [
+        143,
+        144,
+        145
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C22",
+      "group": "擦撞",
+      "subtype": "同向右轉擦撞",
+      "candidate_cause": "汽機車分流或右轉靠右條件不當，且未注意右側車輛",
+      "mechanism": "併行右轉時掃掠路徑重疊",
+      "required_evidence": "右轉前後車道、慢車道配置、併行汽機車及右轉掃掠影像",
+      "printed_pages": "1-28；13-8",
+      "pdf_pages": [
+        48,
+        250
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C23",
+      "group": "擦撞",
+      "subtype": "對向擦撞",
+      "candidate_cause": "路邊停車壓縮空間，車輛靠近中央且缺乏有效分隔",
+      "mechanism": "相反方向車輛橫向間距不足",
+      "required_evidence": "停車占用後有效寬度、中央分隔與雙向實際軌跡；須確認兩車確為對向",
+      "printed_pages": "5-2",
+      "pdf_pages": [
+        144
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C24",
+      "group": "擦撞",
+      "subtype": "匯入擦撞／左右轉匯入同一出口",
+      "candidate_cause": "號誌安排或標線不清，且駕駛未注意另一匯入車",
+      "mechanism": "左轉與右轉同時爭用同一出口車道",
+      "required_evidence": "雙方來源道路、出口車道、放行時相與匯入軌跡；不能只憑接觸側面分類",
+      "printed_pages": "1-28；5-1～5-3",
+      "pdf_pages": [
+        48,
+        143,
+        144,
+        145
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C25",
+      "group": "擦撞",
+      "subtype": "案例補充／直行擦撞",
+      "candidate_cause": "近路口停車格或公車停靠區干擾",
+      "mechanism": "通行空間縮減、車輛繞行或換道",
+      "required_evidence": "停車或公車實際占用時序、有效寬度與繞行軌跡；僅看見站牌或停車格不足以成立",
+      "printed_pages": "13-2；13-8",
+      "pdf_pages": [
+        244,
+        250
+      ],
+      "source_level": "案例，需重新驗證",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C26",
+      "group": "追撞",
+      "subtype": "直行追撞",
+      "candidate_cause": "前車接受間距不足而切入",
+      "mechanism": "後車煞車距離或反應時間不足，前後速差增大",
+      "required_evidence": "切入前後間距、速度與煞車時間序列",
+      "printed_pages": "6-1",
+      "pdf_pages": [
+        159
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C27",
+      "group": "追撞",
+      "subtype": "直行追撞",
+      "candidate_cause": "路邊停車壓縮空間使前車減速",
+      "mechanism": "後車未及反應前車減速",
+      "required_evidence": "實際停車占用、前車減速與後車跟隨影像",
+      "printed_pages": "1-27；6-1",
+      "pdf_pages": [
+        47,
+        159
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C28",
+      "group": "追撞",
+      "subtype": "左轉追撞／右轉追撞",
+      "candidate_cause": "轉向車減速或停等，與後方直行車產生速差",
+      "mechanism": "後車未及煞停而撞上轉向車尾",
+      "required_evidence": "前車轉向意圖與減速、車道功能、後車車速及跟車距離",
+      "printed_pages": "6-1",
+      "pdf_pages": [
+        159
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C29",
+      "group": "追撞",
+      "subtype": "倒車撞",
+      "candidate_cause": "倒車者受視線死角或疏忽而未注意後車",
+      "mechanism": "倒車路徑與後方車輛重疊且迴避不及",
+      "required_evidence": "確實倒車的連續影像、後車位置與可視範圍；疏忽需調查資料佐證",
+      "printed_pages": "6-2",
+      "pdf_pages": [
+        160
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C30",
+      "group": "追撞",
+      "subtype": "停等追撞",
+      "candidate_cause": "黃燈猶豫區間內前後車對停或行判斷不同",
+      "mechanism": "前車煞停而後車預期通過",
+      "required_evidence": "逐秒燈號、車速、距停止線位置、煞停時序及黃燈時長",
+      "printed_pages": "1-27；6-2～6-3",
+      "pdf_pages": [
+        47,
+        160,
+        161
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C31",
+      "group": "追撞",
+      "subtype": "停等追撞／號誌辨識",
+      "candidate_cause": "號誌燈面位置不當、數量不足或與停止線配置不一致",
+      "mechanism": "不同位置駕駛的號誌辨識與停止位置判斷不一致",
+      "required_evidence": "各車道駕駛視角的燈面可見性、遮擋、燈面數量及與停止線關係；須連結實際煞停行為",
+      "printed_pages": "6-2～6-3；6-8",
+      "pdf_pages": [
+        160,
+        161,
+        166
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C32",
+      "group": "追撞",
+      "subtype": "停等追撞／黃燈時長",
+      "candidate_cause": "黃燈秒數不足",
+      "mechanism": "駕駛進入路口的停止或通過判斷餘裕不足",
+      "required_evidence": "當時黃燈設定、進口速度、距離及減速條件；黃燈不足須量算，不能由追撞反推",
+      "printed_pages": "6-3",
+      "pdf_pages": [
+        161
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C33",
+      "group": "追撞",
+      "subtype": "停等或直行追撞／路口尺度",
+      "candidate_cause": "停止線離路緣過遠或路口過寬",
+      "mechanism": "增加穿越距離並可能加劇停行判斷與反應差異",
+      "required_evidence": "停止線至路緣與行穿線距離、實際穿越長度、號誌視認及煞停影像",
+      "printed_pages": "6-3；13-15",
+      "pdf_pages": [
+        161,
+        257
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C34",
+      "group": "追撞",
+      "subtype": "臨停追撞",
+      "candidate_cause": "左側車壓縮行駛空間，來車未及停在路邊停車前",
+      "mechanism": "車輛被迫靠外側並撞及停車車尾",
+      "required_evidence": "左側車、來車與停車三者時間序列及橫向可用空間",
+      "printed_pages": "6-3",
+      "pdf_pages": [
+        161
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C35",
+      "group": "追撞",
+      "subtype": "臨停追撞",
+      "candidate_cause": "駕駛精神狀況不佳或未察覺路邊停車",
+      "mechanism": "未對前方靜止車輛及時反應",
+      "required_evidence": "駕駛陳述、調查資料及連續行車影像；不可由空拍、碰撞符號推定疲勞或精神狀態",
+      "printed_pages": "6-3",
+      "pdf_pages": [
+        161
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C36",
+      "group": "追撞",
+      "subtype": "案例補充／直行追撞",
+      "candidate_cause": "車速過快、反應不足與不良車道配置",
+      "mechanism": "較大的速差或較小的反應餘裕增加追撞可能",
+      "required_evidence": "速度與跟車資料、反應時序及具體車道配置問題；不得把反應不足當成未驗證的萬用解釋",
+      "printed_pages": "6-12；13-2；13-8；13-15",
+      "pdf_pages": [
+        170,
+        244,
+        250,
+        257
+      ],
+      "source_level": "案例，需重新驗證",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C37",
+      "group": "交叉撞",
+      "subtype": "左側交叉撞／右側交叉撞",
+      "candidate_cause": "全紅清道不足，並有前時相晚進或後時相早起步",
+      "mechanism": "前一方向車未離開衝突區，交叉方向車已進入",
+      "required_evidence": "燈號同步錄影、兩股流向進出衝突區時間、清道距離與車速；晚進、早起步及時制不足應分別記錄",
+      "printed_pages": "7-1",
+      "pdf_pages": [
+        179
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C38",
+      "group": "交叉撞",
+      "subtype": "視距衝突",
+      "candidate_cause": "轉角截角不足或靜止物遮擋視線",
+      "mechanism": "對臨向來車的可見距離及反應時間縮短",
+      "required_evidence": "駕駛眼高視距、轉角幾何、建物／電桿／招牌／停車／標誌牌遮擋；並核對實際衝突方向",
+      "printed_pages": "7-1",
+      "pdf_pages": [
+        179
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C39",
+      "group": "交叉撞",
+      "subtype": "停等位置衝突",
+      "candidate_cause": "停止線、待轉區或車輛前緣過於靠近交會處",
+      "mechanism": "停等或起步車過早接近側向車流，減少避讓餘裕",
+      "required_evidence": "路緣延伸線、停止線、待轉區與實際車輛前緣位置、衝突掃掠軌跡",
+      "printed_pages": "1-28；7-1",
+      "pdf_pages": [
+        48,
+        179
+      ],
+      "source_level": "通則",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C40",
+      "group": "交叉撞",
+      "subtype": "T字路口待轉",
+      "candidate_cause": "機車待轉區缺乏有效庇護空間",
+      "mechanism": "等待車暴露於衝突車流通行範圍",
+      "required_evidence": "待轉區實測範圍、車隊容量及相鄰車流掃掠；路型或待轉格存在本身不足以診斷",
+      "printed_pages": "3-7",
+      "pdf_pages": [
+        93
+      ],
+      "source_level": "設計條件段補充",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    },
+    {
+      "id": "C41",
+      "group": "交叉撞",
+      "subtype": "行人穿越／概述",
+      "candidate_cause": "行人綠燈過短或搶快穿越",
+      "mechanism": "行人與通過車輛的穿越時序重疊",
+      "required_evidence": "行人燈號、穿越距離與步速、實際入場時間及車輛放行；此為原文用語，後續分類須保留行人身分",
+      "printed_pages": "1-28",
+      "pdf_pages": [
+        48
+      ],
+      "source_level": "概述，非車車交叉撞規則直接套用",
+      "evidence_requirements_origin": "本次依原文機制整理，非手冊逐字規則",
+      "diagnosis_status": "待驗證",
+      "confirmed_cause": null
+    }
+  ],
+  "inference_policy": [
+    "先由事故當事者行向、道路分支、車道與接觸關係判別型態，再建立候選肇因。",
+    "每筆診斷須有同一時期、同一路肢及通行帶的問題證據；照片未畫出、被遮擋或資料未提供均為未知。",
+    "事故型態本身不足以證明設施缺失；施設存在、無專用時相或特定路型也不足以證明設計不當。",
+    "靜態影像可支持幾何和標線現況；速度、號誌時長、起步、換道及心理狀態須用相應動態或調查證據。",
+    "有支持證據者才列入診斷；無問題證據的行向留在證據稽核及GIS，不產生缺失列。",
+    "目前僅完成知識彙整，所有confirmed_cause保留null；不輸出事故責任認定。",
+    "熱區採既有10主類，合併空間相鄰且實際動線與道路層次相容的同類事故；細部接觸、起始車道與符號變體保留子型。",
+    "本手冊型態分類與既有10主類、19標準圖元為不同層次；不憑名稱建立一對一映射。"
+  ],
+  "workspace_main_classes": {
+    "source": "G:\\Collision Diagram GenAI\\Analysis\\7_Crash Scene Diagram\\v2\\inference_rules\\collision_main_classes.json",
+    "groups": [
+      {
+        "MainClassID": "MC01",
+        "MainClass": "直行車輛對向碰撞",
+        "SymbolIDs": [
+          "S01",
+          "S02"
+        ]
+      },
+      {
+        "MainClassID": "MC02",
+        "MainClass": "直行車輛同向碰撞",
+        "SymbolIDs": [
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07"
+        ]
+      },
+      {
+        "MainClassID": "MC03",
+        "MainClass": "左轉車輛對向碰撞",
+        "SymbolIDs": [
+          "S08"
+        ]
+      },
+      {
+        "MainClassID": "MC04",
+        "MainClass": "左轉車輛同向碰撞",
+        "SymbolIDs": [
+          "S09"
+        ]
+      },
+      {
+        "MainClassID": "MC05",
+        "MainClass": "右轉車輛同向碰撞",
+        "SymbolIDs": [
+          "S10"
+        ]
+      },
+      {
+        "MainClassID": "MC06",
+        "MainClass": "左轉與同向直行車碰撞",
+        "SymbolIDs": [
+          "S11",
+          "S12",
+          "S13"
+        ]
+      },
+      {
+        "MainClassID": "MC07",
+        "MainClass": "右轉與同向直行車碰撞",
+        "SymbolIDs": [
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "MainClassID": "MC08",
+        "MainClass": "左轉穿越側撞",
+        "SymbolIDs": [
+          "S16"
+        ]
+      },
+      {
+        "MainClassID": "MC09",
+        "MainClass": "直行車輛交叉碰撞",
+        "SymbolIDs": [
+          "S17",
+          "S18"
+        ]
+      },
+      {
+        "MainClassID": "MC10",
+        "MainClass": "左轉車與右轉車碰撞",
+        "SymbolIDs": [
+          "S19"
+        ]
+      }
+    ],
+    "mapping_status": "僅引用既有分類；未新增自動映射"
+  },
+  "recommended_event_fields": [
+    "event_id",
+    "date",
+    "collision_subtype",
+    "main_class_id",
+    "party_movements",
+    "road_leg_ids",
+    "carriageway_ids",
+    "road_level",
+    "candidate_rule_ids",
+    "observations",
+    "evidence_image_or_video",
+    "evidence_timestamp",
+    "source_pages",
+    "supported_facts",
+    "contradicting_facts",
+    "unknown_facts",
+    "diagnosis_status",
+    "confirmed_cause",
+    "next_evidence"
+  ]
+}

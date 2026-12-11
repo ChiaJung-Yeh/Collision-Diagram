@@ -1,0 +1,90 @@
+{
+  "Version": "2.0",
+  "Use": "只列待驗證候選；本批靜態圖未具備完整必要證據，不作已成立診斷。",
+  "Hypotheses": [
+    {
+      "HypothesisID": "H_signal_transition",
+      "Name": "燈號轉換時的停走判斷差異",
+      "RequiredObservations": [
+        "追撞發生於可辨停止線接近區",
+        "錄影顯示黃燈轉換及前後車不同減速／續行反應",
+        "有車速、距離及事故時黃燈設定"
+      ],
+      "InsufficientEvidence": "僅追撞不能認定黃燈過短。",
+      "Verification": "核對實際轉換、速度與反應，不把停走差異直接當秒數不足。"
+    },
+    {
+      "HypothesisID": "H_clearance",
+      "Name": "交叉方向清空與起步重疊",
+      "RequiredObservations": [
+        "有兩方向逐秒號誌及入區／離區時間",
+        "確認衝突車流在相鄰時相交界而非其他情境"
+      ],
+      "InsufficientEvidence": "交叉撞或路口較大不能單獨證明全紅／清道不足。",
+      "Verification": "核對事故當時時制與實際占用，另查違反號誌或其他行向誤認。"
+    },
+    {
+      "HypothesisID": "H_left_protection",
+      "Name": "左轉與對向直行的時間分隔",
+      "RequiredObservations": [
+        "事故時左轉與對向直行時相已查明",
+        "確認當下為容許左轉或有保護時相衝突",
+        "有可辨等待位置及穿越軌跡"
+      ],
+      "InsufficientEvidence": "一盞圓燈、無畫箭頭或左轉穿越撞都不足證明沒有保護時相。",
+      "Verification": "取得整週期時制與車種、時段適用，核對實際左轉啟動時間。"
+    },
+    {
+      "HypothesisID": "H_visibility",
+      "Name": "等待車或設施造成視線遮蔽",
+      "RequiredObservations": [
+        "障礙物、駕駛眼點、被遮方向可定位",
+        "錄影或視距量測顯示遮擋時序與衝突相符"
+      ],
+      "InsufficientEvidence": "有分隔島、植栽、天橋或車輛不等於已遮住關鍵視線。",
+      "Verification": "測繪眼高、障礙高度、可見距離及來車位置。"
+    },
+    {
+      "HypothesisID": "H_signal_visibility",
+      "Name": "號誌燈面辨識或遮擋",
+      "RequiredObservations": [
+        "燈面位置及駕駛車道眼點可核對",
+        "前車／構造物遮擋或鄰路口燈面混淆有直接證據"
+      ],
+      "InsufficientEvidence": "多車道與追撞不能直接診斷燈面設計不當。",
+      "Verification": "從各通行帶觀察燈面，核對事故時大車及相鄰燈面。"
+    },
+    {
+      "HypothesisID": "H_ped_yield_queue",
+      "Name": "轉向停讓與後方繞行／追撞",
+      "RequiredObservations": [
+        "確認前車停讓行人而非其他原因",
+        "後車繞行或前後接觸時序可辨",
+        "有排隊與轉向儲車空間資料"
+      ],
+      "InsufficientEvidence": "行穿線附近轉向事故不能直接證明行人時相或儲車長度不足。",
+      "Verification": "錄影停讓、後車換道點及佇列，對照轉向／行人時制。"
+    },
+    {
+      "HypothesisID": "H_construction",
+      "Name": "施工期間動線轉換",
+      "RequiredObservations": [
+        "事故當時工區範圍、臨時標線與照明可核對",
+        "衝突軌跡確實經過變更區",
+        "有施工前後差異資料"
+      ],
+      "InsufficientEvidence": "工區存在或航照不同期不能證明施工造成事故。",
+      "Verification": "蒐集事故時施工交維配置及夜間可見性，核對各期軌跡。"
+    },
+    {
+      "HypothesisID": "H_parking_bus",
+      "Name": "路邊停靠與公車離站干擾",
+      "RequiredObservations": [
+        "停車／站位及進出位置明確",
+        "有停靠造成壓縮、減速或跨道的時序證據"
+      ],
+      "InsufficientEvidence": "圖上畫站牌或停車格不能直接推定其造成追撞。",
+      "Verification": "調查停靠活動、車隊速度與實際讓車／換道過程。"
+    }
+  ]
+}

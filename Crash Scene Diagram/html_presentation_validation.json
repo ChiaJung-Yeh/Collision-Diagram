@@ -1,0 +1,3526 @@
+{
+  "Pass": true,
+  "Presentation": "PublicReport_1.2",
+  "Cases": 48,
+  "Hotspots": 97,
+  "PossibleProblemItems": 48,
+  "UnverifiedSourceRecords": 55,
+  "SourceCoverage": {
+    "ImageGroundedDiagnosis": 55
+  },
+  "AllImageGrounded": true,
+  "ReferenceOnlyCandidatesExcluded": true,
+  "NoGenericCollisionOnlyItems": true,
+  "UnchangedAnalysisAndGISFiles": 772,
+  "AnalysisUnchanged": true,
+  "AllCasesFilteredAgainstImageClues": true,
+  "DeveloperNotesRemoved": true,
+  "NamedIntersectionTitles": true,
+  "CaseCodeRetainedAsSmallText": true,
+  "Files": [
+    {
+      "CaseID": "case002",
+      "IntersectionName": "士商路・承德路五段・通河東街二段",
+      "HTMLSHA256": "3a91650598ae64926bb7aa6687da60abe70044c63c8a44bc74085e0836c2f449",
+      "HotspotCount": 3,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case002_cause_assessment.json",
+          "SHA256": "6a941d1422a5915a33767c924f9b78ef0170bf4ede97e85943ffdaf24c1cb6ea"
+        },
+        {
+          "File": "case002_design_review.json",
+          "SHA256": "e5e655fbe55457d2142eb053cba0fb686f9ce9975f65d509a548650ed5a2851b"
+        },
+        {
+          "File": "case002_diagnosis.json",
+          "SHA256": "9c49470acbdac4d9dc6a2b4aa3be338069648fe4e005ad34ec5ed4e89908033c"
+        },
+        {
+          "File": "case002_evidence_audit.json",
+          "SHA256": "610c88e9dc90bcb76a9632b8dae44956848ca64e565c75c1685cdbad44caad32"
+        },
+        {
+          "File": "case002_facts.json",
+          "SHA256": "d5d45df22ebddd3a8ba04cfbacf5263422f25883b815d67a890d8aba411d7bed"
+        },
+        {
+          "File": "case002_grouping_audit.json",
+          "SHA256": "12694d21bba85d507e465a71b1d3c01b4e522334ba2efd3166fd96d2231f076d"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "d5b4b44b135d30276007bc22bb15015f4b1cb3189270935f6250697ba1c9b9cc"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "28412e915d28dec02bb047f4b14c4eaac38488bb29a9cff3c3662ad190e8d45d"
+        },
+        {
+          "File": "case002_all_contact_events.geojson",
+          "SHA256": "9f6a0e1db2b39ed29e362a0eac8d80eb268145329f38b40ce6bc9ff893447bb8"
+        },
+        {
+          "File": "case002_crash_symbols.geojson",
+          "SHA256": "01d27aa6d8f91d09686b761d9d2a428403604024f31713d54bfeb919de4b4e1c"
+        },
+        {
+          "File": "case002_design_checks.geojson",
+          "SHA256": "88d9c3a6358ceacd6bd36cca97046f844d844bde119fc985cd5f34798f313f49"
+        },
+        {
+          "File": "case002_directional_carriageways.geojson",
+          "SHA256": "a1d3216db866a46a875862214d2447fb58a7efa75330b0a52655e918260e679b"
+        },
+        {
+          "File": "case002_hotspots.geojson",
+          "SHA256": "70f6d1188bae952f898f6ad6f28b164a1e878c8de301ce260278224edf878419"
+        },
+        {
+          "File": "case002_road_legs.geojson",
+          "SHA256": "30e6bdbd3f872f306a9aaad84110b79f5216c57db3d169e62a3eb34c084e280d"
+        },
+        {
+          "File": "case002_secondary_contacts.geojson",
+          "SHA256": "a117c3fb830e7b8830520cca02ffea2bca3e9f453af7dd8ab1bb8e75cc152b7f"
+        },
+        {
+          "File": "case002_symbol_geometries.geojson",
+          "SHA256": "c3f52a36dcfc2f4944ddfc2a7be9dc2998b2f5383fe01c5dac89609d4de2d1ab"
+        }
+      ]
+    },
+    {
+      "CaseID": "case003",
+      "IntersectionName": "大直街・北安路・北安路458巷41弄",
+      "HTMLSHA256": "2c52163a5a8b11890ef092f5e3a0961eb671a0f3edabd3fd94b32abcb573f5c7",
+      "HotspotCount": 3,
+      "PendingCount": 2,
+      "AnalysisFiles": [
+        {
+          "File": "case003_cause_assessment.json",
+          "SHA256": "7e76e0539fbcba996d1d810d0dae90ccde31ae8c464a63722009352480dd00cd"
+        },
+        {
+          "File": "case003_design_review.json",
+          "SHA256": "1547511f18a42e7c367c3015bf4918b0c047ec70598e62bb4903fcdef0a1120d"
+        },
+        {
+          "File": "case003_diagnosis.json",
+          "SHA256": "5595d10ec61250bdc5c19bfed27683dea37b94dd058c36e9c39f2f03d6c77610"
+        },
+        {
+          "File": "case003_evidence_audit.json",
+          "SHA256": "d759e11bc0cb9c0eb4d38e9925066e3e670cfaf03fb56352497fbe33c476ddff"
+        },
+        {
+          "File": "case003_facts.json",
+          "SHA256": "d024a5a56761a430185eadc5257afe9684e8791091357a3ef596c83d5854b747"
+        },
+        {
+          "File": "case003_grouping_audit.json",
+          "SHA256": "a345c130032bf035c7f17746e7553b91d7066d506a5fdc24f0fee0966ed8ca29"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "08f388e5a20822f5e9e5ed4767be94298771277d9097a70e1aa02db311c06dcc"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "245604f3234b92e77b8a176580f198a30dad6135040f5e86d751535936c67670"
+        },
+        {
+          "File": "case003_all_contact_events.geojson",
+          "SHA256": "2bb5fadb7bd37f179af6b402d7026f40e6893f4fbc14d9445aa8f7d3d4f09b15"
+        },
+        {
+          "File": "case003_crash_symbols.geojson",
+          "SHA256": "959951171c2a1862e89b93dba769b21851eba7d5f7ab613fcad26c123ccf6e08"
+        },
+        {
+          "File": "case003_design_checks.geojson",
+          "SHA256": "4bc7de2f9efd8c29c86ed760f38e1a16bc9f5209b0193a67524c47bc0093160d"
+        },
+        {
+          "File": "case003_directional_carriageways.geojson",
+          "SHA256": "05925b0d3e12d6556a39f45e90cee2e0a6949f1f2a63ce5429760ae471a5c1be"
+        },
+        {
+          "File": "case003_hotspots.geojson",
+          "SHA256": "af5065d64542caed67d0e02840cf34853f626a3d5a16ac5d004479667cd88916"
+        },
+        {
+          "File": "case003_road_legs.geojson",
+          "SHA256": "345b54db0e0c73879ece279b1193028ae30135f24ecd3eae1c647e95f88e0bc0"
+        },
+        {
+          "File": "case003_secondary_contacts.geojson",
+          "SHA256": "89ab0eb2a531079cdd51dc8d3cb69baa39372a18cfb9eb067157c0b19c61cdbf"
+        },
+        {
+          "File": "case003_symbol_geometries.geojson",
+          "SHA256": "6ecb33ba66f763fe50c850434f95d7cefafc1e77bf7d825869575ca296b6388a"
+        }
+      ]
+    },
+    {
+      "CaseID": "case004",
+      "IntersectionName": "大龍街・民權西路・民權西路144巷・民權西路160巷・民權西路185巷",
+      "HTMLSHA256": "58a20d3446c2742def4309d3358327720296dcd265497bde04d94e8c03a637cb",
+      "HotspotCount": 2,
+      "PendingCount": 2,
+      "AnalysisFiles": [
+        {
+          "File": "case004_cause_assessment.json",
+          "SHA256": "efd01b26f04aaca286bbc8ea767d4be0c9cd4aac01200633805181a6fabfb939"
+        },
+        {
+          "File": "case004_design_review.json",
+          "SHA256": "660d4312a81439b624dccbd3cde6b90fd929ed2282171c25b14253d0f7ac0857"
+        },
+        {
+          "File": "case004_diagnosis.json",
+          "SHA256": "3fc20c4515617d63617401fa3d9c23f270a161428a2c6fe90e06aa1d46e8ef29"
+        },
+        {
+          "File": "case004_evidence_audit.json",
+          "SHA256": "e320186280f12ad868501a42d99b50c2e0c8a13c7a220470bfd61829c2496f8b"
+        },
+        {
+          "File": "case004_facts.json",
+          "SHA256": "8858a5509f29a6af7ac84a6196c5dd9f47c5f2017e10613a9348b62e9576a7df"
+        },
+        {
+          "File": "case004_grouping_audit.json",
+          "SHA256": "e62d0056236a77e0b57c937aae4f75b822aaca050af39aaa8bf3a83117e720c7"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "707f1d6c03d10a5d79fa3d4ed875fa062f06614f30f2f75d37f7301662ab3f67"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "ee04764d1d058b6477b38dd216cf2e1b00fb47a78aa8c62912e3c7bb0416bb4b"
+        },
+        {
+          "File": "case004_all_contact_events.geojson",
+          "SHA256": "936db6f2be6ca21893848cb60ecf63f06a81d53072f76bf73b353989c70c2406"
+        },
+        {
+          "File": "case004_crash_symbols.geojson",
+          "SHA256": "8d3eca869aac47355d71528a2ebd0912147814702eb0c3bc950320aa9d2bb088"
+        },
+        {
+          "File": "case004_design_checks.geojson",
+          "SHA256": "de69c4e1ef82c9ba10f292c0030b9e9b3f1d0897d9b9c62cf1e2c049cd9ddf8d"
+        },
+        {
+          "File": "case004_directional_carriageways.geojson",
+          "SHA256": "535c92ce2bd8cb1cceedb536164a539c4c649f2f5418713493ca73bbead9678f"
+        },
+        {
+          "File": "case004_hotspots.geojson",
+          "SHA256": "ac1df85591e17c203e8acd3b4f7a95f53ef2c6c142d52d4fc25ae03de4c5f8b0"
+        },
+        {
+          "File": "case004_road_legs.geojson",
+          "SHA256": "abb6c9f16b0024c0c750a36b81b34654347e0644569de3737e4a1af903e3ed12"
+        },
+        {
+          "File": "case004_secondary_contacts.geojson",
+          "SHA256": "14f941156c37814730396817db71bbc5a89db39860fffc2f88234897446b57d4"
+        },
+        {
+          "File": "case004_symbol_geometries.geojson",
+          "SHA256": "6a240d2d626d2a5b404e656a03ab221f2193e9915c37e2c5936ef7426f48f26c"
+        }
+      ]
+    },
+    {
+      "CaseID": "case006",
+      "IntersectionName": "中山北路一段・中山北路二段・南京西路・南京東路一段",
+      "HTMLSHA256": "40cb9b26d3faea740ccb3fe48e14f8f72db124684cc1bbf9ca180a69b569695e",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case006_cause_assessment.json",
+          "SHA256": "97c54741149213ff70734549b2bd3db98d602f256e410c2c31de7a90adc16a61"
+        },
+        {
+          "File": "case006_design_review.json",
+          "SHA256": "4f7ef5657637eecff89e71c2ee9d1ec0cab3f30fa1e0369bc985db960d393e66"
+        },
+        {
+          "File": "case006_diagnosis.json",
+          "SHA256": "c80bf24086f4b4d5f02008b5e96bca323dac03fbc2e8579a786aae03ff9b2e88"
+        },
+        {
+          "File": "case006_evidence_audit.json",
+          "SHA256": "f2dab524ccd3293a64e3294b6a01a7a408e5f0c4da613761c26146282bf7d4d3"
+        },
+        {
+          "File": "case006_facts.json",
+          "SHA256": "0459f785f81b295db415f12cfbdebe0b282aceca789e5388907e33ce2902cd92"
+        },
+        {
+          "File": "case006_grouping_audit.json",
+          "SHA256": "603c5385c27f015cb9377ca7dbe6025aed8099660985daca93b8b823fc1d857c"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "2acdef2049a1adf53ad753287b6185dc4d3bfe9f6bad75696f0db0eeaf91bb77"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "85447939f01b31df04e2380e429a1e546cd6f6856ab33727bc5ee38b2226d2ac"
+        },
+        {
+          "File": "case006_all_contact_events.geojson",
+          "SHA256": "3298596985b422b6f734e3605d85514a4dd54e87f052ea9eaeeacbcbd52dcddd"
+        },
+        {
+          "File": "case006_crash_symbols.geojson",
+          "SHA256": "efeb07c46f8b1df221e09b61713f21291893e1b921fc0ae365ba5e7e01840597"
+        },
+        {
+          "File": "case006_design_checks.geojson",
+          "SHA256": "50f72f70d7cb424044911d38eff9867e2d2bdcad78d1580116b3dcc7c2131c31"
+        },
+        {
+          "File": "case006_directional_carriageways.geojson",
+          "SHA256": "cf2f254ece7e4aefdf0214ed0fa028eead81ec9a0a75331aa847548079f6c485"
+        },
+        {
+          "File": "case006_hotspots.geojson",
+          "SHA256": "7fd41a86329f24ccfa862f9e65230be9ba6f011a751f40321e85f79f999ee107"
+        },
+        {
+          "File": "case006_road_legs.geojson",
+          "SHA256": "0a0d57ddc1e8566445eefdf62e6a3bde95672a647b18503a724f51412e49f328"
+        },
+        {
+          "File": "case006_secondary_contacts.geojson",
+          "SHA256": "43662ccc3b20110a41233f9344658ec4b4bf8b436ef9678cddc753255d0fa393"
+        },
+        {
+          "File": "case006_symbol_geometries.geojson",
+          "SHA256": "78f74ea5a28478bb9492a336814e6f1e9be7cd633c8dab939e9f67e7ac4f3266"
+        }
+      ]
+    },
+    {
+      "CaseID": "case007",
+      "IntersectionName": "中山北路一段・長安西路・長安東路一段",
+      "HTMLSHA256": "f7c156722868299a1200474d108f7b45c2958536b2bd5cc28f5fb1821867ebeb",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case007_cause_assessment.json",
+          "SHA256": "a982855ec8fbb8a6681e4da2a776852c987bef38061fb8e67f00c03d19685c19"
+        },
+        {
+          "File": "case007_design_review.json",
+          "SHA256": "c29292178edfb9c280bc4379d520d791d04455d7946cfd5ee1371d8749c7dd01"
+        },
+        {
+          "File": "case007_diagnosis.json",
+          "SHA256": "6ba88bf7c77ef835ab4334c710925d8325fe88856caf791fadfa525cb63a3e61"
+        },
+        {
+          "File": "case007_evidence_audit.json",
+          "SHA256": "3cab01c6d1ffffff9302e75f6f3531bbf5f0938385f3fd975ad89aaae39043cc"
+        },
+        {
+          "File": "case007_facts.json",
+          "SHA256": "7cfbf42eb30cc1cabb2fcf6a5ee9ce312f86e71d853e0c0fb4887f69c5d4a54f"
+        },
+        {
+          "File": "case007_grouping_audit.json",
+          "SHA256": "fbf6c8565635b1d467cc96113e5b7132cc9e5d88062c911e196e81398f9ab6f6"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "0b9cb0848bf1da50bb66353d672e1d8be89b39f5ca1f515a8df3ab74e34d4111"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "13107cdd24ce1d984754a462bd2f78e4ae24077e874218fff1e9ccc737fe1a4c"
+        },
+        {
+          "File": "case007_all_contact_events.geojson",
+          "SHA256": "63890e2d46ea658ba37852e4ca6aff5214daac8bec1686b2b2eeed369bbc2326"
+        },
+        {
+          "File": "case007_crash_symbols.geojson",
+          "SHA256": "81f50d3346a9f64fd1ed2761cc3971da44998b46009c01a3a591874d47644170"
+        },
+        {
+          "File": "case007_design_checks.geojson",
+          "SHA256": "91af79c6aa6b76d1754c4e667a09b6a0e5292c9e7d076e5009bf7a55142d7b97"
+        },
+        {
+          "File": "case007_directional_carriageways.geojson",
+          "SHA256": "7f58c06b16965c294d82c8af76db8480f328cd221771f359607ad64f0868b7b0"
+        },
+        {
+          "File": "case007_hotspots.geojson",
+          "SHA256": "4a8753197ce129356fa17c3c655ee59d1451cebdbf8ac5e80af877f838061826"
+        },
+        {
+          "File": "case007_road_legs.geojson",
+          "SHA256": "eb75ac122af95e4ff79b3dbf4904eabce82b33aca5aedb4de01abc6addfe5e4e"
+        },
+        {
+          "File": "case007_secondary_contacts.geojson",
+          "SHA256": "a1c772cce8e7994f45c22b61081c94aa4d80db1eb85fd701ba9918eae23a1c4f"
+        },
+        {
+          "File": "case007_symbol_geometries.geojson",
+          "SHA256": "b98788cb7c68515bae50471e08a6d26a12229fdd58d3ac606c2c6863aba96e5c"
+        }
+      ]
+    },
+    {
+      "CaseID": "case009",
+      "IntersectionName": "中山北路二段・民權西路・民權東路一段",
+      "HTMLSHA256": "7ea7da4d97ffc7b5cfe7e1e7f7dcaaf727f3b9bada60f0d7bb8fdb6df5db5f56",
+      "HotspotCount": 5,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case009_cause_assessment.json",
+          "SHA256": "b90e38425f1b06450de316803dab8f01148b06c3667739c31a6a396baef0de8f"
+        },
+        {
+          "File": "case009_design_review.json",
+          "SHA256": "8d6fabbc0d4e579b2f12d8603bb40e3939af674b31c7c9a0efb41876799d0f29"
+        },
+        {
+          "File": "case009_diagnosis.json",
+          "SHA256": "ba42a46a1d4b1be392f0b50035da322bebca29334926a42cfdd6120e06609820"
+        },
+        {
+          "File": "case009_evidence_audit.json",
+          "SHA256": "0559b2c4bc068d6f43c6a79f70b6eaa1da499717ed60254cbf0ac08368a8d672"
+        },
+        {
+          "File": "case009_facts.json",
+          "SHA256": "c3b690708a788019b64b18a0447d0c57516123e2dc4a8c3009f65a3c0c1511c2"
+        },
+        {
+          "File": "case009_grouping_audit.json",
+          "SHA256": "d0417c842f88300dd7574745c612f8f1ed7570c40977e587000042156aee7adf"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "9dac6c9a4b3cdb0d06ffc450dfc4bd97e0ed53b466a1bdf0d310a9bb96999634"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "cb82751a4083fd34ab54151d0fe2e2cbe6a6b82089def357fc85120ad69a6b2a"
+        },
+        {
+          "File": "case009_all_contact_events.geojson",
+          "SHA256": "12d7851c63055363ca548b9c2d51d8cbf2d843d59c252f5ad7af733ee4a74746"
+        },
+        {
+          "File": "case009_crash_symbols.geojson",
+          "SHA256": "12d7851c63055363ca548b9c2d51d8cbf2d843d59c252f5ad7af733ee4a74746"
+        },
+        {
+          "File": "case009_design_checks.geojson",
+          "SHA256": "5a118d4a3696cce6a3bb0b315d2756230e96a121090ece3df7dd2ae821d1491d"
+        },
+        {
+          "File": "case009_directional_carriageways.geojson",
+          "SHA256": "c17598726da5700ad806180e926b1f8a33e4d9071adf5a2641e547d4ab9bcfd2"
+        },
+        {
+          "File": "case009_hotspots.geojson",
+          "SHA256": "53e4017b1d33e088804d9b669eca2e40be92c8b9c1e3eef238a43fc94a9b40c5"
+        },
+        {
+          "File": "case009_road_legs.geojson",
+          "SHA256": "fa959fc509b8b9a8e4caf3faf5d1762d5124766f2a3eaa89f28c25e70a74d020"
+        },
+        {
+          "File": "case009_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case009_symbol_geometries.geojson",
+          "SHA256": "f10ff4534dc7c34f2cf2708504770f81acaec93536620dee046b13d9a55264b9"
+        }
+      ]
+    },
+    {
+      "CaseID": "case010",
+      "IntersectionName": "中山北路三段・民族西路・民族東路",
+      "HTMLSHA256": "9e7e75af1f433c5635ff1abb57ec33f876b3498c92614b391bb20812431a41e5",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case010_cause_assessment.json",
+          "SHA256": "e0aba2e5e492edebf65865bbe5b29b8357aaf81659dedde5d93d7a1bcab4f3d0"
+        },
+        {
+          "File": "case010_design_review.json",
+          "SHA256": "8cc6bbeb7d1224fb2392a720246e7776eed9045b209c2b55438306a1d6c18c49"
+        },
+        {
+          "File": "case010_diagnosis.json",
+          "SHA256": "423dae69c0c499dce9b288201558c9939dd1a994a2801f7f6b7a02cd88eb1803"
+        },
+        {
+          "File": "case010_evidence_audit.json",
+          "SHA256": "fd1f5c5f35553ef597e8a152f188c80e91cbdadf6b2e2278cf28a13717152def"
+        },
+        {
+          "File": "case010_facts.json",
+          "SHA256": "059873d64a84a57f09575f4755f574911a0ade77b6d0bf35b43237887bfd2fa7"
+        },
+        {
+          "File": "case010_grouping_audit.json",
+          "SHA256": "b5327ffd12bbaf2fd19f9ce85897b94d9dcbef4a375f5444cf6467ea6d3f04ca"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "7150ec9da38ae9f98d8c87ca83246cfc29b94da3bfb96732636a97fe9453473a"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "3d48ab775192fdcfe3584fd42cb3ed042feba7c70d384b914f2a50c7faac15a0"
+        },
+        {
+          "File": "case010_all_contact_events.geojson",
+          "SHA256": "52c308df41cbc4260873bcade0b348b1f909bd273137d4dfa970d19f18785843"
+        },
+        {
+          "File": "case010_crash_symbols.geojson",
+          "SHA256": "72ca46b97593a7ab57ffd53c06c3ee8e0a2d3bfa70e0135c91b5705a996090dc"
+        },
+        {
+          "File": "case010_design_checks.geojson",
+          "SHA256": "41a3a03513d37adb696bdd961cdd11f49e77d81409daf87cbce0157ddf8381ba"
+        },
+        {
+          "File": "case010_directional_carriageways.geojson",
+          "SHA256": "956f3cbc40f654ed4d299735b1c1b2fa7a95f41bec381fd745384e0a3544b7cb"
+        },
+        {
+          "File": "case010_hotspots.geojson",
+          "SHA256": "96cfe0d66d792d4379a654247b491d47f96708a2582053a2295cc8ddf26248f3"
+        },
+        {
+          "File": "case010_road_legs.geojson",
+          "SHA256": "15c5f6a6ae1c46b4cd840f65109b61b54f2b7eb29d5af866e14a879f151259f6"
+        },
+        {
+          "File": "case010_secondary_contacts.geojson",
+          "SHA256": "e7b7941c8666d188fa257ab2019492a02b1f093810c8d3f037a722e924503112"
+        },
+        {
+          "File": "case010_symbol_geometries.geojson",
+          "SHA256": "65efd8b05d69af616c4a1064f34d38aea6235bb4b45e4b6c4ce96f914b42b4bb"
+        }
+      ]
+    },
+    {
+      "CaseID": "case011",
+      "IntersectionName": "中山北路四段・通河街",
+      "HTMLSHA256": "979e8b313a4d6f30e687ba39346b3a4c5bc92ce99a7951de6d397b441a3914a8",
+      "HotspotCount": 2,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case011_cause_assessment.json",
+          "SHA256": "d091001dccfabf1a976a7b8418a4807707c2e17830927ddde90576205289e46c"
+        },
+        {
+          "File": "case011_design_review.json",
+          "SHA256": "de58863020ab7eda9c7083bfc90b2ccb7378eb20eed80ec29d7f21a11d9c2df1"
+        },
+        {
+          "File": "case011_diagnosis.json",
+          "SHA256": "301f9ebe2bb8264943befd91863c72fc5f79fcd91350b25d192085305398ebb6"
+        },
+        {
+          "File": "case011_evidence_audit.json",
+          "SHA256": "116a3dfd06fa1e09fc13800bc41940fbd8ac8c541365acbb8a29d299d1c23e73"
+        },
+        {
+          "File": "case011_facts.json",
+          "SHA256": "7efbf97ff9bc7d48ba8d59b41c5a14c6b95aeba3a88b9a56e8d350e58ea524ed"
+        },
+        {
+          "File": "case011_grouping_audit.json",
+          "SHA256": "6b74fd89259220473cc601794aa7167ec7934a5839f64803c01e9b5b661929f6"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "7e95204ce2ab5856980864f80320644a8588ee61d71faebcfcb1d31cbaefcea3"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "464f95ae4b579fc09bbd6360184f25492ab3ff7fdcaa6a3a53b77e96301663e8"
+        },
+        {
+          "File": "case011_all_contact_events.geojson",
+          "SHA256": "b01a57dd7da9282bf3a28d0672f96b4ba1848be32249f381eba82b5b450d08b8"
+        },
+        {
+          "File": "case011_crash_symbols.geojson",
+          "SHA256": "be11c6a1185c5ec6734eb385f3d800b4057355b7853b95b978f250ec61cd38b6"
+        },
+        {
+          "File": "case011_design_checks.geojson",
+          "SHA256": "d69d9feb6622de1134f283e627eb3a77c240a4972696c1ba9bd31ea6f3696837"
+        },
+        {
+          "File": "case011_directional_carriageways.geojson",
+          "SHA256": "0b312dca3e083d94ae6530343d4f03c991373f561b0235b8b908f2d1ccc35f75"
+        },
+        {
+          "File": "case011_hotspots.geojson",
+          "SHA256": "74a6badbb51d98cc539b1ac823d4e7c69993d301d004033fb8cf308cc55e5747"
+        },
+        {
+          "File": "case011_road_legs.geojson",
+          "SHA256": "e0a124304b0553ac7855738645f24c8c6a2034c08d7575f4ed4b694a9d841548"
+        },
+        {
+          "File": "case011_secondary_contacts.geojson",
+          "SHA256": "f2a988703565fad1861f966563738d5a3d5db4ced63eac820b6045f5a526a391"
+        },
+        {
+          "File": "case011_symbol_geometries.geojson",
+          "SHA256": "b83fe3f29cb3ed4d99f9383c28ccd7c62d1e24a189893556a13fe0e58b04a9c5"
+        }
+      ]
+    },
+    {
+      "CaseID": "case012",
+      "IntersectionName": "中正路・承德路五段・承德路四段",
+      "HTMLSHA256": "6c6ff83ffe101b2fcf56a9cb8e62c503bbe0a8f8edaf00805103ba0b310a285a",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case012_cause_assessment.json",
+          "SHA256": "669d80d98d0ff2373975a4252f8756c8a586cb8621da940688a859e333921e9c"
+        },
+        {
+          "File": "case012_design_review.json",
+          "SHA256": "44ddfb18e90aa307d1f2bfff757ec5da0fb7dd11518714b7ce706fb1d548a3a3"
+        },
+        {
+          "File": "case012_diagnosis.json",
+          "SHA256": "60f02d41f603e710d4431b384914c3aa5771ad9d39edb63fb814bdd85dcb9f89"
+        },
+        {
+          "File": "case012_evidence_audit.json",
+          "SHA256": "b063756b3a457aa650cd23cfe3e42299e5d68b012cb70aa63b154ff0a99c09ff"
+        },
+        {
+          "File": "case012_facts.json",
+          "SHA256": "dd193b8050e521b9b2cfab38127d3c2a592446fcbde76758c607c48abb8b8321"
+        },
+        {
+          "File": "case012_grouping_audit.json",
+          "SHA256": "1ec60673b5a1f3b6521522cec1b0132e7f8eec375a97b5773fb58dda86e8506f"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "0976c785d863da6126fc9b0d9a34e2448b8479cb8ab99d96621334b873e0fef3"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "eaeaab563347b1392d291045169b439952df646dd5d28c82c8d1ef8f1f9675b1"
+        },
+        {
+          "File": "case012_all_contact_events.geojson",
+          "SHA256": "f2d0d3d605abc3130eab575238d94dbc21b32400837142e905a0203a5e4e4300"
+        },
+        {
+          "File": "case012_crash_symbols.geojson",
+          "SHA256": "eafcb4dacdfbfe72a38f07bfd9082e9c4e94d7190270e08b2a7053f6d33d2a91"
+        },
+        {
+          "File": "case012_design_checks.geojson",
+          "SHA256": "3db1df091ce18e8dbd68aa3505590b18c3a70de64b104f4472b246d0f22667ae"
+        },
+        {
+          "File": "case012_directional_carriageways.geojson",
+          "SHA256": "976b154149ed94d2c2ba4caed2ae9f1b1b6404a029ab680f79aa92331309e51f"
+        },
+        {
+          "File": "case012_hotspots.geojson",
+          "SHA256": "c6e78864da2d5ae49a13df197233f51b7211ac67869d5ea1d94d06a1ed3955c2"
+        },
+        {
+          "File": "case012_road_legs.geojson",
+          "SHA256": "53153d40340656fb2dc8de40c4d726f2b19c8bf6d77c8cad150a6bfc214a0850"
+        },
+        {
+          "File": "case012_secondary_contacts.geojson",
+          "SHA256": "8862cb4ce0197e6714b851d33526a2c0d92465e28e69e7e7622d7784bd09d327"
+        },
+        {
+          "File": "case012_symbol_geometries.geojson",
+          "SHA256": "186c3a65ebce5421131113b4ce6fe9d31219d3f2c75337a8da4a00f9539e5029"
+        }
+      ]
+    },
+    {
+      "CaseID": "case013",
+      "IntersectionName": "中正路・福港街",
+      "HTMLSHA256": "b9228526cd81f0e44e15013b4230705340b9fc47bca575294066f2a4018bd9ba",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case013_cause_assessment.json",
+          "SHA256": "1c4e108ab47510a2851f884658c7664352e28338616d0f54476af3675a45c8f8"
+        },
+        {
+          "File": "case013_design_review.json",
+          "SHA256": "060e4735053ba1c396d19de2f78cebd18d2c534414daa5ab1d1cc9f366ce5be0"
+        },
+        {
+          "File": "case013_diagnosis.json",
+          "SHA256": "52361af200d2c50ef6118749838c430c5dfe2fbdded2d4120a259b5ac4534b91"
+        },
+        {
+          "File": "case013_evidence_audit.json",
+          "SHA256": "aaed45f35ad596e563cf0c42097acc2e92f2a4926e21b6ce4c06c3332f2cbd66"
+        },
+        {
+          "File": "case013_facts.json",
+          "SHA256": "3526f414ffd151c9d61058f0078d564e8d767abf1b7f4ea736f5343dcdfba4bb"
+        },
+        {
+          "File": "case013_grouping_audit.json",
+          "SHA256": "894d1a9405e88a8cc1062a412cf35541582d7ec7255e1cf9f0f95bd7cb55f1dd"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "9b8854a0cebbadbe408aabf916ab33e4b0efa2b4d7e810be07f00ec966f3563a"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "8984f9e9d4b25e5a512a159f72a08b0953142795c9a83cb365a0bea7411250e6"
+        },
+        {
+          "File": "case013_all_contact_events.geojson",
+          "SHA256": "88618b96ae947e0c42e6fa53b8d598ff7e1ae82dca7806ed51963f7d97511e51"
+        },
+        {
+          "File": "case013_crash_symbols.geojson",
+          "SHA256": "d571f5581951c466605df408efa9d0fbeca0b7c09dcdcce2717c1c3ad7742ebd"
+        },
+        {
+          "File": "case013_design_checks.geojson",
+          "SHA256": "f07ca54b2b88d66225eae9be4935a7e81ade9d37af265a5e29c5457da898d0ba"
+        },
+        {
+          "File": "case013_directional_carriageways.geojson",
+          "SHA256": "fe47d1a74d82c3dbaad989059b995563ac5e33321bc06eb540b855a1d555be26"
+        },
+        {
+          "File": "case013_hotspots.geojson",
+          "SHA256": "61fbc03ee797450cd85269ea0c0488d3d38eb13fdd660c21e24f32767cec0572"
+        },
+        {
+          "File": "case013_road_legs.geojson",
+          "SHA256": "b431a77326e4a1304bfc71aeba06d5a23cb8222fa91e54cfaf16fb6e84975ae8"
+        },
+        {
+          "File": "case013_secondary_contacts.geojson",
+          "SHA256": "6e5d8acecd46ab582a81651091dd2ced6e31b87ce20027d0eaf7ccc15afa1346"
+        },
+        {
+          "File": "case013_symbol_geometries.geojson",
+          "SHA256": "4d733cca436410804e0a819c0b5ba3f19d2fb6dbdcd5586d72c1eb8d80626093"
+        }
+      ]
+    },
+    {
+      "CaseID": "case015",
+      "IntersectionName": "中華路一段・中華路二段・南寧路・桂林路・愛國西路",
+      "HTMLSHA256": "452642c9d0c43f8f1ef35915d4aaae72d75f357bdd65ad1ea64f6eb17e7511cd",
+      "HotspotCount": 2,
+      "PendingCount": 2,
+      "AnalysisFiles": [
+        {
+          "File": "case015_cause_assessment.json",
+          "SHA256": "0299532b772dc699d608811c46ff0bc00ea0e4d7be4d198dcba5b6b26a44187e"
+        },
+        {
+          "File": "case015_design_review.json",
+          "SHA256": "4d8f8e259c9f9a8d05c83d619d7af194b3618ec2224baf1826dfb1a2081f7048"
+        },
+        {
+          "File": "case015_diagnosis.json",
+          "SHA256": "2facb82c7ab1bd184d271b1b015d33b3538d7905bab07800ce7439c03c2f218d"
+        },
+        {
+          "File": "case015_evidence_audit.json",
+          "SHA256": "69c376e2bdc7e281222abbb42cfbdf52141adf417cc75266605f03eb925c23be"
+        },
+        {
+          "File": "case015_facts.json",
+          "SHA256": "ec6aa271b0d61561556ec896ac95fc1d6fc44686bd2d0141401138832cb02e9b"
+        },
+        {
+          "File": "case015_grouping_audit.json",
+          "SHA256": "97486b8a2f01dc73717c74c52e2bacb6088b85209e5e6fc44e5d4bdcff3c8d7f"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "f150b6105a66ad9da3ef1a2a24bf0717d02f7b0cf2da1c69ce1bab70269c73b1"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "01e7feb854e6492e95a8688e4458e5c255931a4d0e185537b1c695fab5a74780"
+        },
+        {
+          "File": "case015_all_contact_events.geojson",
+          "SHA256": "3d0ace219036760b844e23e617af81d0c12842704c545751d5910c4d10af75b7"
+        },
+        {
+          "File": "case015_crash_symbols.geojson",
+          "SHA256": "fe7bc913a575c92ec83937933d413c3f55222943572d24ec3ceb125c329ccea3"
+        },
+        {
+          "File": "case015_design_checks.geojson",
+          "SHA256": "db4c649336f1b6448039d13a046f15fc9d3e6b167fa79a244f046ec78f3ff2ca"
+        },
+        {
+          "File": "case015_directional_carriageways.geojson",
+          "SHA256": "f055cf46e393980862845a013201b2b226b7fae2734d427fdc45256dfe65b05b"
+        },
+        {
+          "File": "case015_hotspots.geojson",
+          "SHA256": "9a3ec620c577ad9d231f775fb366f3f36c8d2a84bd7b59e6288c4eb4dd7a9470"
+        },
+        {
+          "File": "case015_road_legs.geojson",
+          "SHA256": "6a029ef125f274fab925bfe26f6a612f71b437166897726228735cae55ab16f3"
+        },
+        {
+          "File": "case015_secondary_contacts.geojson",
+          "SHA256": "9ec7c81606482a5eb7befd611386092d0cde0ee0af58606b65f67c8fb3344e59"
+        },
+        {
+          "File": "case015_symbol_geometries.geojson",
+          "SHA256": "3d8346ca52ae2f51822d45f6b26c7bfb30aea562b08c0e62333cbb7b645660d2"
+        }
+      ]
+    },
+    {
+      "CaseID": "case019",
+      "IntersectionName": "公園路・貴陽街一段",
+      "HTMLSHA256": "8f064779f542fdf75fbcde31a4ed302f2a7bfaaa130a88dd08d6dcf6b7a51e97",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case019_cause_assessment.json",
+          "SHA256": "24eff05c1b1802acea675446904f269e28fb373a7a363f91275a84013be51bce"
+        },
+        {
+          "File": "case019_design_review.json",
+          "SHA256": "9dd12f88b2568ab18d3237402bdca9d08b69d97069afe64efc391439be3ff2d0"
+        },
+        {
+          "File": "case019_diagnosis.json",
+          "SHA256": "4a31c4c9a998875300961d4c07cd252441704879786b657e5112fea4bd4be2cc"
+        },
+        {
+          "File": "case019_evidence_audit.json",
+          "SHA256": "14b8bf98a2d61c25801ffa4012655109dff7d3a17fad1e9158a4c417caf36a98"
+        },
+        {
+          "File": "case019_facts.json",
+          "SHA256": "32f7e67682c1213348c8c5578996b7f1a756fe285d06201fcb73ab6668ac8d73"
+        },
+        {
+          "File": "case019_grouping_audit.json",
+          "SHA256": "d0b2e6cbfc2d0e30ba595c4d21756e5546d45ebdecd964eea5c9297aba1e07ec"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "c87f1ee9afef57e0a5ca9f7bade0b569876b01eeca4f95246af8d755a65f22bf"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "f38675f896a9dd52d17ba05bb96b9c78698c9e67f356e05f892a63b6d5f5f8c9"
+        },
+        {
+          "File": "case019_all_contact_events.geojson",
+          "SHA256": "970e5a1f43b93c7eaa89f56564dd7fe89b91b2f3a22f7baf3ee16c65e8222050"
+        },
+        {
+          "File": "case019_crash_symbols.geojson",
+          "SHA256": "970e5a1f43b93c7eaa89f56564dd7fe89b91b2f3a22f7baf3ee16c65e8222050"
+        },
+        {
+          "File": "case019_design_checks.geojson",
+          "SHA256": "8e99ca256fb8534f92f2220a3c21c5510887898faca1fc493bc4911dfe3038f0"
+        },
+        {
+          "File": "case019_directional_carriageways.geojson",
+          "SHA256": "d00d16957ef0796808c1f43f051e17276a25caa41143ccf62dffc5b6a9965e65"
+        },
+        {
+          "File": "case019_hotspots.geojson",
+          "SHA256": "ff0d16fd005250fe23e1af6f261e2051717bd4a016bcdb5c917e08e3c8ad4d83"
+        },
+        {
+          "File": "case019_road_legs.geojson",
+          "SHA256": "8cd7e0ef18bda76849c3b08c1597e9b3885b7ded5ed3eb7b1a1a92f3948d7da3"
+        },
+        {
+          "File": "case019_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case019_symbol_geometries.geojson",
+          "SHA256": "938fa30384fd8a6738dca0552ceddc2d8abc85d9ef463128a2b2388fe485b64b"
+        }
+      ]
+    },
+    {
+      "CaseID": "case020",
+      "IntersectionName": "公館路・西安街二段・北投路一段",
+      "HTMLSHA256": "2816c2fc8e9ba2a27d4d7386d71490d06295ba660b7e104357a3b5b9b90f7b1a",
+      "HotspotCount": 4,
+      "PendingCount": 3,
+      "AnalysisFiles": [
+        {
+          "File": "case020_cause_assessment.json",
+          "SHA256": "74a12d2532eb41b68935dc327f90c9286f02e792a8b5eaae3cb27b08d0d69d36"
+        },
+        {
+          "File": "case020_design_review.json",
+          "SHA256": "b79ef7840e873d05485e2559e17662bd1e95f16fa3768b741133b01d6986c258"
+        },
+        {
+          "File": "case020_diagnosis.json",
+          "SHA256": "5aa9d64f3d76c2f6723582726497cda6862665a3c67257aa52cef60c5c0e1462"
+        },
+        {
+          "File": "case020_evidence_audit.json",
+          "SHA256": "e2ed77bd956f0177b851bbc03a959eaa9ccec8c43d6ec06e19f433d926318227"
+        },
+        {
+          "File": "case020_facts.json",
+          "SHA256": "a38ab94f0e6498e201d26c775b2c62429745bb9d19ea5c0e4effc3cc72316930"
+        },
+        {
+          "File": "case020_grouping_audit.json",
+          "SHA256": "358476eff4c1ec4c70a79219567aa0b6d5a4ed83f669aedd542432b58f2aed49"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "9a819fe49a904cd0267adc9c55475601e2a57983781f7f6fecfe415749a27328"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "160ca7c9c1e3f805cd120fcf02befac09f9e93d9ed7510dff9ba5dfda79f6b55"
+        },
+        {
+          "File": "case020_all_contact_events.geojson",
+          "SHA256": "b0f2280eeae4349d5b6b5c6f457fdef9dd553e2169eaaa882a8b11faae88f09f"
+        },
+        {
+          "File": "case020_crash_symbols.geojson",
+          "SHA256": "b0f2280eeae4349d5b6b5c6f457fdef9dd553e2169eaaa882a8b11faae88f09f"
+        },
+        {
+          "File": "case020_design_checks.geojson",
+          "SHA256": "b77bc30138963cfefe94989abe359e57811d4d0536063ce684f6d8bb2ad94200"
+        },
+        {
+          "File": "case020_directional_carriageways.geojson",
+          "SHA256": "6994c25c8029352c99a89d6e77948903cfc9204d1accb88024604db7c1b38f62"
+        },
+        {
+          "File": "case020_hotspots.geojson",
+          "SHA256": "3be03f4a913f24517298f3903aefa1427b5af4f678fdd758431cb12c468de1bc"
+        },
+        {
+          "File": "case020_road_legs.geojson",
+          "SHA256": "bfe6c482b92afab68745ce4845333e06f49b04419296acdf118a980befeac5df"
+        },
+        {
+          "File": "case020_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case020_symbol_geometries.geojson",
+          "SHA256": "e6f1cc0dd983ce622e7d69214fd1cf630bdbfa86830fd4b48f62ba8a90e45579"
+        }
+      ]
+    },
+    {
+      "CaseID": "case021",
+      "IntersectionName": "公館路・承德路七段・承德路七段393巷",
+      "HTMLSHA256": "4c68064d50a3f5cafda65c15d620e26e649b4a70661f6ddc38e182c2f462a3a5",
+      "HotspotCount": 2,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case021_cause_assessment.json",
+          "SHA256": "1373bb4c21c5e64f9ebb1c0fcfb2ac1ef3c36b19c2a9c80b1855870da37b5ba0"
+        },
+        {
+          "File": "case021_design_review.json",
+          "SHA256": "7e9388abfcf4d5781316bcce8319ab0dbf772001a50ef164fcc66ac71e759a8f"
+        },
+        {
+          "File": "case021_diagnosis.json",
+          "SHA256": "e76a9294f81ac557830fd4771f51d9ad786ecb6e4f93b71ecd66e666ef56624f"
+        },
+        {
+          "File": "case021_evidence_audit.json",
+          "SHA256": "f33c81d569df4eb96ebe04eeaaf71bcbf02cf56c338a87ae339c446b44960946"
+        },
+        {
+          "File": "case021_facts.json",
+          "SHA256": "19edaef04b73d35ab0ab3bb832d9348b2fb70862b85ca845cd25d0ebb9c8c5eb"
+        },
+        {
+          "File": "case021_grouping_audit.json",
+          "SHA256": "12b31173d2be37d7046b4816e96815137ee1e6b72cb9f026c2ab75c4f1d518f2"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "f1eb455b92d664d40ee885bc626fbbc43064fc3b584cc2dd56d604669a0cf3f2"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "c1c07690617099d1aeb001c722ff199d6f4a341a2873f8fa6c0f34ff7526b6e2"
+        },
+        {
+          "File": "case021_all_contact_events.geojson",
+          "SHA256": "55bbb79f630567fded01725a2db04c46f2077e28a0147345d06ada00f9b70d3d"
+        },
+        {
+          "File": "case021_crash_symbols.geojson",
+          "SHA256": "0f182edf8535b0e6cca358e4d738b6368650d0eb9318ac0ce3eed5d3c37c11f6"
+        },
+        {
+          "File": "case021_design_checks.geojson",
+          "SHA256": "778f3e0e166741441023f4fc9896841b929eb1add77574e160fed09889b4aa7e"
+        },
+        {
+          "File": "case021_directional_carriageways.geojson",
+          "SHA256": "6da93c6a5a7f5546de1928bc03ff77ec62f3157659f12e5ea42e9b465ef4b511"
+        },
+        {
+          "File": "case021_hotspots.geojson",
+          "SHA256": "b8b3485ae8d6e48bed6ae02c747779ff6df764feb891c89396eaa4d8daacab78"
+        },
+        {
+          "File": "case021_road_legs.geojson",
+          "SHA256": "5186cc1bf58ccf5ac70ff60c12c6c0afb59db183dc38fe494a1b9a0b02411c36"
+        },
+        {
+          "File": "case021_secondary_contacts.geojson",
+          "SHA256": "6f5a6ce77ef057f044de1ddf3f0903c193af98e25c9a9fc17dfa009d86a2e9e5"
+        },
+        {
+          "File": "case021_symbol_geometries.geojson",
+          "SHA256": "f7000a62e9a8e2a0b862bc0a6124e42e9864847de94f182d467b810ceb0cb970"
+        }
+      ]
+    },
+    {
+      "CaseID": "case022",
+      "IntersectionName": "木柵路一段・木柵路一段59巷・和興路",
+      "HTMLSHA256": "ed371e4c6b25105b3182268b700e58b30bf591d34a99347d008f32530ea3a0b7",
+      "HotspotCount": 2,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case022_cause_assessment.json",
+          "SHA256": "8d5d41bebcc0abbc05640d6177e87ddd3e75ccf2154ead2d84a5c141395bbc07"
+        },
+        {
+          "File": "case022_design_review.json",
+          "SHA256": "765706c20dc9df7f8668c5cb126424ac6dbd9817e62e72785939d91a71cc5e33"
+        },
+        {
+          "File": "case022_diagnosis.json",
+          "SHA256": "ee90e4fceab5fb5aac8e22358a8802f6947eb51fdd03aef5c5cf71c41d9c0f60"
+        },
+        {
+          "File": "case022_evidence_audit.json",
+          "SHA256": "96b8636f7d672db247f86060f4e07242a10a4a7cf2ee2d2677a5c05a5ce6637b"
+        },
+        {
+          "File": "case022_facts.json",
+          "SHA256": "3ff28bb93bfd17266958c3c4a3a9272a49b341575b6eb785fe244a2dfc51d6a5"
+        },
+        {
+          "File": "case022_grouping_audit.json",
+          "SHA256": "e85015f1223644d9eec1c92bf228d5ba9e3bd7123c3cf9742415233d87d22a6e"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "68f78cc266594d4838ba966f80e943043de95857ae54c9adf3e823b46b71c695"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "48c48af3af3a84481b3511f452db2d9391375df53e9ad364332a0cd4b3fc7dd4"
+        },
+        {
+          "File": "case022_all_contact_events.geojson",
+          "SHA256": "246526daa249e8df3c7e96c8f0f37c1948c676244f4215a58bb8323cf2803aa7"
+        },
+        {
+          "File": "case022_crash_symbols.geojson",
+          "SHA256": "2fff0d79ca5b472ee9d0abf0e4564ba6611f739ea93df1aa9e79ea3a320b5a1f"
+        },
+        {
+          "File": "case022_design_checks.geojson",
+          "SHA256": "6ab879efd3953f60e61484fab9f7a71b5aa38184bb116ec0a4ab86c2a6dfeb64"
+        },
+        {
+          "File": "case022_directional_carriageways.geojson",
+          "SHA256": "915ea50f803be1112aa6304216d487a127be72b8b4abaf077e07eab0cd950e76"
+        },
+        {
+          "File": "case022_hotspots.geojson",
+          "SHA256": "b490782905b7349db5fc89b62d661275bb2c91bfe69a66a3e39990c5978fcd30"
+        },
+        {
+          "File": "case022_road_legs.geojson",
+          "SHA256": "74d52227082e8ed78e1c80ca5063a8c0ae2cbef68c2392bf37bb19fcd3b4d5a8"
+        },
+        {
+          "File": "case022_secondary_contacts.geojson",
+          "SHA256": "c96136035d2d033189ac0ee83dbf914b95543aa9626ab2eae1199837df4c72cd"
+        },
+        {
+          "File": "case022_symbol_geometries.geojson",
+          "SHA256": "9b81d3a99117b9bdf2c4d34f09f2086948b05d1e6997cea28d2291b46f4bcb8a"
+        }
+      ]
+    },
+    {
+      "CaseID": "case023",
+      "IntersectionName": "木柵路一段・木柵路一段76巷・試院路",
+      "HTMLSHA256": "989430d717b5e10edc7ae3f5479da747a3cdcc732e4be2c5a68f0933ddbce9a0",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case023_cause_assessment.json",
+          "SHA256": "2f4bf44cdce222041bff9b96ce74bb9754e2dcc2765c23eaf789ee78f9be5233"
+        },
+        {
+          "File": "case023_design_review.json",
+          "SHA256": "010e80ade66416c0053a8e855b23db7f7cb8da7329e4655e94f2d0c08050ec23"
+        },
+        {
+          "File": "case023_diagnosis.json",
+          "SHA256": "7254db962fcafa31e9e59461596973fe2c7d10296f619e7460d2ebadfe92cc61"
+        },
+        {
+          "File": "case023_evidence_audit.json",
+          "SHA256": "ca3504537e6073be291fb8bc6ac5fbe91a72e77885d7a55e2ff3d4ad8a38c09a"
+        },
+        {
+          "File": "case023_facts.json",
+          "SHA256": "67888995e26f216d56483a2a2a6ce702571e6021643cdb6762597cef63903a5a"
+        },
+        {
+          "File": "case023_grouping_audit.json",
+          "SHA256": "2698aa2f580f6ee15b7ffb787d8c53e7551464eabb18b76ec874bd700442cc69"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "69c985dbcda863f7ff36a3d11d9c9d30064bf3b61a39e13d702d0cd74ce990a3"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "8ed8ebe23b80b19e03da3db06ee188525c096f9f376a63ae8f7860663edcb492"
+        },
+        {
+          "File": "case023_all_contact_events.geojson",
+          "SHA256": "d1a6340cfa18765e34e72404f5a73cce70db1822d3fec75de142acc215a3af90"
+        },
+        {
+          "File": "case023_crash_symbols.geojson",
+          "SHA256": "d1a6340cfa18765e34e72404f5a73cce70db1822d3fec75de142acc215a3af90"
+        },
+        {
+          "File": "case023_design_checks.geojson",
+          "SHA256": "1b20b435eed61c71a857ace80813e34afd8993c447bb4db883c998892d323c20"
+        },
+        {
+          "File": "case023_directional_carriageways.geojson",
+          "SHA256": "83b5e8ad917e8634c152825b8d03c5fca76b56b43dbf796062f20836f5cfc273"
+        },
+        {
+          "File": "case023_hotspots.geojson",
+          "SHA256": "db5b76a19441bc9c46abef187439be6463948775bcc5b7a5b28933f76ba35ae7"
+        },
+        {
+          "File": "case023_road_legs.geojson",
+          "SHA256": "a9b8f0e25587585969ffc2422e1fc7db1310e1b65f8b2dd3aea1b94babc3c02d"
+        },
+        {
+          "File": "case023_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case023_symbol_geometries.geojson",
+          "SHA256": "1fc2789c55aee9fd8bf2160836bb1f213632200333ff64d5f729a3a963acef30"
+        }
+      ]
+    },
+    {
+      "CaseID": "case024",
+      "IntersectionName": "木柵路一段・辛亥路七段・辛亥路六段",
+      "HTMLSHA256": "0f2b21a3f3c29d991d3b0be05011eec23678229346247900646b7ef89e58e994",
+      "HotspotCount": 4,
+      "PendingCount": 3,
+      "AnalysisFiles": [
+        {
+          "File": "case024_cause_assessment.json",
+          "SHA256": "c39f839c685fc29cba31c285a15b21f2e29c1245f6105ddfaf5de650ebb664f2"
+        },
+        {
+          "File": "case024_design_review.json",
+          "SHA256": "22b79f8f40d3092d8ac6cadea60a91fc79b01f60ae07376dd94849671e82b9aa"
+        },
+        {
+          "File": "case024_diagnosis.json",
+          "SHA256": "6cf6e2d3ee364f1f447d0c005956a29d984fa7e69f7248d065a9a5fad609144f"
+        },
+        {
+          "File": "case024_evidence_audit.json",
+          "SHA256": "c3055f74e0fee8219082bbb1e94fc6c8b196bfaba9f128d833775a57f77b8182"
+        },
+        {
+          "File": "case024_facts.json",
+          "SHA256": "170cc034873dc3db9f3b77b7c4bd73998410b7b553168557d9cddbb40a2dd322"
+        },
+        {
+          "File": "case024_grouping_audit.json",
+          "SHA256": "e7c6183647a9e59b6d9452ec806397d39bde8b8d51d7d16e74fddf43812fa902"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "2ff852ec513b018edac840c5f17e63000f708ecdd2c28a4ca23ced2129715131"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "37a4ec38ef771d4b2eebaef6987a0b841a87a77d9f7cae47f6d2cad6a997b4fd"
+        },
+        {
+          "File": "case024_all_contact_events.geojson",
+          "SHA256": "45238883fda95fa118e560ce693953ed406f8c5d5db91e757492a531db32bf78"
+        },
+        {
+          "File": "case024_crash_symbols.geojson",
+          "SHA256": "a5f8cecc259a3dbcb580e4eefec0af0583ac563918d5c4fd111bd8ab7d6bea28"
+        },
+        {
+          "File": "case024_design_checks.geojson",
+          "SHA256": "46eca84fd3d9210a3b7d1a74fc7197e36a90655bc290f2cfb66c36cc9113aad0"
+        },
+        {
+          "File": "case024_directional_carriageways.geojson",
+          "SHA256": "2d72abe07554da2f535fb09189fed8dc3d3f62655e8e83d4afa930b974756a18"
+        },
+        {
+          "File": "case024_hotspots.geojson",
+          "SHA256": "272a8053674b48c84b0ca27259d4e64b3f260a3e3a825ee1f5483d10a1efdbc4"
+        },
+        {
+          "File": "case024_road_legs.geojson",
+          "SHA256": "4f4af1d74f974c7c378bf33044300d86e972028f8f8c4666b65a9ff91f41465f"
+        },
+        {
+          "File": "case024_secondary_contacts.geojson",
+          "SHA256": "7118742e1cd59827649b81127be7bd7f546b4ce9ced14da3fd8432c29566679a"
+        },
+        {
+          "File": "case024_symbol_geometries.geojson",
+          "SHA256": "83b76da5ab0e19a5c185c92ecb47dda51570c93b7bb59a99b90bec489a61de79"
+        }
+      ]
+    },
+    {
+      "CaseID": "case025",
+      "IntersectionName": "市民大道五段・東興路",
+      "HTMLSHA256": "ab2ea49ad18153aad4945f1781522c92e5eefbc98d98ac15f4d0e8d459d516d0",
+      "HotspotCount": 5,
+      "PendingCount": 3,
+      "AnalysisFiles": [
+        {
+          "File": "case025_cause_assessment.json",
+          "SHA256": "3644bd3e6049e1bb227378b97697e1186cec4812c79441e4f6bdecc6dc671f11"
+        },
+        {
+          "File": "case025_design_review.json",
+          "SHA256": "8d46ef799f39a7a688c2de8af1da1df0fbaa24530ed211e8315e919053ad6a53"
+        },
+        {
+          "File": "case025_diagnosis.json",
+          "SHA256": "0f130e6d1ce85541fcbbd87a565edf792cf146bb0f69374c14367c9f4026c268"
+        },
+        {
+          "File": "case025_evidence_audit.json",
+          "SHA256": "44df77d48f4aef4aad05e31d9b62845892401e3371add866531f815f5c744b0b"
+        },
+        {
+          "File": "case025_facts.json",
+          "SHA256": "938bacf927065ebe25b4318b331efd656c5ad887c3ecd4e84b596384127e64f9"
+        },
+        {
+          "File": "case025_grouping_audit.json",
+          "SHA256": "026d7ff839bdb1a33d37236e07bce33246e559e73a432d43d4b6c467a9285ad8"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "c5ba60c1efa93ec2433ccc8ca7b6c12092c1b0b375a68a67087f2669f288daa2"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "7d9d1136b26e8a1586a4ada17334057762c0d3b4a538a69e65ca436cb5d454ad"
+        },
+        {
+          "File": "case025_all_contact_events.geojson",
+          "SHA256": "8e19990ba8b974a9af8e4a1b21a1a769eb22e89712e2960b5fde130417f0570a"
+        },
+        {
+          "File": "case025_crash_symbols.geojson",
+          "SHA256": "14612b0fc013da14d6b70bed16bf9e5a3fd297421ea3abad452c0706d4ec4dc1"
+        },
+        {
+          "File": "case025_design_checks.geojson",
+          "SHA256": "3364c855439cecb972d4ac9ae9662801dab79fe65608250df890407be0c76cb5"
+        },
+        {
+          "File": "case025_directional_carriageways.geojson",
+          "SHA256": "0fed559776485615eeacafe102aea77da9bbbc032c95718189a10087dd6e554b"
+        },
+        {
+          "File": "case025_hotspots.geojson",
+          "SHA256": "b6b1d3fb27664c6bd57e110a1dff52cf0c51f03c174a5b5a26d63414171d323d"
+        },
+        {
+          "File": "case025_road_legs.geojson",
+          "SHA256": "4cfa21a7edb506295989486921f46e658030be285a832ad0a626b230b9079c57"
+        },
+        {
+          "File": "case025_secondary_contacts.geojson",
+          "SHA256": "c17ea00872243418682ca573bd878d8d4e2c4f293095ef9481ef7a505525899d"
+        },
+        {
+          "File": "case025_symbol_geometries.geojson",
+          "SHA256": "207b9bf26870ab3d6aa7cfb829329cfc9e0a6c624e5ad1765bd218092966b0d4"
+        }
+      ]
+    },
+    {
+      "CaseID": "case026",
+      "IntersectionName": "民生東路二段・吉林路",
+      "HTMLSHA256": "46d8505202679e16d7dcd7ffd64763a7822924da0166026489408a9a0d5bb887",
+      "HotspotCount": 1,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case026_cause_assessment.json",
+          "SHA256": "f430531abac2086a082e02dc0c9b2a3b50c3e4e145448ba88d7acbd926055066"
+        },
+        {
+          "File": "case026_design_review.json",
+          "SHA256": "8c39866d25da947043c6d7e4670320ade65a758c76406dea54ec375d971faaaa"
+        },
+        {
+          "File": "case026_diagnosis.json",
+          "SHA256": "16504a767a3440aca6322d05350b7a93fc1a3f574c7cf79b92c21e048115f080"
+        },
+        {
+          "File": "case026_evidence_audit.json",
+          "SHA256": "9418234cda45b7e41488d3deffdb5c499977e55fd2ea8397389b8351e2757e99"
+        },
+        {
+          "File": "case026_facts.json",
+          "SHA256": "dd0789fb93c310d059021e169b98dda73a1828089da9f8015e70760ef5840f6e"
+        },
+        {
+          "File": "case026_grouping_audit.json",
+          "SHA256": "8818352cacc0b2064001abfbc51d0661a4ad759662f39dd51fad30e1d00889c6"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "a596d4586aeca1a5490ad40d36adf5a607c5dec69bd0529fd1babf11e01ad6d3"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "d2bb6db534d95475d2e56718583af6fb12d24bcd11549df2d24430c6e891585c"
+        },
+        {
+          "File": "case026_all_contact_events.geojson",
+          "SHA256": "10cd242b89874b953ca47812ca6b17966c5b877d10aadd6cade54efa866d6597"
+        },
+        {
+          "File": "case026_crash_symbols.geojson",
+          "SHA256": "c36320a98dc8de8223fd423385ef3af2498992494e497267d490df4c98218dc8"
+        },
+        {
+          "File": "case026_design_checks.geojson",
+          "SHA256": "1a0f436b6ed0250240b82fdf70dc152f0faed913a46ca81f0dc9117c94cac4d7"
+        },
+        {
+          "File": "case026_directional_carriageways.geojson",
+          "SHA256": "7de9c565ab79b89a09d7171daf31456f3cc0e638ac6c9f45ce2a9d226f72bb63"
+        },
+        {
+          "File": "case026_hotspots.geojson",
+          "SHA256": "22e4ca6122b3fc37ec43fe5035b64fd5742c45c891767f9ddf2eeea00fa4218c"
+        },
+        {
+          "File": "case026_road_legs.geojson",
+          "SHA256": "dd21f0cd00bcdcda8ed57509aa08b987ffb08ace67cac2dcfbbe0e238896bd3e"
+        },
+        {
+          "File": "case026_secondary_contacts.geojson",
+          "SHA256": "8bac4afa6d6521710fde73224d40a287affd3593c5a2896fc555c54513bacd14"
+        },
+        {
+          "File": "case026_symbol_geometries.geojson",
+          "SHA256": "be40ac39fdd44b039a0a375cdd90b599e8d86ed7bb501eb9d59a14aa65a06a6c"
+        }
+      ]
+    },
+    {
+      "CaseID": "case027",
+      "IntersectionName": "民權西路・承德路二段・承德路三段",
+      "HTMLSHA256": "4ce0df86c429660533d635a64ed4af72bdd3d2275b78d636138b3d232944633a",
+      "HotspotCount": 4,
+      "PendingCount": 2,
+      "AnalysisFiles": [
+        {
+          "File": "case027_cause_assessment.json",
+          "SHA256": "eef6315789eaf8cda7730251692667a36a440187c27856b92e5804f2b6124fff"
+        },
+        {
+          "File": "case027_design_review.json",
+          "SHA256": "88176a1aa82c61774e7107b274ea2ac7a3a648953201142279b7c3b35191685c"
+        },
+        {
+          "File": "case027_diagnosis.json",
+          "SHA256": "f827b4945d83a0a311ce0fa68dd5c81422cd9ba7033a0a3f36ce0b901c8b052b"
+        },
+        {
+          "File": "case027_evidence_audit.json",
+          "SHA256": "94075eff8ad6196e4d30fe7298c37326b3bf4a49ea7912830d8f540b3df86697"
+        },
+        {
+          "File": "case027_facts.json",
+          "SHA256": "df4e8bd97d01787260c88a49e5f137193dd353b245e80ddc569b05d05bf68a39"
+        },
+        {
+          "File": "case027_grouping_audit.json",
+          "SHA256": "023d8954b72856b3104540c5661e6134324c6cc4fb527ef84c3a1df377cadc85"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "eaf0df9806db1283bf483a158f118bfea29639b1650b068caa2c56cb1c866e65"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "c77d7feb970f52c341981547a51f461d7e2d748f4edd3128982be0456a87144d"
+        },
+        {
+          "File": "case027_all_contact_events.geojson",
+          "SHA256": "101e6c19bd043e055d2a7b9d4310756aa9c4452e194c25581bfa7e44c4fe1197"
+        },
+        {
+          "File": "case027_crash_symbols.geojson",
+          "SHA256": "244ec0eadecb4ba1ad414d3b4fab40cd29ee797bfadd82f85a85bcd8a5030a15"
+        },
+        {
+          "File": "case027_design_checks.geojson",
+          "SHA256": "d5500768459635819f4a85b0bc9836147a42c35346fa9eaea82afb1ee9c9e635"
+        },
+        {
+          "File": "case027_directional_carriageways.geojson",
+          "SHA256": "c8f2513fb527e7ffbff4b4995fbf3e4a5a15fa07ee89d3dcfaaaff98d5983a68"
+        },
+        {
+          "File": "case027_hotspots.geojson",
+          "SHA256": "592a621691b07e5793ebc812275fb76b9cb4bb145ddfb81e8de08abee3f5ad16"
+        },
+        {
+          "File": "case027_road_legs.geojson",
+          "SHA256": "a75322c119ddfb750b1485f81208308867fc3bb497da88978479d818ba699ffe"
+        },
+        {
+          "File": "case027_secondary_contacts.geojson",
+          "SHA256": "3a91237a3a7c20d69846d02619e2ea7b424eb5aa1f12eaf1cfeccc97a2fd0159"
+        },
+        {
+          "File": "case027_symbol_geometries.geojson",
+          "SHA256": "e13993cb2e353040fbbd0e01a0a407e00ee040c9413de12cbd2331a7f15ba6c7"
+        }
+      ]
+    },
+    {
+      "CaseID": "case028",
+      "IntersectionName": "民權東路二段・松江路",
+      "HTMLSHA256": "c7d1d27454bd87ddd0635e5c5652c4ad1f46cbfbe02929c1ffa9b2fba99a3e56",
+      "HotspotCount": 1,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case028_cause_assessment.json",
+          "SHA256": "e9be4c41356aaaecd05f6a42501276abfedcbe5b8296a84059557751f895da1e"
+        },
+        {
+          "File": "case028_design_review.json",
+          "SHA256": "d457b0d8e148365768868b6eaa424f851e64a8c183288f1c740d07348ad16e04"
+        },
+        {
+          "File": "case028_diagnosis.json",
+          "SHA256": "e559e5e695e772276275fbfc58060e42126b2c541b9f985b3fd1db57e45ae960"
+        },
+        {
+          "File": "case028_evidence_audit.json",
+          "SHA256": "38fd406748434a8e1d1a6e1bde40dbecb99e67707f4c8c6bcf3debf86166432a"
+        },
+        {
+          "File": "case028_facts.json",
+          "SHA256": "7b81208498847b095bc18c5c44af8fede91933d27e4d6a6488610489ee30b807"
+        },
+        {
+          "File": "case028_grouping_audit.json",
+          "SHA256": "6efbf4db121451552b3358948f1c612a3eadc97eea47f187d9fad6c2b22bfdef"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "4fca7776ef211ce9daa8a4626935519dc0c55fd2e372900b991a308799021b46"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "530ce50ec0f45bdd69bd914198e988097e02b0266b004cf9c0be0e27f449db63"
+        },
+        {
+          "File": "case028_all_contact_events.geojson",
+          "SHA256": "0f742b7f56234bdfd0140b15671a924d58078a6132375cc648910d6fc10e30df"
+        },
+        {
+          "File": "case028_crash_symbols.geojson",
+          "SHA256": "0f742b7f56234bdfd0140b15671a924d58078a6132375cc648910d6fc10e30df"
+        },
+        {
+          "File": "case028_design_checks.geojson",
+          "SHA256": "64a93f10dae5da1337621797e37eb4da37a706b3061e0404834cc641faa38c3a"
+        },
+        {
+          "File": "case028_directional_carriageways.geojson",
+          "SHA256": "627b231c564e54b1f2387062d38a4613283d358323910b04c2dccade9e6baeb3"
+        },
+        {
+          "File": "case028_hotspots.geojson",
+          "SHA256": "a780ca891ac440f5bd98fffa5830bd7f7f39e7cd0e012eda940141d733e98475"
+        },
+        {
+          "File": "case028_road_legs.geojson",
+          "SHA256": "068577bcf9e2c0f516ffd941e5941e910f75d9f183c6ab3fb66bedbba8fd4453"
+        },
+        {
+          "File": "case028_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case028_symbol_geometries.geojson",
+          "SHA256": "4a7b66fcafeda465de33760aee29ed00310a743b6797ecdb60746f88ee9b9eec"
+        }
+      ]
+    },
+    {
+      "CaseID": "case029",
+      "IntersectionName": "民權東路六段・民權東路六段11巷・行愛路",
+      "HTMLSHA256": "9d3a79a95b6dd2dcc972f29c0922bab1733fabf22cdf8a69c6d21fb0f436fd24",
+      "HotspotCount": 3,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case029_cause_assessment.json",
+          "SHA256": "a775f5614b07660ee79255fdd2c13f8af67047019c700ae7a9fb72f77eaf6f7c"
+        },
+        {
+          "File": "case029_design_review.json",
+          "SHA256": "9d08f9c502cdf2c143234826d0613aff40e07d847595838a0edea88c67c3c2f0"
+        },
+        {
+          "File": "case029_diagnosis.json",
+          "SHA256": "008f27425ca8081eb4512a8bec343130e95ef0659c731bbc5056913733813f3b"
+        },
+        {
+          "File": "case029_evidence_audit.json",
+          "SHA256": "1846c3e61debefe54e682a333b1b50b5a27ed7891653d234dfbedcfc476d9932"
+        },
+        {
+          "File": "case029_facts.json",
+          "SHA256": "e88c29a56f4cc050caa4ca11a473edab10c7c154f8a3eb743e8c2312775c1971"
+        },
+        {
+          "File": "case029_grouping_audit.json",
+          "SHA256": "0118964a7dcd24bf06ed56804e05f7c7f9b698fcc1be2706c104d527269eedf6"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "e1c01ee7978b5cc46ff167d13b385bf9335b226a7aa670d6f870077ea1193d94"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "907cbed820961172b6a89210524866a29881f0daaf616034c2ed4259d96e84f1"
+        },
+        {
+          "File": "case029_all_contact_events.geojson",
+          "SHA256": "c0374b0b1c40feaafc8a6cb758a2aacb69cf089d255057a66f39c0cbe264b3da"
+        },
+        {
+          "File": "case029_crash_symbols.geojson",
+          "SHA256": "c0374b0b1c40feaafc8a6cb758a2aacb69cf089d255057a66f39c0cbe264b3da"
+        },
+        {
+          "File": "case029_design_checks.geojson",
+          "SHA256": "e9180d7e9b60fb71518f03cc9f079c13180a4fee2118a8f4582cbd032f816eff"
+        },
+        {
+          "File": "case029_directional_carriageways.geojson",
+          "SHA256": "aaaa03314aef5f801ac7d0e8e8a97c08e2b2306192f65d4c146a60c271b390a6"
+        },
+        {
+          "File": "case029_hotspots.geojson",
+          "SHA256": "2d3016084cef99999920e61bd2728b6f0bfaa14bfb33dc6849620b23e5eecbc1"
+        },
+        {
+          "File": "case029_road_legs.geojson",
+          "SHA256": "e7742cc336394d435a5870a412dfd35471f0333d03094e7599ce35630cbbbe36"
+        },
+        {
+          "File": "case029_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case029_symbol_geometries.geojson",
+          "SHA256": "ebd089522a2599ae3135ef5a9ec5ab47ae8f31d72c84a20016f6dc0b24e35e41"
+        }
+      ]
+    },
+    {
+      "CaseID": "case030",
+      "IntersectionName": "民權東路四段・光復北路",
+      "HTMLSHA256": "8b2429378a3fc010af9663413a97306300ad8ca9d2d872babfed52f5e6658161",
+      "HotspotCount": 2,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case030_cause_assessment.json",
+          "SHA256": "e27f2a10724d98ac2cda77f5c9ce22a93d2c8ba0d002c36d311e3f9041dfde4c"
+        },
+        {
+          "File": "case030_design_review.json",
+          "SHA256": "56681d11d287ae5cb2dda042ca3ff6065231a76a42e5d862597ef31d51ec370a"
+        },
+        {
+          "File": "case030_diagnosis.json",
+          "SHA256": "96aaeb036286c9a01fe8f829090090dbfc0b25ea1b04002dcfc60ccf65cb4842"
+        },
+        {
+          "File": "case030_evidence_audit.json",
+          "SHA256": "30402ec980327aa3fcdaf34f2bf6576ffbda77a3966e1b813b281268a9a7b8a0"
+        },
+        {
+          "File": "case030_facts.json",
+          "SHA256": "e6e9f3f290de8ce9deea31bdc83380b382f73653cb1754c16242b4c19bde7bd8"
+        },
+        {
+          "File": "case030_grouping_audit.json",
+          "SHA256": "a8c14ec6f2fb8105cea36f1aec7af1a430807e7c909402403439580792634521"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "73e46282ee1cbcbe5f82e19ca8f7c7302de5b121e740797b79c19ad57fb9e494"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "91c6dbba48b1f71b6d7655f70fa856625f6ec9ec02903423eb13ffb26cdffa9c"
+        },
+        {
+          "File": "case030_all_contact_events.geojson",
+          "SHA256": "bbd296c6991e85ad56935d2514735975c89d03e95ca72c1da594144656fed38a"
+        },
+        {
+          "File": "case030_crash_symbols.geojson",
+          "SHA256": "cc8a943c9f3d6966538dfff4a429ee49c5db028cae3a3f332509d8ea2dc23c1e"
+        },
+        {
+          "File": "case030_design_checks.geojson",
+          "SHA256": "ecbcbf74af149bb95e60de2aa5f0af80af31c0f704df1fedef1caf94eec0ee07"
+        },
+        {
+          "File": "case030_directional_carriageways.geojson",
+          "SHA256": "f99454ebd9b8a2ccfe554b03e0cc8a940f154e5a9f51d6c95d0d1be8a907b60d"
+        },
+        {
+          "File": "case030_hotspots.geojson",
+          "SHA256": "4467154ac7c360ab2285fb8b644f1320b38e938d33d6b77a71fca0fd63e23a38"
+        },
+        {
+          "File": "case030_road_legs.geojson",
+          "SHA256": "4c7ed11e88dafae944cd56b6cb404d0f06d5bc179b2c6463f511f737d5b4b73c"
+        },
+        {
+          "File": "case030_secondary_contacts.geojson",
+          "SHA256": "0abaa6e1c05822928f81e621c60e18fc57061810f1b43143b67c20d1ae2dbbf9"
+        },
+        {
+          "File": "case030_symbol_geometries.geojson",
+          "SHA256": "f7f955736c93c5928f6cb21d425d647122c9cc14289903d509e2d996d52a2e0f"
+        }
+      ]
+    },
+    {
+      "CaseID": "case034",
+      "IntersectionName": "西園路二段・東園街",
+      "HTMLSHA256": "06debe60751d409d5b0bad06227a5e198fa1bc55d70c1d6887b73cd6b459db5e",
+      "HotspotCount": 3,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case034_cause_assessment.json",
+          "SHA256": "c91b150d414950d96235cafd843c417d96315158c049de0bf58d5a3fef0c0144"
+        },
+        {
+          "File": "case034_design_review.json",
+          "SHA256": "0b94e871ec129068cc1fe7694e47fb9ff7396012e91d07805291bc0e4fa43a57"
+        },
+        {
+          "File": "case034_diagnosis.json",
+          "SHA256": "f73a07193468dbea265b0d597a7a777b5218c70f1d15bb206ff6a8349bd6c983"
+        },
+        {
+          "File": "case034_evidence_audit.json",
+          "SHA256": "05a9bbdabe529f5a914f02516d9d144499527874885bd813300894997e8d73d7"
+        },
+        {
+          "File": "case034_facts.json",
+          "SHA256": "8645634bd86d3cc5ed8f28d93e9dbd70820ed78220e7d9497f2d3c6a19ac3db3"
+        },
+        {
+          "File": "case034_grouping_audit.json",
+          "SHA256": "9d5c698d5a3389a07c29013421002a64532b9d9f115ee6c299f6df092a96fdac"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "e092400648373edafc2e0f96566befacb2965d5100889c4e8577c35b8e0ace9b"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "0579553ab2e24a32a1d5df887cad35b2edf66a95826ab2eb91c3588e1cd21d50"
+        },
+        {
+          "File": "case034_all_contact_events.geojson",
+          "SHA256": "e9b049a7f7ea6608d037f1156abece3c47133abaf47915c05e14a4ba6da24e84"
+        },
+        {
+          "File": "case034_crash_symbols.geojson",
+          "SHA256": "85659dea6a143d5406f14a09b85094b901f1e4c2876beecd2737c005f529b694"
+        },
+        {
+          "File": "case034_design_checks.geojson",
+          "SHA256": "99f36cbe09cfdd0bd5b0e4e578333265eba4653724a593a56090aca555a96209"
+        },
+        {
+          "File": "case034_directional_carriageways.geojson",
+          "SHA256": "853ace6493cce86be31f0080f378800e992381dc66c863f3ff16b71fd2c0e8cb"
+        },
+        {
+          "File": "case034_hotspots.geojson",
+          "SHA256": "b7f368b525f5a15b647f8dc37f7a669803de8bb5d57b3f57808f8989daad8a8b"
+        },
+        {
+          "File": "case034_road_legs.geojson",
+          "SHA256": "2c4ce857da825877824bba127d10cfc8194d89b5642c02f42c581c68ad08dd03"
+        },
+        {
+          "File": "case034_secondary_contacts.geojson",
+          "SHA256": "2d96b41af43575424bb511ad4a2b9dc29047923a3082acf5bb880fcee21f24df"
+        },
+        {
+          "File": "case034_symbol_geometries.geojson",
+          "SHA256": "d07a178215329a9786f73f418993637457c98f58c4f8a81e195c4a7648746fb8"
+        }
+      ]
+    },
+    {
+      "CaseID": "case035",
+      "IntersectionName": "西寧北路・西寧南路・忠孝西路二段",
+      "HTMLSHA256": "01313d624a6830fc9473fae471f24e6b3d74133fb62e39d05c36affd8ed59973",
+      "HotspotCount": 2,
+      "PendingCount": 2,
+      "AnalysisFiles": [
+        {
+          "File": "case035_cause_assessment.json",
+          "SHA256": "fc86f8296010f42af83f773b7e42c4e9cc6fca13e959b2fc0312c88fbe6048ed"
+        },
+        {
+          "File": "case035_design_review.json",
+          "SHA256": "365a7467d80784007cf05d0ec5bb0ffb5b2772351d49a7c197dc82cb4e76e1f0"
+        },
+        {
+          "File": "case035_diagnosis.json",
+          "SHA256": "9be0f036a1c2738e8cb0bf5ae7b2397aa779325b7092fa1a270a1122fd042a96"
+        },
+        {
+          "File": "case035_evidence_audit.json",
+          "SHA256": "b4f0725e639a812fdc531cacdf42ac841bc1fd82658da724fbcab309f51e8cf7"
+        },
+        {
+          "File": "case035_facts.json",
+          "SHA256": "c637da4c64a67d8b5c1c339c47cca1c9c9ea319ad4d1b7218165b6144e274804"
+        },
+        {
+          "File": "case035_grouping_audit.json",
+          "SHA256": "6b32faf7dfa2c5bcec197b043a148e5ec7b0bc59bea07f1bf6538bca30ec0732"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "e48f10347c12baeab946a04f338689eb95d1cbe729a54975ad1075d41c4fff7d"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "8ae16e3de171d34bdfa3c43df12f0bff1f147b1d5789e4126fe37e73d17a5569"
+        },
+        {
+          "File": "case035_all_contact_events.geojson",
+          "SHA256": "23917ccf14aec193a1d70c352fe30e0a244afc59963c087acc725e1b251585a9"
+        },
+        {
+          "File": "case035_crash_symbols.geojson",
+          "SHA256": "23917ccf14aec193a1d70c352fe30e0a244afc59963c087acc725e1b251585a9"
+        },
+        {
+          "File": "case035_design_checks.geojson",
+          "SHA256": "f99a251e22110657aaccd0cd5f94330aac1aa074cc74b824114bb1b7b6b97adf"
+        },
+        {
+          "File": "case035_directional_carriageways.geojson",
+          "SHA256": "c7b80c1c1ad00c8e139861b5028402ed03111bc16525241ba614216f20a7dcfe"
+        },
+        {
+          "File": "case035_hotspots.geojson",
+          "SHA256": "d6830e28ac5ef2ada916a12eebe4a4dc7f6950d3b114523c53f526fc2e7340f4"
+        },
+        {
+          "File": "case035_road_legs.geojson",
+          "SHA256": "89ec0351427a57de252c8bae6c2d795620d8b88273e70ec30677a9e6b59d6dcd"
+        },
+        {
+          "File": "case035_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case035_symbol_geometries.geojson",
+          "SHA256": "3fd4f410aa19b38b0c6832c3509d53eaed945539947f6a1b36058c4e7bae9e35"
+        }
+      ]
+    },
+    {
+      "CaseID": "case037",
+      "IntersectionName": "忠孝東路五段・忠孝東路四段・基隆路一段",
+      "HTMLSHA256": "40abd538f5fa352c451e7ba38c4838b4e7d32c665f49837db74a1d4d0b950bf0",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case037_cause_assessment.json",
+          "SHA256": "dd1edd7d4554a86a14870c6038bae991a3fff9cdc9da3d0b681462c35652e0db"
+        },
+        {
+          "File": "case037_design_review.json",
+          "SHA256": "a1fffa20b6eb24e8d4c6af02a6d050a821605d4f4126d996bc43157a19d8c639"
+        },
+        {
+          "File": "case037_diagnosis.json",
+          "SHA256": "7335016100876cb5c1f9f545cd190c573cd1d7b0c03e5025cc996919bb960272"
+        },
+        {
+          "File": "case037_evidence_audit.json",
+          "SHA256": "2494657810815da26ab04b8a64ff3e94bc422b58d599c6efa0ea86b78625db0f"
+        },
+        {
+          "File": "case037_facts.json",
+          "SHA256": "736bc399ec8c4f83312d3c688edc2d25d9f22011c925d5bc94dfa0dc43c08d31"
+        },
+        {
+          "File": "case037_grouping_audit.json",
+          "SHA256": "921ef6c94f42d09d43979918152af6a666cea47755d6e3d2846d7d1e0f7decf8"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "ba0cd7bf9ddf3917c30cae2ebc3113ac9728359fe1a257488a22457fc678b09d"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "67f34ee97b533e4c59716ec76ec676ffbb03db7c276acec30fd48459af32f6b8"
+        },
+        {
+          "File": "case037_all_contact_events.geojson",
+          "SHA256": "3fee00c55ffb2970ffd1d74402dc73629d2d26202616f5421165f4a83c358d22"
+        },
+        {
+          "File": "case037_crash_symbols.geojson",
+          "SHA256": "add4cc83461eff76624228dc0f5fa7e17a7e9f38d5677e1df2e89a36e930fe74"
+        },
+        {
+          "File": "case037_design_checks.geojson",
+          "SHA256": "bc699dc66026a8eb5f8d5ff15e3c89883274fb1da1d865d68bf058c2233a1d55"
+        },
+        {
+          "File": "case037_directional_carriageways.geojson",
+          "SHA256": "5796b9be8fd8edfdf890d923f70d6d724b6a4cb98d9f7e13626147ac83beb930"
+        },
+        {
+          "File": "case037_hotspots.geojson",
+          "SHA256": "acc26e057965fbcfc0fc577d4473e45045171be0963e3f145162e0adfe7027d4"
+        },
+        {
+          "File": "case037_road_legs.geojson",
+          "SHA256": "87b5ff9bc6442d170326c05173c02dbb16ab781b92ac100f935bfe1a0c3b70a8"
+        },
+        {
+          "File": "case037_secondary_contacts.geojson",
+          "SHA256": "94d1752e113ecdfe4ca6ce35bf31e48b4495fe1585cf55a5d64a73f0db7d8e7d"
+        },
+        {
+          "File": "case037_symbol_geometries.geojson",
+          "SHA256": "d3e0eaa787bb5712c32a014ed2be52a62ab60c948d09a287670bbed3a912aed7"
+        }
+      ]
+    },
+    {
+      "CaseID": "case038",
+      "IntersectionName": "忠孝東路四段・逸仙路",
+      "HTMLSHA256": "31be5d256ebbac8ddd72202ab0a4e35a92620a0298e8ab47c1355082c482dec5",
+      "HotspotCount": 1,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case038_cause_assessment.json",
+          "SHA256": "68105a51468f631b44e241073efbab6d83778e9e4739beda6df6fca0c22ba2b8"
+        },
+        {
+          "File": "case038_design_review.json",
+          "SHA256": "43425b7f2f5f7c53eae50bcac39a20a851030cac8b59647e28b4b06df105e18a"
+        },
+        {
+          "File": "case038_diagnosis.json",
+          "SHA256": "633454d1633f18213d31bfe0582281837a43d0345c39103887dd44949704a322"
+        },
+        {
+          "File": "case038_evidence_audit.json",
+          "SHA256": "2694ff6f253cd37f6eb73450c01f3ff188bd024181f16d2d280ffe60d429250d"
+        },
+        {
+          "File": "case038_facts.json",
+          "SHA256": "00642917fda87019aeb50c2205517d767140caa02ef1618f89b85e363daedbe5"
+        },
+        {
+          "File": "case038_grouping_audit.json",
+          "SHA256": "ba3dbb490c6f3097330f5329880c34130f5610704832b7e9f8b23920c6ac39f5"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "3986eb632c8beee904a9a4f8cb9b04dc06bec83edc4799d36316f1c89a9ec3ad"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "72142d5f5ee3fea2ffedf4ad9323ba8c7532a3801cec928e4e8363dd674609be"
+        },
+        {
+          "File": "case038_all_contact_events.geojson",
+          "SHA256": "a2b7aac484e71c7476a867d7ea594f39bae52e702111de423a62ae2a2d59d32e"
+        },
+        {
+          "File": "case038_crash_symbols.geojson",
+          "SHA256": "a2b7aac484e71c7476a867d7ea594f39bae52e702111de423a62ae2a2d59d32e"
+        },
+        {
+          "File": "case038_design_checks.geojson",
+          "SHA256": "85bc1edc97c92b834ea4d7cb7de0892fc9378748d9d692b8d8d2f4d884d5ab77"
+        },
+        {
+          "File": "case038_directional_carriageways.geojson",
+          "SHA256": "481a23a2d7d44b3de983f5931ddad49c5e26d8105d330900f8d13be476b218f5"
+        },
+        {
+          "File": "case038_hotspots.geojson",
+          "SHA256": "22b903d1d208b6c9872909b4fbe486e5f8067fdcf11a862699d361b9dd3dd53c"
+        },
+        {
+          "File": "case038_road_legs.geojson",
+          "SHA256": "7222b84bc3a41c91839637f00f4c6198705473094b0fdafc9ca40657f70839bb"
+        },
+        {
+          "File": "case038_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case038_symbol_geometries.geojson",
+          "SHA256": "fde648a18fa0c4873f84461856938efc05258354373de3bf95563134d5620273"
+        }
+      ]
+    },
+    {
+      "CaseID": "case039",
+      "IntersectionName": "承德路三段・敦煌路",
+      "HTMLSHA256": "f7773a15ce1e9a6fa43ac232305e6fd6a620c0d6bdac42f1cb50ea96860f91b7",
+      "HotspotCount": 3,
+      "PendingCount": 3,
+      "AnalysisFiles": [
+        {
+          "File": "case039_cause_assessment.json",
+          "SHA256": "309adaeb98f77511381ea2557a1303846faf231e84089fe49dc308a833e4d336"
+        },
+        {
+          "File": "case039_design_review.json",
+          "SHA256": "51beeb38c38f03af68729d675f2121a29c2eec455c7cbcafcc22e591e50680d3"
+        },
+        {
+          "File": "case039_diagnosis.json",
+          "SHA256": "7de4a5d8e98044357031e11d0603a8d28d677a14e5e00eef0f2c0db09f32d01c"
+        },
+        {
+          "File": "case039_evidence_audit.json",
+          "SHA256": "1f788955c899efbb63194dbc4964cd7b0907e684f498130d0640f5492424f161"
+        },
+        {
+          "File": "case039_facts.json",
+          "SHA256": "85982d597155b89462350c288bb49aa39d90524d0e34b9ffedf11dbb29ef8b82"
+        },
+        {
+          "File": "case039_grouping_audit.json",
+          "SHA256": "7ed4af57cc8b9eda763661ec5bc84289a381976976710b0c4fe6b3f16adfb486"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "d0298daabb93c3dab6e1d94b276414bedc4e9daa98e718b1d29c5d21e40deeb6"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "33d819714dc58f6aa70569068773f3acea27a3e35e42a92c7e9e8f2eff8d7397"
+        },
+        {
+          "File": "case039_all_contact_events.geojson",
+          "SHA256": "e723e6db245cd7be2fe5d9d8000bbbcfceb1bb6282361637cef15b0efce942d4"
+        },
+        {
+          "File": "case039_crash_symbols.geojson",
+          "SHA256": "3064e6fa1040ebe25fed98b53322aafc04bf4cd3830493341462f52fa6308ad8"
+        },
+        {
+          "File": "case039_design_checks.geojson",
+          "SHA256": "f0c07749c9453f1d73df1fe589da6a36e2d9f5538c1de86d4681775b08db9b3a"
+        },
+        {
+          "File": "case039_directional_carriageways.geojson",
+          "SHA256": "02af1c5f3fd6b6396d5aaf5199525f8d93b9b9a8acb65c30fb86d08ac782729d"
+        },
+        {
+          "File": "case039_hotspots.geojson",
+          "SHA256": "f17879ad57bbe2f5fe3e49220a0097c78e9042cabc9fa30d330501d25be8de70"
+        },
+        {
+          "File": "case039_road_legs.geojson",
+          "SHA256": "67a6cb73a2fe94ee1e1d09aae85de8ebcad634fa363a9c31b95d3c0c9d66dc3c"
+        },
+        {
+          "File": "case039_secondary_contacts.geojson",
+          "SHA256": "1287146287b292aa93869125eca077d412510a438bde660851fb782f6b52e04f"
+        },
+        {
+          "File": "case039_symbol_geometries.geojson",
+          "SHA256": "450d7984ac33ff45b5d37994beac11d0ba1a82e51f9d5f7fde2ab65ebe72844c"
+        }
+      ]
+    },
+    {
+      "CaseID": "case043",
+      "IntersectionName": "長安西路・重慶北路一段",
+      "HTMLSHA256": "403bb564063e7fcf1ee8690d77b4c0193a0c5e9db4a619e87601192202dccdda",
+      "HotspotCount": 3,
+      "PendingCount": 3,
+      "AnalysisFiles": [
+        {
+          "File": "case043_cause_assessment.json",
+          "SHA256": "8db0cd3bd089dd4051d8474d16973ca80bd436a9d6f2815ca67131ddd291ff7c"
+        },
+        {
+          "File": "case043_design_review.json",
+          "SHA256": "30b0f258f3a39322df88cbce1b8fcd1506fc9edcae63b431a48c16e8ba1a7a4b"
+        },
+        {
+          "File": "case043_diagnosis.json",
+          "SHA256": "6cca15faf1bd3ec67e81512f3676d39c13230b4e3c7ae5aa19ab19ea5ec2fbb0"
+        },
+        {
+          "File": "case043_evidence_audit.json",
+          "SHA256": "d2f9007789a0a781378ae8d3257401c367e73aca610514855c2d792cc28788ab"
+        },
+        {
+          "File": "case043_facts.json",
+          "SHA256": "8b8a128477b5775482ce4e4b20dc3be020c9063e90538320adffbf7439bf2300"
+        },
+        {
+          "File": "case043_grouping_audit.json",
+          "SHA256": "5eaee699b3321bfc913a8892489df0b7c62adfdf7638e0a4e8fef0215b2154f9"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "ae078bf6162052900e5f91aa4cd3d54099fabac80b39c070adf25ea5fa336801"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "f46286d8e898b82d1fbf4f6886723f174f39a268a6530fcd5f3fb9686ac0dfc7"
+        },
+        {
+          "File": "case043_all_contact_events.geojson",
+          "SHA256": "87bb13424c74cc5b16b6e20d18f7609f37219f7646a71e633a54388e2ff27a08"
+        },
+        {
+          "File": "case043_crash_symbols.geojson",
+          "SHA256": "87bb13424c74cc5b16b6e20d18f7609f37219f7646a71e633a54388e2ff27a08"
+        },
+        {
+          "File": "case043_design_checks.geojson",
+          "SHA256": "b5d961176823ce1c18d8db92c9a106e22a113427f4f72ee3c6745cc651d3dbde"
+        },
+        {
+          "File": "case043_directional_carriageways.geojson",
+          "SHA256": "3a75900432f3ae41bd770b58b70b904af2283c5c484a5f17a582cb38f93147db"
+        },
+        {
+          "File": "case043_hotspots.geojson",
+          "SHA256": "b0aaae0e238832b266cf00dca62c631631f77dd53344d907f108f5b8f77fa9ea"
+        },
+        {
+          "File": "case043_road_legs.geojson",
+          "SHA256": "e8ac1f1566f9a91afedb7bcf2121f241d5c4c1e23c8b7690c42782311109fe54"
+        },
+        {
+          "File": "case043_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case043_symbol_geometries.geojson",
+          "SHA256": "1dae18c2b33b97bc6bc59cc6b4e66ceef6e31770d5c4464dcf56ea56cf276691"
+        }
+      ]
+    },
+    {
+      "CaseID": "case044",
+      "IntersectionName": "信義路五段・信義路四段・基隆路一段・基隆路二段",
+      "HTMLSHA256": "a777c9ab71be8b751d82cf9cfc70e8edfbbdd0c4182420c9a04959783c29a55f",
+      "HotspotCount": 3,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case044_cause_assessment.json",
+          "SHA256": "97315512258f3bf77f8459b4b45db3bd30f8be6407b07581db4fd119a5484eef"
+        },
+        {
+          "File": "case044_design_review.json",
+          "SHA256": "86d67e13e8fe82fc9fce526e3e68395b4d460dc12c4f6d9ba77e592c5f6fa4df"
+        },
+        {
+          "File": "case044_diagnosis.json",
+          "SHA256": "b5f5f5205fcdefac639e207dd4501fd7280569c2bbd6fde0ea96948574e1b4ff"
+        },
+        {
+          "File": "case044_evidence_audit.json",
+          "SHA256": "b0d09c3dece42e3b1312cabe882f4168363c175a508761693ca7568c6a1e2013"
+        },
+        {
+          "File": "case044_facts.json",
+          "SHA256": "061a09fe02f079d3db2278f432b58f7e52d898732ee7b2f24a0296175a44799e"
+        },
+        {
+          "File": "case044_grouping_audit.json",
+          "SHA256": "dbf116d2137a4eeb1b2a9135ea14797fc6d7b0d793412c28c57caad0b32e5b20"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "b0e3997755f3f50cba190396d673fa538cf53057ecf9dedb21347bdfafb6e386"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "166b76fa88effe1d77ad6d5261c388f78f9406fec5dc036f783db1288851727e"
+        },
+        {
+          "File": "case044_all_contact_events.geojson",
+          "SHA256": "7ae6963c7d24eac89f4eb3ae44f35707af27275989043a78c09ac52a7a95bd26"
+        },
+        {
+          "File": "case044_crash_symbols.geojson",
+          "SHA256": "2340aa132dcd8e4350936623f2659e6d59f16531d245fe71389fe679e5827d5d"
+        },
+        {
+          "File": "case044_design_checks.geojson",
+          "SHA256": "9b96128016295f8cc311eb033e6321f6928b91884a12d0f7994ed0b4cea191cc"
+        },
+        {
+          "File": "case044_directional_carriageways.geojson",
+          "SHA256": "8181a21a0aa5aa328b10b30fb4a384955440b2649aa4f8f2a996a29717fabcfd"
+        },
+        {
+          "File": "case044_hotspots.geojson",
+          "SHA256": "018d94d5aa2ff30d1f901006591f9e0a5fea02a312e9561ad3b31ea844e71d5f"
+        },
+        {
+          "File": "case044_road_legs.geojson",
+          "SHA256": "3c27a536b1078e9ce2f2ccd06b3c4d3147973c5f5a27fcf5a45bd316370fc3c9"
+        },
+        {
+          "File": "case044_secondary_contacts.geojson",
+          "SHA256": "2c09d19be6bce75af82513e2eeaa3673262785c60c003599c59eed16151fbf66"
+        },
+        {
+          "File": "case044_symbol_geometries.geojson",
+          "SHA256": "01a77d30f3be06bffb5b6a812682af80450ebbb4cb3f12cdf49dbc6df7a1cc35"
+        }
+      ]
+    },
+    {
+      "CaseID": "case045",
+      "IntersectionName": "南海路・重慶南路二段",
+      "HTMLSHA256": "b8b429720b4671e033f2aba1d19c59776ae6d292e74649b0bc94db08c995206e",
+      "HotspotCount": 2,
+      "PendingCount": 2,
+      "AnalysisFiles": [
+        {
+          "File": "case045_cause_assessment.json",
+          "SHA256": "b8b947236f21fb96eda5371f7a6b1bc12f4b41443650e0079108f851ab6909bb"
+        },
+        {
+          "File": "case045_design_review.json",
+          "SHA256": "85c88652e67747c88fe78f907f113c6b51c051b9b5eb15332e373e2464ed58d0"
+        },
+        {
+          "File": "case045_diagnosis.json",
+          "SHA256": "755094fbb57760d39e400960e1b3ec0f687794774bc4977341116657f2312178"
+        },
+        {
+          "File": "case045_evidence_audit.json",
+          "SHA256": "4716f97a4484feaf5833faeba2e31691bfc9f0240f0100da37e5bdb909b5879c"
+        },
+        {
+          "File": "case045_facts.json",
+          "SHA256": "11fd7eee9741b0684b1d100365fb05e4f2f2f02b2c65d18987a7744cd8a75f94"
+        },
+        {
+          "File": "case045_grouping_audit.json",
+          "SHA256": "3ce0632f6b3cd2919edc41dc208f03934f926050644dbb2075730375ea678dd2"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "edfa898372aef74f7728f34b49c6c6ea2c990fd020dff8a34b0df47043e667df"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "bf6abc1e2c160c71468529fac3fb21e724d420811df0b62a91369040f7463b97"
+        },
+        {
+          "File": "case045_all_contact_events.geojson",
+          "SHA256": "af0da8e7840e66eefd4059346230788c73edc4778bd69bbeb84580a51bd6e855"
+        },
+        {
+          "File": "case045_crash_symbols.geojson",
+          "SHA256": "dd5872768ceb789adfb2a08b99879b15a6b2b4fab0a742ec9654c6a6df356f90"
+        },
+        {
+          "File": "case045_design_checks.geojson",
+          "SHA256": "84d907cb5fef5a30436b9c7971909502498e34d8b7809c6dc81bd6aa4c26a7b0"
+        },
+        {
+          "File": "case045_directional_carriageways.geojson",
+          "SHA256": "5230af8c9922fa3e8b1c633e2486d5ab4d09ea51221d5dbe1f080478be86d249"
+        },
+        {
+          "File": "case045_hotspots.geojson",
+          "SHA256": "ac95079d0bba5636506b26f69364f3a293c87b0dbccc90e7b1e3fd182f102eef"
+        },
+        {
+          "File": "case045_road_legs.geojson",
+          "SHA256": "5a7c6e2a620149ac0e6bd00eace974ab43622aa9eb1861c32affcd48bee4bfe9"
+        },
+        {
+          "File": "case045_secondary_contacts.geojson",
+          "SHA256": "c451f545d2871e734a0fcd606e093928d568841a0a3f9fae9724d4aef3eac029"
+        },
+        {
+          "File": "case045_symbol_geometries.geojson",
+          "SHA256": "0d7688eff083d04b245038cc897333a285c255e16f4c4f65e6c5629f76b6fe9e"
+        }
+      ]
+    },
+    {
+      "CaseID": "case048",
+      "IntersectionName": "桂林路・康定路",
+      "HTMLSHA256": "4793d8a205c6f86c1a48110699aeabe02a18488782101e7a70b4e8ef986bc549",
+      "HotspotCount": 3,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case048_cause_assessment.json",
+          "SHA256": "8959a94996a8f1b63d7d58e94651486b20a10b8aef6382b608ae9db53941ecf4"
+        },
+        {
+          "File": "case048_design_review.json",
+          "SHA256": "c131ea2c959ec94be17a2ab262e11f04fba9a08c5055f80c15cd36f206043cff"
+        },
+        {
+          "File": "case048_diagnosis.json",
+          "SHA256": "219db87d54607165a7611b8e78277603c6cf600d63c21eef0decdec95a715488"
+        },
+        {
+          "File": "case048_evidence_audit.json",
+          "SHA256": "7964eae24c10b494a8862783132d9c0d4b0f677d02ddaf2a9148bc09129bb56f"
+        },
+        {
+          "File": "case048_facts.json",
+          "SHA256": "8efb992a6b98c101ea563d8571d753afa0fc8a932ae1c5d78ab7a51f9489b5d6"
+        },
+        {
+          "File": "case048_grouping_audit.json",
+          "SHA256": "7a94d816ba65c36da482241365531458ad1a8bc3017bb615ea9b41672cccc4ba"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "66c0691e822c2d8e1cf709c50c13a3174d73c57d9d92c2d4fde0226404fae3f2"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "916ab65c446b780006f0f390336155bcdab2c7f6eabbb4ced91dda989248db56"
+        },
+        {
+          "File": "case048_all_contact_events.geojson",
+          "SHA256": "b12f6ed9db0606e1e0ebc1feba08a64e47b18a6a450f806ea3c09971aa7bb11c"
+        },
+        {
+          "File": "case048_crash_symbols.geojson",
+          "SHA256": "b12f6ed9db0606e1e0ebc1feba08a64e47b18a6a450f806ea3c09971aa7bb11c"
+        },
+        {
+          "File": "case048_design_checks.geojson",
+          "SHA256": "9e992cd6a4574e34252bf54255662424019e3221c966e903c7d8e06747d1a0bb"
+        },
+        {
+          "File": "case048_directional_carriageways.geojson",
+          "SHA256": "828fe7580b7008ce431ac2d335883b0d4df1ca63d78979d2d24a268caa34466e"
+        },
+        {
+          "File": "case048_hotspots.geojson",
+          "SHA256": "e46676b180e4d06440ed666b030412d4f5b1de441f1736bdaaf47fb8ba03baab"
+        },
+        {
+          "File": "case048_road_legs.geojson",
+          "SHA256": "14800206d8805a00aac6eb0b33847c0e9c6603152936d097e5138360c7a8ca28"
+        },
+        {
+          "File": "case048_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case048_symbol_geometries.geojson",
+          "SHA256": "f3b5beee8548f93af0ff648eb7b3a97862cc805fa6acdf06984835ca4f51c881"
+        }
+      ]
+    },
+    {
+      "CaseID": "case049",
+      "IntersectionName": "基隆路二段・通化街171巷・嘉興街216巷",
+      "HTMLSHA256": "41a48e9bdc397b6cd82cd2f98e12ba325da51d94f7bc7129d45ec7d544a51352",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case049_cause_assessment.json",
+          "SHA256": "e43df170e790eb7130320b89efcbeac3ef4105a02a93f215593bbda3a89e480d"
+        },
+        {
+          "File": "case049_design_review.json",
+          "SHA256": "49dbcde2b56bcd8ad74ee1d6ea8a54baaf4244db9771b72a58543f073bc27f90"
+        },
+        {
+          "File": "case049_diagnosis.json",
+          "SHA256": "6547b5fdf3870bf2be4095c444f5a111a9e69cc3a64c7f2b645e3a231b5594e0"
+        },
+        {
+          "File": "case049_evidence_audit.json",
+          "SHA256": "d1dce0076e9bf3fef5b8d32722ae5fc73f2dd765de6b051372683eec0b594f9a"
+        },
+        {
+          "File": "case049_facts.json",
+          "SHA256": "24b826a31566b4153dae0b929fcad5e70d7115e6ca0740f3a8c2ab9f7f4156ae"
+        },
+        {
+          "File": "case049_grouping_audit.json",
+          "SHA256": "60875e6f6c00366a150dee38f1f5b69e2d0c5ff88a7295e763ef16a556c4a21a"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "a75196b85b751ada87c97bf0f9945fc6c6aca5b59a7621d09cc22b370d7aa936"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "d26f7e9326a2afd4717dd5bbb9b4b74dff5f683e41e6a063294bfb2f07ded9f6"
+        },
+        {
+          "File": "case049_all_contact_events.geojson",
+          "SHA256": "a1e8d78db53ed897908dd5770423e241fc88b3248453e3a2b851b1833c692d9c"
+        },
+        {
+          "File": "case049_crash_symbols.geojson",
+          "SHA256": "19fdd756e4928a24173af2cb318f72f4fd8d1ffb51b5d6595ecdc0c785a67cc6"
+        },
+        {
+          "File": "case049_design_checks.geojson",
+          "SHA256": "ea7dcdffba7227d8fc58b0205cdc8bfe5a91c5cfa33e75ac1e7cdbf948bf5cb5"
+        },
+        {
+          "File": "case049_directional_carriageways.geojson",
+          "SHA256": "10a2a0d9b787cb082722f90c7a37800eed6eab3e26a0fc5599d4cc6ec4078dea"
+        },
+        {
+          "File": "case049_hotspots.geojson",
+          "SHA256": "171a3034f6f6261bb0a17d1a2af7545931ac553922dd514d96c0ba106b0a07a2"
+        },
+        {
+          "File": "case049_road_legs.geojson",
+          "SHA256": "19348c4af9fff2fc7fb98801e5136b215e7389175063f823e1af5b723c0f72b9"
+        },
+        {
+          "File": "case049_secondary_contacts.geojson",
+          "SHA256": "e034e0c261d76e72de01b79f4ab8b019374266f0aa25968a740b08f85a695ec3"
+        },
+        {
+          "File": "case049_symbol_geometries.geojson",
+          "SHA256": "b64ee930ea15ae59b083a811fe4ed63629e2afdc8581ee5d5f6f54dca9b6e2bc"
+        }
+      ]
+    },
+    {
+      "CaseID": "case051",
+      "IntersectionName": "西寧北路・長安西路",
+      "HTMLSHA256": "f3db703191882f9a90739adbf08faf8f68417708cb5725f9aaaeae80c5d9252a",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case051_cause_assessment.json",
+          "SHA256": "8bd075cefb78bb1cf97a2e059da9e83d2430d355a912f94b85de504a7855681f"
+        },
+        {
+          "File": "case051_design_review.json",
+          "SHA256": "a50b698d270483ee14e8e644d9bef54a0b4d7f8feec588df9f08374ab25c6f4c"
+        },
+        {
+          "File": "case051_diagnosis.json",
+          "SHA256": "05cc912dde03613cf2ce1b795277944ec888420950ad3f1df4b7da0acae4b948"
+        },
+        {
+          "File": "case051_evidence_audit.json",
+          "SHA256": "0c65c84145e512a90ee358d9f5534a11549aebae00d96d52f80afff64e95e3b0"
+        },
+        {
+          "File": "case051_facts.json",
+          "SHA256": "42114fd4f273e4171932ba7ab2375cacf88cb32aa4d229be5a3c4dee1f84bd26"
+        },
+        {
+          "File": "case051_grouping_audit.json",
+          "SHA256": "a853390bd2fd581a93a145bb043f62be4b925bdb2dae99040c2239c12bf265c7"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "0fa2a382e0ef656562d7788af85722de1b160241f480c90cbc61620bd86a3b00"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "d4d98e334a757e282eaf98350ea9c6f948e840f761912d0e34e470d3037fdb99"
+        },
+        {
+          "File": "case051_all_contact_events.geojson",
+          "SHA256": "752a91de41b678b538a86d8ceb3b53710c5dd34b7cb2148dcb080703f75dd0e1"
+        },
+        {
+          "File": "case051_crash_symbols.geojson",
+          "SHA256": "eaba99c5555113c7099a90e98b2c6d6c260b486b6dc8c550cbaf24de70459438"
+        },
+        {
+          "File": "case051_design_checks.geojson",
+          "SHA256": "a90cd534afa332f808d878c4f7fec8d2c72dce8739dd498671ed3dae9a4509b0"
+        },
+        {
+          "File": "case051_directional_carriageways.geojson",
+          "SHA256": "9edde891c4ef90e744d410bd56f721ad36d6d97872a911e22a214988f99d8a49"
+        },
+        {
+          "File": "case051_hotspots.geojson",
+          "SHA256": "14ed068605a570641f8fb516cd77f7b4fafbcd79415422d465d271927e8b2a80"
+        },
+        {
+          "File": "case051_road_legs.geojson",
+          "SHA256": "8964167ca1fe7728a6c873ce9fd6f15b81abe1a27e5495dd40a2a2caf6cbffc2"
+        },
+        {
+          "File": "case051_secondary_contacts.geojson",
+          "SHA256": "34c1acd5a55524e553af7261c59b59923949fded997c4e6efe95d8e4ebe7cbf9"
+        },
+        {
+          "File": "case051_symbol_geometries.geojson",
+          "SHA256": "b4e5351f9480b643090321e78947f466b33f0ebdc7ff119a42f4a2998b069f9f"
+        }
+      ]
+    },
+    {
+      "CaseID": "case052",
+      "IntersectionName": "林森北路・南京東路一段",
+      "HTMLSHA256": "76d196e1064e027594b29ef4c8b3acb62d1cfdc52d5f075a562681d73d077eb4",
+      "HotspotCount": 0,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case052_cause_assessment.json",
+          "SHA256": "ca1145e2f0fc9b3fcb28ffff9e9714b40334994a72fab2079bfebdabfde3be8e"
+        },
+        {
+          "File": "case052_design_review.json",
+          "SHA256": "0ca1c0991942bd0778aa5c4f423676afa32f1e3ee89eb3aa914fc972ee0b8899"
+        },
+        {
+          "File": "case052_diagnosis.json",
+          "SHA256": "679e2d2322a70eb024628721ff495efa082731770b86af35438fc70fc31fd8bb"
+        },
+        {
+          "File": "case052_evidence_audit.json",
+          "SHA256": "07022e5a141896c08acf9c9edf9e1bdb936714396c1997a14791e63965a70520"
+        },
+        {
+          "File": "case052_facts.json",
+          "SHA256": "8820d194d60a7bc8392a89d6a8dd0fd86a4d34f98b7d5c67810a75cfaeaccc0d"
+        },
+        {
+          "File": "case052_grouping_audit.json",
+          "SHA256": "af6a0315d77f9c47cdc06a3b6d2d2d2edafa7afff45168a048223f73e9956125"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "d0360527252b893741ca59d220a6bd18cfd880ca265bd4002ca1c14f8877c7e8"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "14a0e1e9a97f2045a7b34ccd16c0f2b63564657ab8ddae85ec820f891f613b15"
+        },
+        {
+          "File": "case052_all_contact_events.geojson",
+          "SHA256": "0b33a4a72034529536acb4ecfd406bcb73d4ebc937511ccf06e572d40abb7bfb"
+        },
+        {
+          "File": "case052_crash_symbols.geojson",
+          "SHA256": "0b33a4a72034529536acb4ecfd406bcb73d4ebc937511ccf06e572d40abb7bfb"
+        },
+        {
+          "File": "case052_design_checks.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case052_directional_carriageways.geojson",
+          "SHA256": "64efa2e2e78a0eb6bdd05afd844f52bbea4d8e78e809c7320d2778b5e0865fdb"
+        },
+        {
+          "File": "case052_hotspots.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case052_road_legs.geojson",
+          "SHA256": "f8fd21a6b877656ea8fdb77d5497cbc7ffe3df31e9f7da3643ad265be5848804"
+        },
+        {
+          "File": "case052_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case052_symbol_geometries.geojson",
+          "SHA256": "c9678e1f428a7ef90175f66b13ef434c74d55bfdfa7bd2dd886e5188b870b57c"
+        }
+      ]
+    },
+    {
+      "CaseID": "case053",
+      "IntersectionName": "長安西路・塔城街",
+      "HTMLSHA256": "ce2d73b78272dfe5ed3943fae6afe3a5614f83ea83f9b4d30a21ecb6d860c57c",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case053_cause_assessment.json",
+          "SHA256": "7422dcd81720e3007c7e9340a404d7bcd2639aed2c4174a5d073c339634e5775"
+        },
+        {
+          "File": "case053_design_review.json",
+          "SHA256": "206d404c13333007322ce7a61e01f5e07e7ed7144f369dc4051ec3ae05b634f1"
+        },
+        {
+          "File": "case053_diagnosis.json",
+          "SHA256": "29b5eef7da9d444b3d970f33f5e561eff63efd9be70b99607a23e2a9c62de770"
+        },
+        {
+          "File": "case053_evidence_audit.json",
+          "SHA256": "3d400f6063b6286d09b0f5af05384fa648f27372de9a406db0ba5d983b7a88d6"
+        },
+        {
+          "File": "case053_facts.json",
+          "SHA256": "b4ad9834f7e1ee5e795493cae4befdf6026039bd24915d2069eff3d1b3e8c750"
+        },
+        {
+          "File": "case053_grouping_audit.json",
+          "SHA256": "ef49a6d6b59e58b79f2bd20916c4a3628acc336c0a78b3fb900382246c90e9cb"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "c01082b88d45e13126f2f3befeb627d1f4a2c53d2a203ac737a5a914a7e487ef"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "aa63718fad87b53120048197d0109bbf727adee90b8ce849da6369b8cdd124f4"
+        },
+        {
+          "File": "case053_all_contact_events.geojson",
+          "SHA256": "e5e501253211faf1f26f29ba3e28a10cde7997268df66ba70fe48b3d2544ad69"
+        },
+        {
+          "File": "case053_crash_symbols.geojson",
+          "SHA256": "e5e501253211faf1f26f29ba3e28a10cde7997268df66ba70fe48b3d2544ad69"
+        },
+        {
+          "File": "case053_design_checks.geojson",
+          "SHA256": "c04518e79d59ae1be1d24b2699b326e5dd4a3e7c508008a6f43d5ccf81877dde"
+        },
+        {
+          "File": "case053_directional_carriageways.geojson",
+          "SHA256": "7324fee80528d11d421c9a66ba78acfde8a86849deac5843d6e373115b6c9464"
+        },
+        {
+          "File": "case053_hotspots.geojson",
+          "SHA256": "05a48b49ca8d05ec8323387593245c7aadf2d4401dfeeaa05e07f972d89d644b"
+        },
+        {
+          "File": "case053_road_legs.geojson",
+          "SHA256": "b892567b8be1aa55453203b09c2303c4a0a520c50cb5f66e744e87637b370b4d"
+        },
+        {
+          "File": "case053_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case053_symbol_geometries.geojson",
+          "SHA256": "3ba7208d12acb2955cde4c80419826fc8ac4ad6ecf37a94f9823af7fe6498f9e"
+        }
+      ]
+    },
+    {
+      "CaseID": "case054",
+      "IntersectionName": "重慶南路二段・重慶南路三段・寧波西街",
+      "HTMLSHA256": "6d70b46366633e0a494e6bed2e24a794129c404660843e462874a5109cc79260",
+      "HotspotCount": 2,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case054_cause_assessment.json",
+          "SHA256": "e104411c45c42f7d859f5906d0a3a9ac797ddc52a66b1a922a1a82bb29331dfd"
+        },
+        {
+          "File": "case054_design_review.json",
+          "SHA256": "790c9aa3ab494afff596c11260c794a06a86d7aa0db760c9cab0dcb70b6e5351"
+        },
+        {
+          "File": "case054_diagnosis.json",
+          "SHA256": "7e83149fd00859116dcacabccba099c4c35d652cc5d35f8ad7ac248fb6be04bf"
+        },
+        {
+          "File": "case054_evidence_audit.json",
+          "SHA256": "f23e7fd908499d810fdd49a5780322bf14d6622a6b737902af3b1bb3c2d46cac"
+        },
+        {
+          "File": "case054_facts.json",
+          "SHA256": "10fbc3f4f76945f84519bc50dd613b0760d4f242d019b020a6958d8b7479e1da"
+        },
+        {
+          "File": "case054_grouping_audit.json",
+          "SHA256": "0a470db3214a962cd0f2a6226f47000d6a2b68b22257e2d61740e7cd70b2a84a"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "1e6e3616827e93b010ed7e12aaddc0e3a8d78734030f36622f9d43be616178ae"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "d6b1a08b226c0e9007b51b2215724f9f6c751c5ddd7e1304d9ad8d09cbf9398f"
+        },
+        {
+          "File": "case054_all_contact_events.geojson",
+          "SHA256": "0e5a2f07fca8d20e45f725dcae0329b5d9dfc7e59a62e5cfa959ca00356c55d8"
+        },
+        {
+          "File": "case054_crash_symbols.geojson",
+          "SHA256": "da51c35ee0e4ffc031516d49b48ef4cb0344f822bff102b3fb22b7b19093cca5"
+        },
+        {
+          "File": "case054_design_checks.geojson",
+          "SHA256": "9aaf23f282e0d9775d2eeeace1610be970f22d685224cb77e906e2257f712a70"
+        },
+        {
+          "File": "case054_directional_carriageways.geojson",
+          "SHA256": "5d08377774fad1b72c1a61e2a44c6d72110e3ba5df698aef1b01d051218d26c2"
+        },
+        {
+          "File": "case054_hotspots.geojson",
+          "SHA256": "33ea87845f915dcb9c1628b257f37c635dca567ab81aa605818a4555c525db91"
+        },
+        {
+          "File": "case054_road_legs.geojson",
+          "SHA256": "2fec52516195d024f1d6311f3b10985eabbbb5ff2495a39dc4240a5e19bd9cdc"
+        },
+        {
+          "File": "case054_secondary_contacts.geojson",
+          "SHA256": "de192c73dfd8c718fdb4d885f0d80b5285c984cbbd1a014ba771f6c576e20bbc"
+        },
+        {
+          "File": "case054_symbol_geometries.geojson",
+          "SHA256": "8501d0de726cdc57373c8c0388f2b7a691f7280b511131582b03b8b2eba959bd"
+        }
+      ]
+    },
+    {
+      "CaseID": "case055",
+      "IntersectionName": "環河南路二段・環河南路二段175巷・環河南路二段250巷",
+      "HTMLSHA256": "90058ff7fe9f0c5413b94b8810334fe4e95a87ef587d2faa88d781447c56c4c8",
+      "HotspotCount": 3,
+      "PendingCount": 3,
+      "AnalysisFiles": [
+        {
+          "File": "case055_cause_assessment.json",
+          "SHA256": "f26b4861cbec07d70eccc378f27d96d4c93c769fde82f643a5dcae551610e2bf"
+        },
+        {
+          "File": "case055_design_review.json",
+          "SHA256": "95dee6e9ef33c56d5fdc8d497bb69ce159dea6c2239897bac19cdfcf38d85e41"
+        },
+        {
+          "File": "case055_diagnosis.json",
+          "SHA256": "0836233bf99d65bc55d108dee6f131c7bf18ff42ff3d2da0ff93fb25b4086aed"
+        },
+        {
+          "File": "case055_evidence_audit.json",
+          "SHA256": "452b1abc122659b47fb3856a0a73ac662d3344b39a9186e2048d66dcdf01d5e0"
+        },
+        {
+          "File": "case055_facts.json",
+          "SHA256": "5890fa6cefd8c92bf16a98d96ebbfe05aaf71d6124ece5702710d7d9c7762940"
+        },
+        {
+          "File": "case055_grouping_audit.json",
+          "SHA256": "197b66c424055eeac62e2ad1f9f8fd44d847e817935ee4d02e5ee679296cc56e"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "10d27f79bc2e58de9bf712a108b48eb2672fadd4d66064f2d8f1b1827f04b025"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "c9dd75892828c7e9d899b0dbb8b1d6caeacb1f9708e888e7b8480ba18428c2c3"
+        },
+        {
+          "File": "case055_all_contact_events.geojson",
+          "SHA256": "6fe490c4966da66b0b508d6ffdc6677512fb0955d6f7f037d4b2bd681b307465"
+        },
+        {
+          "File": "case055_crash_symbols.geojson",
+          "SHA256": "6fe490c4966da66b0b508d6ffdc6677512fb0955d6f7f037d4b2bd681b307465"
+        },
+        {
+          "File": "case055_design_checks.geojson",
+          "SHA256": "0e9aa458b40f4610c8773038b405ee1dddc012372ca014dabd472f9c2b5cc866"
+        },
+        {
+          "File": "case055_directional_carriageways.geojson",
+          "SHA256": "69542e2e669850244c26b31a9a12b964148f904e587a3c63b13dc1a86e8c3276"
+        },
+        {
+          "File": "case055_hotspots.geojson",
+          "SHA256": "798f1b5cee10a71f6bd49c78a8bff2c20f0dae3dcd8d9d669d53216dc691deb1"
+        },
+        {
+          "File": "case055_road_legs.geojson",
+          "SHA256": "4d25535953bc638d5d6408ea4274fd8ee0dd4231fc747b44dd753dd2f857bc59"
+        },
+        {
+          "File": "case055_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case055_symbol_geometries.geojson",
+          "SHA256": "18d48e7dc2759d939b8497a31f1b0f72949671e02cee38d7085157bd197b6f83"
+        }
+      ]
+    },
+    {
+      "CaseID": "case057",
+      "IntersectionName": "南京東路五段・南京東路五段250巷・南京東路五段291巷",
+      "HTMLSHA256": "f0a203ecaf980ba81f2fe5fea0f62cee500d48f2fe617b7f9bc3fe0d1edb5f93",
+      "HotspotCount": 1,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case057_cause_assessment.json",
+          "SHA256": "851ad273b4ee2cb276b8b2f0a5d1d367e1f6ef0d7bc5d15fdd29cf5a8cc26ad6"
+        },
+        {
+          "File": "case057_design_review.json",
+          "SHA256": "5892c8629b3990a63610b4344db8603595a61ccdbbf5def66c1f7ffe289e5a21"
+        },
+        {
+          "File": "case057_diagnosis.json",
+          "SHA256": "5bab5144507113b42953b56470729adeb1d2abb98ca62a6a1c323791ebe1dc30"
+        },
+        {
+          "File": "case057_evidence_audit.json",
+          "SHA256": "b457f1a345e74835e325165297c426a5b0f0d31acbf091a7e05dd2b9a6e50e5a"
+        },
+        {
+          "File": "case057_facts.json",
+          "SHA256": "383b5f89d42eaf0ae7913ed72d7633c2c42bd9ed6b057d725aa17585f69d4ca2"
+        },
+        {
+          "File": "case057_grouping_audit.json",
+          "SHA256": "0e8a56dd0e209a31ed29853911f0e33919c6bb25a1b637ad06c82377648660f7"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "af79c1c6222b8c189ad424be2d670c4741e789357e8c01e740c96fab1442a232"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "6eb7d63f3775fd68f35efbd9add9a4b98e71c07a025f988e5a446528ce09e3a4"
+        },
+        {
+          "File": "case057_all_contact_events.geojson",
+          "SHA256": "766bc79495467a99a51ee045cbab6dcfd11c67d9bcd100902c38cc65d6e03bcf"
+        },
+        {
+          "File": "case057_crash_symbols.geojson",
+          "SHA256": "86c0cd9dfdac9d9b35a1487ca3ce11b27ae2bda2b0b0540c66bf2c88cba2e3d0"
+        },
+        {
+          "File": "case057_design_checks.geojson",
+          "SHA256": "faec41c08fb1209462b92e7972416e793c84de5ed44b9455f0cacff3ba9a4e89"
+        },
+        {
+          "File": "case057_directional_carriageways.geojson",
+          "SHA256": "dc05987df648c7eac84c5870764a3ec646c7f0b61780df6f7caf82b8f97e3616"
+        },
+        {
+          "File": "case057_hotspots.geojson",
+          "SHA256": "baeadc2140b92223ccf192874f62bfdc3a12c7808469d47e28233068c662bf56"
+        },
+        {
+          "File": "case057_road_legs.geojson",
+          "SHA256": "77c8d28d49a2df7948f36bc184fac55d2b550e07b044908e82f3a2bf7ac249e8"
+        },
+        {
+          "File": "case057_secondary_contacts.geojson",
+          "SHA256": "7c424949455062e77b456328bf29fcd102b79389e74f3fc38821edb83d643292"
+        },
+        {
+          "File": "case057_symbol_geometries.geojson",
+          "SHA256": "29b17b52d27249b80a395434e3dac04f6da0b94cf83a694e37ab8c059acfbd63"
+        }
+      ]
+    },
+    {
+      "CaseID": "case058",
+      "IntersectionName": "信義路二段・信義路三段・新生南路一段・新生南路二段",
+      "HTMLSHA256": "93af2aa418f161ec65d73891a4cdbd6ee4347719eb21fb43289e1e0814eda7ac",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case058_cause_assessment.json",
+          "SHA256": "e1de48640a2e1233b949ff8612ec6cd677c7cd82edf63e3a2bb6cd292e36f9d2"
+        },
+        {
+          "File": "case058_design_review.json",
+          "SHA256": "6ab7928e228b05c092e89b62b6c709fc231e938311948d740b0324120c1b8131"
+        },
+        {
+          "File": "case058_diagnosis.json",
+          "SHA256": "47fac07389f512af881d00ee49ba1866277cb88e10c9c0c6347a3c41bb5990cd"
+        },
+        {
+          "File": "case058_evidence_audit.json",
+          "SHA256": "d70f4dd7be1dbc6b82c639bfa943ca5458fe136b812da5f3fc852e3bd2497bb3"
+        },
+        {
+          "File": "case058_facts.json",
+          "SHA256": "9e9cd0f6c5a5da155bc2c666f4cfe68095759aa2bf244301cb5d732a4482277e"
+        },
+        {
+          "File": "case058_grouping_audit.json",
+          "SHA256": "d6b41156c0bc3a30a9fb07568512959b8dfdd11ed3027984ab5259fa83c1f981"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "ff22928b59b764eaaf8558c6b9a900bf7760ffe33b08b4412b4f8efa3e03879b"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "cf3f9e2d765f6bc1b81df7cb34ca4c4717d870d0232d5ec192829c94d2a6d5ec"
+        },
+        {
+          "File": "case058_all_contact_events.geojson",
+          "SHA256": "0f982371f15722bec658849d1be754fc2953e0ba4de23aefa34a4453540c9f76"
+        },
+        {
+          "File": "case058_crash_symbols.geojson",
+          "SHA256": "0f982371f15722bec658849d1be754fc2953e0ba4de23aefa34a4453540c9f76"
+        },
+        {
+          "File": "case058_design_checks.geojson",
+          "SHA256": "e092762d4bf987b7eb9f9b32844d3bb0a36297ac9abca66e4865f02ee1ab4362"
+        },
+        {
+          "File": "case058_directional_carriageways.geojson",
+          "SHA256": "0149a2695eee1ba1cd67e92d783f82af4d8d25e5f07157d8855acc4a1648c9c1"
+        },
+        {
+          "File": "case058_hotspots.geojson",
+          "SHA256": "cfb9c7edb4acb242a5ed22f910d72a9045333efe9ee831db88fbb5a5567e3e71"
+        },
+        {
+          "File": "case058_road_legs.geojson",
+          "SHA256": "734242e5ee0813e4ae2aee538adbb958ea8097951fd585d3904cc5377aa44824"
+        },
+        {
+          "File": "case058_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case058_symbol_geometries.geojson",
+          "SHA256": "7bea4164dd17172dd1e3a6af926849be47d9f4f473ecd9bed3b20a1980d26258"
+        }
+      ]
+    },
+    {
+      "CaseID": "case059",
+      "IntersectionName": "承德路一段・承德路二段・南京西路",
+      "HTMLSHA256": "3929dc5c3e597be92750488cc604f2a7a26e1e4075e3bc66cc4fb86414e72735",
+      "HotspotCount": 1,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case059_cause_assessment.json",
+          "SHA256": "be23799a7542331c76638bfaf0f4a1cb53d40a7af3b2fccbf67426d043956156"
+        },
+        {
+          "File": "case059_design_review.json",
+          "SHA256": "9d08f58d2c2a5394c217943eb7bb117d2abd23ee99869979c59a4feaa92bfa04"
+        },
+        {
+          "File": "case059_diagnosis.json",
+          "SHA256": "47fe9c3999f2238f1f4794f831cc0673b1c9f8b8c07adeefa8b5e33dd26109d7"
+        },
+        {
+          "File": "case059_evidence_audit.json",
+          "SHA256": "bd6aa06619694f1aff7abdf7fa1280c48c27b59b4f556a54fcb0493e3741c271"
+        },
+        {
+          "File": "case059_facts.json",
+          "SHA256": "b873c1ba6c002e007052a99e0fd0cd5279ef756d2e6020aca7b8f1ec4386ce68"
+        },
+        {
+          "File": "case059_grouping_audit.json",
+          "SHA256": "afd402f4ad56014b84c4a5fd1b37589245b99e468a11238679719c1057b7566b"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "4a1cd5f76be32e586c760a80655d05e98579a000c3a46dff3ff74ac5810c5dc9"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "64a5ba2024c4821e2ae05c5b746fb6dc7f95d9d9c92206c4d34ad267664628a8"
+        },
+        {
+          "File": "case059_all_contact_events.geojson",
+          "SHA256": "d6ccd4ac7af0c3ab02b5f28ec1cd24b6ba096b0a1d6237ccdd86e43610331008"
+        },
+        {
+          "File": "case059_crash_symbols.geojson",
+          "SHA256": "8697c0da1fa57d20234f55fc8e564edd164f63b36f0a0fe8643c07489c5e0c93"
+        },
+        {
+          "File": "case059_design_checks.geojson",
+          "SHA256": "f01dc255d142981b9a513e5a8999f81ffd3caf9eb51249fa35d527c074718427"
+        },
+        {
+          "File": "case059_directional_carriageways.geojson",
+          "SHA256": "8181004042641f6771a1be32eace154778cab77c8ee7513237695b5902c1b9ca"
+        },
+        {
+          "File": "case059_hotspots.geojson",
+          "SHA256": "30972b18236c8d5123b69dfb5943ba1c95b15b95717eca482b00a37eaaf2d321"
+        },
+        {
+          "File": "case059_road_legs.geojson",
+          "SHA256": "ce7604183e2dda62beecd45cdc79b9eb18511d10fb4121a4facca8e6fe1c182e"
+        },
+        {
+          "File": "case059_secondary_contacts.geojson",
+          "SHA256": "60704c0d0f22f84bd87ab7cdbd44d0a2c9a28a822947364bf20ef60e2c964b00"
+        },
+        {
+          "File": "case059_symbol_geometries.geojson",
+          "SHA256": "5bb5474a081970722f29046fc824b1d0153384d4cba0eca94871f7815cca4dd1"
+        }
+      ]
+    },
+    {
+      "CaseID": "case060",
+      "IntersectionName": "忠孝東路二段・忠孝東路三段・新生南路一段",
+      "HTMLSHA256": "ebbaefc466833bd99c30d079414624b2ed367aec0badb94cacbf308d203cd1b4",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case060_cause_assessment.json",
+          "SHA256": "f0c58039c0006e73fa7ae1e44baa75446ed68fe07a41bb488628bf89d12e7b3a"
+        },
+        {
+          "File": "case060_design_review.json",
+          "SHA256": "ee11b0aa00040060d832f2aa12a1f9d29131b6a8031541fcf44fa8c4981e035e"
+        },
+        {
+          "File": "case060_diagnosis.json",
+          "SHA256": "2b95d426a2db3872292702264913ab5b23d67f52555bbfcb4f12dbfd7a51c034"
+        },
+        {
+          "File": "case060_evidence_audit.json",
+          "SHA256": "dd4bcf90a4db9b91b02cdb97f948c8ff7b6f42642d93ecbee9f1066f5b86e946"
+        },
+        {
+          "File": "case060_facts.json",
+          "SHA256": "65058f9b9b73540d8f73efd8f7bbcb6e7c8a86b944bb62a1b32d7da277871eeb"
+        },
+        {
+          "File": "case060_grouping_audit.json",
+          "SHA256": "72f63757cd1fd50eefeea3c08d746a45167f920b2a20dec2f38bc9d4c4241fa9"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "3dbc07ba5ac8065913a92083484199f57577907481d82a52e12f495f72866cbc"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "fc4d14ad0195390f7e107cd46610d0b1d98ed1d60c4990e5f4f6459914d869c1"
+        },
+        {
+          "File": "case060_all_contact_events.geojson",
+          "SHA256": "9656bb2d4bccb31e9e4c4be0ca798f5459c2345584a1c027a4fe6a636674a3ed"
+        },
+        {
+          "File": "case060_crash_symbols.geojson",
+          "SHA256": "c6cd63fbb170d6600f3a530036c7b4d3971eeea4201a020812eef4a553df869c"
+        },
+        {
+          "File": "case060_design_checks.geojson",
+          "SHA256": "565f595b14afae64ba18d7a19dde5ce0918199d31afd9294905a7c64483feda6"
+        },
+        {
+          "File": "case060_directional_carriageways.geojson",
+          "SHA256": "f46a896b85590dc23e9ff932c5e2db7db0ba4d63184c58d0f38cbd8087444e89"
+        },
+        {
+          "File": "case060_hotspots.geojson",
+          "SHA256": "cd491ee8440ccc4a82b76598a7d68d415b7b9fe262f1cbd7f7b762ea81feb802"
+        },
+        {
+          "File": "case060_road_legs.geojson",
+          "SHA256": "56cc17b8c69c4bee80e1b9cb1874f163848f945f28e91e14213f5a2b8e95621e"
+        },
+        {
+          "File": "case060_secondary_contacts.geojson",
+          "SHA256": "aa83edcbaa56314f5d06fb63bf954f9b265990653879d88b1d5ec3eaa655047c"
+        },
+        {
+          "File": "case060_symbol_geometries.geojson",
+          "SHA256": "58642e26570c7cabfc9d45b75d85b7297a4f1c9b6feebdd494b1251fb8d37ce2"
+        }
+      ]
+    },
+    {
+      "CaseID": "case061",
+      "IntersectionName": "光復南路・忠孝東路四段",
+      "HTMLSHA256": "d663e02b938383d021b8acc7c5dea9ec2e432befce59fd7ff9d40a1d2a388915",
+      "HotspotCount": 0,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case061_cause_assessment.json",
+          "SHA256": "478ba83b136c82e9e1fc492946e3636958cd2f50b9e1744e7e58d64797be0fc8"
+        },
+        {
+          "File": "case061_design_review.json",
+          "SHA256": "90692214f5758240b4c81f0fc96ad5f4fc76ee5406e68e2742611d70797f5fe9"
+        },
+        {
+          "File": "case061_diagnosis.json",
+          "SHA256": "b13c79a4f8cc75617d10eadaca2fc72cc6d210c1c4e6d71a2a8dfb41aabd051f"
+        },
+        {
+          "File": "case061_evidence_audit.json",
+          "SHA256": "5c6b382db37b8fd15671c1fd179f209386764f18d7066bd9f43f4e83a07cbd0b"
+        },
+        {
+          "File": "case061_facts.json",
+          "SHA256": "8ca2fb466413a1774e69a07d9ebab533f2609edd762a80ae281a7b1231f91dd2"
+        },
+        {
+          "File": "case061_grouping_audit.json",
+          "SHA256": "f4f735bd664e1962558290d8f0ab0af6ca121f237ff8157904b7c9e7fbb81e36"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "dcb2a844203f8bbdc67ee3167a9f481671689542e87c1c91c0bf5bf4d3ffb9c3"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "a8e23208c99d1894cbfa9e002d10cf95e1cb3fa6f7786c890dcb26bff6013656"
+        },
+        {
+          "File": "case061_all_contact_events.geojson",
+          "SHA256": "5e67af4ddd2b23bd55160b83e50e18bacfa6bde769a8fff1f3fea50011f3ffd4"
+        },
+        {
+          "File": "case061_crash_symbols.geojson",
+          "SHA256": "5e67af4ddd2b23bd55160b83e50e18bacfa6bde769a8fff1f3fea50011f3ffd4"
+        },
+        {
+          "File": "case061_design_checks.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case061_directional_carriageways.geojson",
+          "SHA256": "cd2a4064941d5d8742e7ab83b7b91271239f6b41ada05b1da20cd6427bff3bc1"
+        },
+        {
+          "File": "case061_hotspots.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case061_road_legs.geojson",
+          "SHA256": "7c5c91472a0a50b59e0fe4c5770b4c9fc82a1b3d2bccecdabad5c1a733bb4467"
+        },
+        {
+          "File": "case061_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case061_symbol_geometries.geojson",
+          "SHA256": "1eea47811780db60dd093287edd24193b1fb8a4c750d981272b739325195ca86"
+        }
+      ]
+    },
+    {
+      "CaseID": "case063",
+      "IntersectionName": "南港路一段・研究院路一段・經貿二路",
+      "HTMLSHA256": "e0bdf0ed47e4588c6348f194a71ce3fea03001b0e35088e50171abe9e51cd800",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case063_cause_assessment.json",
+          "SHA256": "79631eed3da65ff1c12f40265bdb29a976fe91e00cc7766cdaa27fd95fdcea25"
+        },
+        {
+          "File": "case063_design_review.json",
+          "SHA256": "cb5a098ff56b0dfe1919c8e6704f99b2884bf2207fc17d30fb4991675d941bb7"
+        },
+        {
+          "File": "case063_diagnosis.json",
+          "SHA256": "4b11bc4f32100c9ae00f71f00b5940d388f743e395d1e55a9d975cb7b54f3bd0"
+        },
+        {
+          "File": "case063_evidence_audit.json",
+          "SHA256": "27aa329b259b64cafb69e0e25e3adcf19884f25ec7e88586da44aa0ac084a594"
+        },
+        {
+          "File": "case063_facts.json",
+          "SHA256": "610c893a0d481d5d67c82aeafdf124a36c9c863b5f44447921675e63c37431e5"
+        },
+        {
+          "File": "case063_grouping_audit.json",
+          "SHA256": "d2fc23e329cd7b5c66aa475ad8109b6a18b7a311a08d85822f86904064e72645"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "2592a71115c6bc227d921846ffbdd3e301df48c1ce468a45b5b91f4030c661c3"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "0bc66ba2e968aa6c4ad2da784b9950d97c307abff7be2354c86eacfb118dad62"
+        },
+        {
+          "File": "case063_all_contact_events.geojson",
+          "SHA256": "d1f8ecdf6bb5de2bf811eaabfafd1a9a3d2619245a1db216c71bff7cea92596c"
+        },
+        {
+          "File": "case063_crash_symbols.geojson",
+          "SHA256": "5382a9495eb22c76166cd5ba9dea6ddac63a5c98d7115f3a01a21f8b113116db"
+        },
+        {
+          "File": "case063_design_checks.geojson",
+          "SHA256": "4ab641b7c37547bac235a441b6163cc8d201014d206d5ccff5a17a4984b5e314"
+        },
+        {
+          "File": "case063_directional_carriageways.geojson",
+          "SHA256": "ff1665a314c59ac29657d7d66ce49a10598d580f8685e7c33e4dc854d7f1561c"
+        },
+        {
+          "File": "case063_hotspots.geojson",
+          "SHA256": "6ef0416787bcdcce44cdb45606a833916faf38ecfaab8612c6886fd05a2d5a94"
+        },
+        {
+          "File": "case063_road_legs.geojson",
+          "SHA256": "40607ea31b7e66344adbac01c498347217480a7bdba890fcf7818192c33cdc4d"
+        },
+        {
+          "File": "case063_secondary_contacts.geojson",
+          "SHA256": "2a2a3303ba282a614298b1cc7391ea9d237caf31c286b2bb00b33642df1b5229"
+        },
+        {
+          "File": "case063_symbol_geometries.geojson",
+          "SHA256": "e3239a90f714913d1bba3c8e82bc27d7387efad85c869d1a01060c9c6ed89e7d"
+        }
+      ]
+    },
+    {
+      "CaseID": "case064",
+      "IntersectionName": "仁愛路二段・金山南路一段",
+      "HTMLSHA256": "07e5a963bcee516e99714e00533e137a3728c1a4aa0e0337044636bbe2469d70",
+      "HotspotCount": 1,
+      "PendingCount": 1,
+      "AnalysisFiles": [
+        {
+          "File": "case064_cause_assessment.json",
+          "SHA256": "594ae4f68385654fcacf1cb64924f2b267e5f81a3ef1ace04e1522413d7d9ac0"
+        },
+        {
+          "File": "case064_design_review.json",
+          "SHA256": "135fa929cc8c032df01588e11da5690b68d8289f6d4a206eeb7042bf0a159223"
+        },
+        {
+          "File": "case064_diagnosis.json",
+          "SHA256": "4817e0452f28471cd74ec81aa095812d7530c3aba7ea7b2e24e935bec52724a4"
+        },
+        {
+          "File": "case064_evidence_audit.json",
+          "SHA256": "14661dee9953de56bdab039451fa16d125ba8125a78e5558fed659da1532893a"
+        },
+        {
+          "File": "case064_facts.json",
+          "SHA256": "c6689cd07d32027499dd4eba5245abe137c110cde6ebeb141ab3e8ae6ee1868c"
+        },
+        {
+          "File": "case064_grouping_audit.json",
+          "SHA256": "89a4e1aa244b7bc2e39947de77da956967c6aa3c26b7aa4667786bddc7b48b75"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "0b6ddbd37bc539e0c71d8c3c884a305730ef7710ad33d8ca73bdb13888fd4bff"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "245a5aec072a9fe1e7aef642fe8baeca889e017cc133666ea46bf0ae3932e7cb"
+        },
+        {
+          "File": "case064_all_contact_events.geojson",
+          "SHA256": "b31935ad5bd4a34559ca64bc72a9d6d6c0a50a540f1e8132db4caedd5d40e504"
+        },
+        {
+          "File": "case064_crash_symbols.geojson",
+          "SHA256": "b31935ad5bd4a34559ca64bc72a9d6d6c0a50a540f1e8132db4caedd5d40e504"
+        },
+        {
+          "File": "case064_design_checks.geojson",
+          "SHA256": "f509162c5755f06823bb4dca2f74ddacbf1b427097a9fe967bc0d803b26e2199"
+        },
+        {
+          "File": "case064_directional_carriageways.geojson",
+          "SHA256": "8c89dc040683a60be59d516ad1f999bf7676866b7b46543e1bda0963290b0c5a"
+        },
+        {
+          "File": "case064_hotspots.geojson",
+          "SHA256": "53133a4d8b76b9a24751d74ddf1905961dabd3b9f9dca0a87fb01bb81e79e833"
+        },
+        {
+          "File": "case064_road_legs.geojson",
+          "SHA256": "9132e32c1098c55034a3883c97c9c2d317edf79aaa0da8095752707acc280a08"
+        },
+        {
+          "File": "case064_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case064_symbol_geometries.geojson",
+          "SHA256": "82eefc52aa00511b624a1aa6a4acb2e73c45c3e1aaf5a30564261f3c8bda5eda"
+        }
+      ]
+    },
+    {
+      "CaseID": "case065",
+      "IntersectionName": "中山北路三段・農安街",
+      "HTMLSHA256": "325d954514fc23b9b44d14ee059f46a3ba64c837ee776d5b1f1d0b9058290466",
+      "HotspotCount": 1,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case065_cause_assessment.json",
+          "SHA256": "ae49e2da74b7a0a0254d5ce2be0bd8c9aec49d0eda12c488dd085118fa811438"
+        },
+        {
+          "File": "case065_design_review.json",
+          "SHA256": "d482855f31c5b18024aba8d1821c717549c6655594286a778dd825d1d312f4e8"
+        },
+        {
+          "File": "case065_diagnosis.json",
+          "SHA256": "151b2d1ddcd4f1879dfe5bc176fd749705c71933e2b75b655b98362c52a41fab"
+        },
+        {
+          "File": "case065_evidence_audit.json",
+          "SHA256": "e1024fac2d5bc710e7e4d7f11e7d4b4fa4ae79478592edd43bc52c019c134aaf"
+        },
+        {
+          "File": "case065_facts.json",
+          "SHA256": "e82292950ba48713e757689b54bfd55750969962cf924032901e9d13aecd22ef"
+        },
+        {
+          "File": "case065_grouping_audit.json",
+          "SHA256": "cde03d354b5c3ed1429201e30fc98e4ba1ec9f6aeb1a180616e58a2b117241d1"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "4d15de8ac25885888156bcffe8313ad49fca9c4052e0f35d9099f4cf79740e23"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "09fb7e1ca67a88e794af65d3690f048ca32f0c467322d8cd44aa9b5f710d24ba"
+        },
+        {
+          "File": "case065_all_contact_events.geojson",
+          "SHA256": "6be249cb415f9dd9b2a4686300eed9154d5377fbe8cb463eb28739b0a0d3f3ae"
+        },
+        {
+          "File": "case065_crash_symbols.geojson",
+          "SHA256": "5e15592e9d7b87b49872d3548afdf0418c99e7477197f633ee20e31d9a91037a"
+        },
+        {
+          "File": "case065_design_checks.geojson",
+          "SHA256": "a84425d2d827f75aeb3c10736ac511dd4ac5797274fa6be9cb91111cbcb96301"
+        },
+        {
+          "File": "case065_directional_carriageways.geojson",
+          "SHA256": "6f5c0feb2912fd9d3d7f8f24aecd069ef1a5b3518d21d1d7dacc1eb034a7f35f"
+        },
+        {
+          "File": "case065_hotspots.geojson",
+          "SHA256": "9b2e4802fc00e8722a80ea14f0327b6178198ac1e6a973000829ba1aab0c0da0"
+        },
+        {
+          "File": "case065_road_legs.geojson",
+          "SHA256": "e2e8a8394676524b70a3b14af2e400adeef0813312a26c8555f98745f5ca5fb3"
+        },
+        {
+          "File": "case065_secondary_contacts.geojson",
+          "SHA256": "dac9631e4148862496c985037bc0034d9199fd16036c439912e1237761f1470f"
+        },
+        {
+          "File": "case065_symbol_geometries.geojson",
+          "SHA256": "2e82664297857601da2928c55c701985edd1e8f866bf630723b2cabd1a1e49b0"
+        }
+      ]
+    },
+    {
+      "CaseID": "case066",
+      "IntersectionName": "中山南路・濟南路一段",
+      "HTMLSHA256": "d785bc70e43f7a4a0c025ba0634a78d99540797f0f4ae06954444c1491e19002",
+      "HotspotCount": 2,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case066_cause_assessment.json",
+          "SHA256": "a5ed08937f4456a1d392cb51bdfbab86924d5e33e90692474f7d3b3ef736aa29"
+        },
+        {
+          "File": "case066_design_review.json",
+          "SHA256": "27648cc6d2f48bcb02ff6106ac2a439ebe18f2e299cb29507592587de4aaf10d"
+        },
+        {
+          "File": "case066_diagnosis.json",
+          "SHA256": "743ff4d3735df2655c94a2730237b614b5cdfdd276af65de4b8deb20319f15a0"
+        },
+        {
+          "File": "case066_evidence_audit.json",
+          "SHA256": "6d093a9e53b0b99f74c1572525a32e1c41e17cd0925d9b6c20d8f1e824adc44e"
+        },
+        {
+          "File": "case066_facts.json",
+          "SHA256": "952507c1d18a31d305cb9d6512aa5a66d8e0ef8a9e6ff26434b86764159bc9d5"
+        },
+        {
+          "File": "case066_grouping_audit.json",
+          "SHA256": "fd9a3faec6ee65b86d07a5ac1fb4ff57958da04d12b85ee165f8a85b1d7da40b"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "8c0099a3f23efefd19c9663274cac4f36dcd66c3d9782cffda06c2b04da382ef"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "0fe5c92648b3948c101bbac021bf16c8ee4f32e1c1b79216816b77f34ab2d9ad"
+        },
+        {
+          "File": "case066_all_contact_events.geojson",
+          "SHA256": "e99cb571189203cc4be514ea70e6ec03e1327ffca9cc712a7c2b1b09285f1ea8"
+        },
+        {
+          "File": "case066_crash_symbols.geojson",
+          "SHA256": "e99cb571189203cc4be514ea70e6ec03e1327ffca9cc712a7c2b1b09285f1ea8"
+        },
+        {
+          "File": "case066_design_checks.geojson",
+          "SHA256": "6c7507fd081fe4c525f082ec22e995f7f8a67254ece4473b9c59008289d22b31"
+        },
+        {
+          "File": "case066_directional_carriageways.geojson",
+          "SHA256": "bc28ec8d38144a994e91bc8627b8f4d4143d84f0cf6a6505f1c7dd173a247f29"
+        },
+        {
+          "File": "case066_hotspots.geojson",
+          "SHA256": "fbb1dedc7b077d0c0b171ada89f66e133afe740adaf082a5df5e180a855e1cc2"
+        },
+        {
+          "File": "case066_road_legs.geojson",
+          "SHA256": "8a6423dc5f89b25c13f201f80c8bc2aef785fe8253419831f7b71d344d3232fa"
+        },
+        {
+          "File": "case066_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case066_symbol_geometries.geojson",
+          "SHA256": "d2866e091b5a10d34b68d39078e5d7cc071960c057d206b7f4e9f7bd789d43e8"
+        }
+      ]
+    },
+    {
+      "CaseID": "case067",
+      "IntersectionName": "內江街・康定路",
+      "HTMLSHA256": "6cbeaf06c2a7ab072a47238164f50075a77572531f77b8a7c764746b7d9c01a8",
+      "HotspotCount": 0,
+      "PendingCount": 0,
+      "AnalysisFiles": [
+        {
+          "File": "case067_cause_assessment.json",
+          "SHA256": "74ded7c72b8efcca4c8ff370b362960517410249d2465ed848f4b238c4b0d392"
+        },
+        {
+          "File": "case067_design_review.json",
+          "SHA256": "47923f7af70c55fc19e6d3df4e416d9ef347b583e541aaf72e70b056095d043e"
+        },
+        {
+          "File": "case067_diagnosis.json",
+          "SHA256": "a3eccc7c779fdf80e9c16a7e348b0d5c20b082d2902cb2b76962671e2139e5fb"
+        },
+        {
+          "File": "case067_evidence_audit.json",
+          "SHA256": "9ab8ebe7260e09353556427020a16763dfddf3470808628e8602fd724980a4fa"
+        },
+        {
+          "File": "case067_facts.json",
+          "SHA256": "fe5a96bd7926484bbcf78c8d8216d84f8647c9e769987f6308a04280a52151a7"
+        },
+        {
+          "File": "case067_grouping_audit.json",
+          "SHA256": "1e182489e91f9de2afe22a3423cfa248b48290749ff43a751c5f184d630d3093"
+        },
+        {
+          "File": "data_validation.json",
+          "SHA256": "89cd9a4c99ed42c195158e5b8d46645aa6e4a9c3ae5aac9944ec3ce476ef1dff"
+        },
+        {
+          "File": "provenance.json",
+          "SHA256": "600b1d968335ff8826bda8576b1bd09b76796380e0074746d83123953de2af8c"
+        },
+        {
+          "File": "case067_all_contact_events.geojson",
+          "SHA256": "68352bc214df637c20fcd7a77d0d2fbb549876fdcedac261e31e6935ec6302aa"
+        },
+        {
+          "File": "case067_crash_symbols.geojson",
+          "SHA256": "68352bc214df637c20fcd7a77d0d2fbb549876fdcedac261e31e6935ec6302aa"
+        },
+        {
+          "File": "case067_design_checks.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case067_directional_carriageways.geojson",
+          "SHA256": "e4e9aec63c2765de35e6b1645b03c4bfa53622d4b575694ef84ca3eed4a4822a"
+        },
+        {
+          "File": "case067_hotspots.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case067_road_legs.geojson",
+          "SHA256": "4e2228054726c59195a7c4ffa5d1f0f5a073aeac70e2aaa72f1e8f80daadadc6"
+        },
+        {
+          "File": "case067_secondary_contacts.geojson",
+          "SHA256": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4"
+        },
+        {
+          "File": "case067_symbol_geometries.geojson",
+          "SHA256": "2415b61b52420a02d9c6edcba4600eaf8dd3d67f777243c9bae5e5004e7cb9e8"
+        }
+      ]
+    }
+  ]
+}

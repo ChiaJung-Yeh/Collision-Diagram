@@ -1,0 +1,57 @@
+{
+  "CaseID": "case021",
+  "Version": "v3",
+  "Observations": [
+    {
+      "ObservationID": "V3O001",
+      "LegID": "SE",
+      "LaneScope": null,
+      "Facts": {
+        "inner_straight_only_with_turn": true
+      },
+      "Observation": "SE入向圖示第1、2至4為直行，第5直右；左轉圖示由第2通行位置進核心，未畫一條獨立左轉帶。這是可見功能分配，合法轉向與時相仍待核對。",
+      "SceneEvidenceIDs": [
+        "E0003",
+        "E0007"
+      ],
+      "EvidenceFiles": [
+        {
+          "EvidenceID": "E0003",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case021\\CDA075143_001_01.png",
+          "SHA256": "c7d300121fd41e26c58c708b760043237eecf767cd16a44ff08dcb2bb4edd649",
+          "EventID": "CDA075143_primary"
+        },
+        {
+          "EvidenceID": "E0007",
+          "SourceImage": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Crash Scene Diagram\\case021\\CDA076266_001_01.png",
+          "SHA256": "8019d34cd08ee9e9694898cad5a66f729686de89c21c08eedd65e299bba93860",
+          "EventID": "CDA076266_primary"
+        }
+      ],
+      "AerialEvidenceID": "AERIAL",
+      "ReviewDate": "2026-12-11",
+      "ReviewMethod": "AI視覺逐案核對原事故圖、指北針、既有航照及既有路肢；代表圖補核，未重新逐張閱讀全部803圖",
+      "SpatialCoverage": "圖示近端接近帶／核心；完整上游、眼高視距及動態時間序列未知",
+      "TemporalMatch": "航照與事故圖未確認為相同拍攝日期；施工及時段管制僅限各圖可見狀態",
+      "MeasurementConfidence": "圖示功能與相對位置判讀；非測繪或法規合格判定"
+    }
+  ],
+  "Aerial": {
+    "EvidenceID": "AERIAL",
+    "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case021_公館路_承德路七段_承德路七段393巷\\orthophoto.png",
+    "SHA256": "9bf21f48239977a447694673fba3482996d2abc6cf246f132a503e3b9a2109c6",
+    "GeometryReference": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case021_公館路_承德路七段_承德路七段393巷\\orthophoto.json"
+  },
+  "OriginalLegIDs": [
+    "NE",
+    "NW",
+    "SE",
+    "SW"
+  ],
+  "ReviewedEvidenceIDs": [
+    "E0003",
+    "E0007"
+  ],
+  "UnobservedPolicy": "未知；未畫出不當作不存在",
+  "IndependentCrashPolicy": "依原case_id去重，主要及附加接觸不增事故件數"
+}

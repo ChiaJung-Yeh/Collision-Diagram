@@ -1,0 +1,8 @@
+(()=>{'use strict';
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+for(const b of all('[data-aerial]'))b.onclick=()=>{$('#viewerImage').src='orthophoto.png';$('#viewerImage').alt='路口航照圖';$('#viewerTitle').textContent='路口航照';if(!$('#imageViewer').open)$('#imageViewer').showModal()};
+let activeHotspot=$('#filter').value;
+function pending(){const s=$('#pendingConfidence').value,q=$('#pendingSearch').value.trim().toLowerCase(),h=$('#filter').value;$('#pendingHotspot').value=h;let shown=0;const cards=all('[data-pending-id]');for(const r of cards){for(const ctx of r.querySelectorAll('[data-context-hot]'))ctx.classList.toggle('hide',h!=='all'&&ctx.dataset.contextHot!==h);const scope=h==='all'?[...r.querySelectorAll('[data-context-hot]')]:[...r.querySelectorAll('[data-context-hot]')].filter(x=>x.dataset.contextHot===h);const text=r.querySelector('h3').textContent+' '+scope.map(x=>x.textContent).join(' ');const hide=(s!=='all'&&r.dataset.pendingConfidence!==s)||(h!=='all'&&!r.dataset.pendingHot.split(',').includes(h))||!text.toLowerCase().includes(q);r.classList.toggle('hide',hide);if(!hide)shown++}$('#pendingCount').textContent=`顯示 ${shown} 項可能問題`;$('#pendingEmpty').hidden=shown>0}
+function sync(e){const h=$('#filter').value;if(h!==activeHotspot||e?.detail?.Reason==='hotspot'){$('#pendingConfidence').value='all';$('#pendingSearch').value=''}activeHotspot=h;pending()}
+document.addEventListener('crashmap:filterchange',sync);$('#pendingHotspot').onchange=()=>window.crashMapUI.focusHotspot($('#pendingHotspot').value);$('#pendingConfidence').onchange=pending;$('#pendingSearch').oninput=pending;pending();
+})();

@@ -1,0 +1,12 @@
+{
+  "CaseID": "case067",
+  "Version": "v3",
+  "SelectionPolicy": "image_clue_required_v3.2",
+  "ReviewUnit": "依具體機制及原GIS路肢合併；各熱區保留獨立線索與推論",
+  "Items": [],
+  "SourceCoverageKeys": [],
+  "ItemCount": 0,
+  "SourceCount": 0,
+  "SelectionAudit": [],
+  "ExcludedSourceCount": 0
+}

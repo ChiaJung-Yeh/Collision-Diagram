@@ -1,0 +1,35 @@
+{
+  "Version": "v2",
+  "FactsSHA256": "14e5a7658133f3e3d2be94006e29fbbea0a5cb66fdf7a39c0b744b338a8ef03e",
+  "OriginalFiles": [
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\road_legs.geojson",
+      "SHA256": "7222b84bc3a41c91839637f00f4c6198705473094b0fdafc9ca40657f70839bb"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\directional_carriageways.geojson",
+      "SHA256": "481a23a2d7d44b3de983f5931ddad49c5e26d8105d330900f8d13be476b218f5"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\orthophoto.json",
+      "SHA256": "83de8390e6660cc9f72156ed20689431bb9a6bf80a2b421345e5a76f66e51708"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\orthophoto.png",
+      "SHA256": "4d2820239ad6b463775cec436567f6d9a588b5b2eceadbc04259c9bfbf1512a6"
+    },
+    {
+      "Path": "G:\\Collision Diagram GenAI\\Analysis\\Data\\Intersection\\Case038_忠孝東路四段_逸仙路\\intersection_core.geojson",
+      "SHA256": "5dbaa3b77b1b1140a9e1a587e94f4c052075796b5f66994b008cddc19e49445b"
+    }
+  ],
+  "KnowledgeSHA256": "31c9c4b1fd48662ff45d671eb8b690faa5ae903068eb7f5301c1158b1e71497a",
+  "CanonicalCatalogSHA256": "75744b669626130edd0b4958e04c643daa8597240ba746a7e30795d4ced64642",
+  "NoExpertPerCaseAnswersRead": true,
+  "ReusedVisualFacts": true,
+  "SourceAdapter": "prepare_facts.py",
+  "InferenceEngine": "reanalyze.py",
+  "InferenceEngineSHA256": "1f3d01e1a210e084ec269865839e7c1daa593e23323244b9a2c0c308e3d2dcc2",
+  "HotspotRevisionSHA256": "0220026f355efad4816d1befd5a85c8f0597eab5809029a1f64c922e06df156c",
+  "EvidenceAuditFile": "case038_evidence_audit.json"
+}
